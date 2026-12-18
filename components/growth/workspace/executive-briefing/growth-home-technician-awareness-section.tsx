@@ -14,7 +14,7 @@ export function GrowthHomeTechnicianAwarenessSection({ items }: Props) {
     <section data-qa-section="home-technician-awareness" className="space-y-4">
       <div>
         <h2 className="text-xl font-semibold tracking-tight">{AI_SERVICE_TECHNICIAN_AWARENESS_TITLE}</h2>
-        <p className="mt-1 text-sm text-muted-foreground">Onboarding readiness signals for Equipify accounts.</p>
+        <p className="mt-1 text-sm text-muted-foreground">Onboarding readiness signals for EQUIP:OPS accounts.</p>
       </div>
       <div className="space-y-3">
         {items.map((item) => (

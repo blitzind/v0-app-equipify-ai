@@ -327,12 +327,12 @@ export function buildBiomedicalEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     structuredObjections: [
     buildStructuredObjection(
       "We already use a hospital CMMS.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior biomed history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our HTM workflows are too specialized.",
-      "HTM programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "HTM programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your HTM workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -372,17 +372,17 @@ export function buildBiomedicalEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -392,7 +392,7 @@ export function buildBiomedicalEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -774,12 +774,12 @@ export function buildMedicalEquipmentEnrichedPlaybook(): GrowthIndustryPlaybook 
     structuredObjections: [
     buildStructuredObjection(
       "We already use a CRM.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior medical equipment history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our depot and field service workflows are too specialized.",
-      "medical equipment service programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "medical equipment service programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your depot and field service workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -819,17 +819,17 @@ export function buildMedicalEquipmentEnrichedPlaybook(): GrowthIndustryPlaybook 
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -839,7 +839,7 @@ export function buildMedicalEquipmentEnrichedPlaybook(): GrowthIndustryPlaybook 
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -1221,12 +1221,12 @@ export function buildCommercialEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     structuredObjections: [
     buildStructuredObjection(
       "We already use a billing system.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior commercial equipment history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our PM contract workflows are too specialized.",
-      "commercial equipment service programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "commercial equipment service programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your PM contract workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -1266,17 +1266,17 @@ export function buildCommercialEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -1286,7 +1286,7 @@ export function buildCommercialEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -1668,12 +1668,12 @@ export function buildIndustrialEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     structuredObjections: [
     buildStructuredObjection(
       "We already use a EAM.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior industrial history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our turnaround workflows are too specialized.",
-      "industrial equipment service programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "industrial equipment service programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your turnaround workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -1713,17 +1713,17 @@ export function buildIndustrialEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -1733,7 +1733,7 @@ export function buildIndustrialEquipmentEnrichedPlaybook(): GrowthIndustryPlaybo
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -1839,7 +1839,7 @@ export function buildFieldServiceEnrichedPlaybook(): GrowthIndustryPlaybook {
   ]
   return buildPriorityEnrichedPlaybook({
     industryId: "field_service",
-    overview: "General field service operators run dispatch-heavy mixed-trade businesses across regions—serving varied equipment types, account tiers, and contract mixes from owner-operators to multi-branch service companies. Revenue combines service contracts, emergency response, installation follow-up, and parts. Maturity spans phone-and-whiteboard dispatch, spreadsheet job tracking, and growing teams adopting mobile work orders while struggling to unify asset history across trades. Equipify fits operators who have outgrown simple scheduling but need asset-centric PM, dispatch, and reporting without enterprise implementation timelines.",
+    overview: "General field service operators run dispatch-heavy mixed-trade businesses across regions—serving varied equipment types, account tiers, and contract mixes from owner-operators to multi-branch service companies. Revenue combines service contracts, emergency response, installation follow-up, and parts. Maturity spans phone-and-whiteboard dispatch, spreadsheet job tracking, and growing teams adopting mobile work orders while struggling to unify asset history across trades. EQUIP:OPS fits operators who have outgrown simple scheduling but need asset-centric PM, dispatch, and reporting without enterprise implementation timelines.",
     operationalPains: [
     "Dispatch relies on phone and spreadsheets as volume grows",
     "Technicians lack consistent mobile access to job and asset context",
@@ -2115,12 +2115,12 @@ export function buildFieldServiceEnrichedPlaybook(): GrowthIndustryPlaybook {
     structuredObjections: [
     buildStructuredObjection(
       "We already use a scheduling app.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior field service history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our dispatch workflows are too specialized.",
-      "field service programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "field service programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your dispatch workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -2160,17 +2160,17 @@ export function buildFieldServiceEnrichedPlaybook(): GrowthIndustryPlaybook {
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -2180,7 +2180,7 @@ export function buildFieldServiceEnrichedPlaybook(): GrowthIndustryPlaybook {
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -2562,12 +2562,12 @@ export function buildCalibrationInspectionEnrichedPlaybook(): GrowthIndustryPlay
     structuredObjections: [
     buildStructuredObjection(
       "We already use a LIMS.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior calibration history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our metrology workflows are too specialized.",
-      "calibration and inspection programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "calibration and inspection programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your metrology workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -2607,17 +2607,17 @@ export function buildCalibrationInspectionEnrichedPlaybook(): GrowthIndustryPlay
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -2627,7 +2627,7 @@ export function buildCalibrationInspectionEnrichedPlaybook(): GrowthIndustryPlay
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -3009,12 +3009,12 @@ export function buildFacilityMaintenanceEnrichedPlaybook(): GrowthIndustryPlaybo
     structuredObjections: [
     buildStructuredObjection(
       "We already use a property management software.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior facilities history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our FM workflows are too specialized.",
-      "facility maintenance programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "facility maintenance programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your FM workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -3054,17 +3054,17 @@ export function buildFacilityMaintenanceEnrichedPlaybook(): GrowthIndustryPlaybo
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -3074,7 +3074,7 @@ export function buildFacilityMaintenanceEnrichedPlaybook(): GrowthIndustryPlaybo
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -3456,12 +3456,12 @@ export function buildCommercialHvacEnrichedPlaybook(): GrowthIndustryPlaybook {
     structuredObjections: [
     buildStructuredObjection(
       "We already use a BAS platform.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior commercial HVAC history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our mechanical PM workflows are too specialized.",
-      "commercial HVAC programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "commercial HVAC programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your mechanical PM workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -3501,17 +3501,17 @@ export function buildCommercialHvacEnrichedPlaybook(): GrowthIndustryPlaybook {
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -3521,7 +3521,7 @@ export function buildCommercialHvacEnrichedPlaybook(): GrowthIndustryPlaybook {
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -3903,12 +3903,12 @@ export function buildHvacREnrichedPlaybook(): GrowthIndustryPlaybook {
     structuredObjections: [
     buildStructuredObjection(
       "We already use a scheduling app.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior HVAC-R history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our maintenance agreement workflows are too specialized.",
-      "HVAC-R programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "HVAC-R programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your maintenance agreement workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -3948,17 +3948,17 @@ export function buildHvacREnrichedPlaybook(): GrowthIndustryPlaybook {
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -3968,7 +3968,7 @@ export function buildHvacREnrichedPlaybook(): GrowthIndustryPlaybook {
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(
@@ -4350,12 +4350,12 @@ export function buildCommercialKitchenEnrichedPlaybook(): GrowthIndustryPlaybook
     structuredObjections: [
     buildStructuredObjection(
       "We already use a dealer portal.",
-      "Many teams keep billing in one system but dispatch and asset history elsewhere—Equipify unifies work orders, assets, and service history without replacing your ERP.",
+      "Many teams keep billing in one system but dispatch and asset history elsewhere—EQUIP:OPS unifies work orders, assets, and service history without replacing your ERP.",
       "Where do techs see prior kitchen equipment history before arriving on site?",
     ),
     buildStructuredObjection(
       "Our chain SLA workflows are too specialized.",
-      "commercial kitchen equipment service programs need PM schedules, asset registers, and audit trails—Equipify is built for asset-centric field service, not generic ticketing.",
+      "commercial kitchen equipment service programs need PM schedules, asset registers, and audit trails—EQUIP:OPS is built for asset-centric field service, not generic ticketing.",
       "Which parts of your chain SLA workflow break down outside your current system?",
     ),
     buildStructuredObjection(
@@ -4395,17 +4395,17 @@ export function buildCommercialKitchenEnrichedPlaybook(): GrowthIndustryPlaybook
     ),
     buildStructuredObjection(
       "Price is higher than our current tool.",
-      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—Equipify targets those hidden costs.",
+      "Total cost includes repeat visits, audit prep labor, and coordinator overtime—EQUIP:OPS targets those hidden costs.",
       "Where is the most labor waste: dispatch, closeout, or audit prep?",
     ),
     buildStructuredObjection(
       "We only need dispatch, not another platform.",
-      "Dispatch without asset context drives repeat visits—Equipify connects scheduling to equipment history and PM due dates.",
+      "Dispatch without asset context drives repeat visits—EQUIP:OPS connects scheduling to equipment history and PM due dates.",
       "How do dispatchers know if a job is a repeat failure before assigning?",
     ),
     buildStructuredObjection(
       "Corporate IT chose our current stack.",
-      "Equipify integrates via exports and APIs while giving operations a tool they control day-to-day.",
+      "EQUIP:OPS integrates via exports and APIs while giving operations a tool they control day-to-day.",
       "Does IT own operational workflow changes or does your ops team?",
     ),
     buildStructuredObjection(
@@ -4415,7 +4415,7 @@ export function buildCommercialKitchenEnrichedPlaybook(): GrowthIndustryPlaybook
     ),
     buildStructuredObjection(
       "We are too small for this.",
-      "Shops use Equipify when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
+      "Shops use EQUIP:OPS when spreadsheets break—pricing scales with active techs, not enterprise minimums.",
       "At what headcount did your current process start failing?",
     ),
     buildStructuredObjection(

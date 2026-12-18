@@ -75,7 +75,7 @@ export async function POST(request: Request) {
     .select("name")
     .eq("id", organizationId)
     .maybeSingle()
-  const organizationName = (org as { name?: string } | null)?.name?.trim() || "Equipify"
+  const organizationName = (org as { name?: string } | null)?.name?.trim() || "EQUIP:OPS"
 
   const { data: insertedInvite, error: inviteErr } = await admin
     .from("organization_invites")
@@ -110,10 +110,10 @@ export async function POST(request: Request) {
     to: email,
     category: "team_invite",
     organizationId,
-    subject: `You're invited to join ${organizationName} on Equipify`,
+    subject: `You're invited to join ${organizationName} on EQUIP:OPS`,
     html: `
       <div style="font-family:Inter,Arial,sans-serif;line-height:1.5;color:#111827">
-        <h2 style="margin:0 0 12px">You're invited to Equipify</h2>
+        <h2 style="margin:0 0 12px">You're invited to EQUIP:OPS</h2>
         <p style="margin:0 0 12px">You've been invited to join <strong>${organizationName}</strong>.</p>
         <p style="margin:0 0 16px">Click below to create your account and join the workspace.</p>
         <p style="margin:0 0 20px">
@@ -124,7 +124,7 @@ export async function POST(request: Request) {
         <p style="font-size:12px;color:#6b7280;margin:0">This link expires in 48 hours.</p>
       </div>
     `,
-    text: `You've been invited to join ${organizationName} on Equipify.\n\nAccept invite: ${inviteLink}\n\nThis link expires in 48 hours.`,
+    text: `You've been invited to join ${organizationName} on EQUIP:OPS.\n\nAccept invite: ${inviteLink}\n\nThis link expires in 48 hours.`,
   })
   if (!emailSend.ok) {
     await admin.from("organization_invites").delete().eq("id", insertedInvite.id as string)

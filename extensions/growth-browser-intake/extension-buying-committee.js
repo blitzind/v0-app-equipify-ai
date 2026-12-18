@@ -2,7 +2,7 @@
  * Deterministic buying committee classification and ranking for Equipify Sales.
  */
 ;(function initEquipifyGrowthBuyingCommittee() {
-  const LOG_PREFIX = "[Equipify Sales:buying-committee]"
+  const LOG_PREFIX = "[EQUIP:OPS Sales:buying-committee]"
 
   const BUYING_ROLES = ["Decision Maker", "Influencer", "Champion", "End User", "Unknown"]
 

@@ -41,7 +41,7 @@ export function planBadgeFromWorkspace(workspace: TenantWorkspace): { label: str
     }
   }
 
-  if (sub === null) return { ...MUTED, label: "Equipify" }
+  if (sub === null) return { ...MUTED, label: "EQUIP:OPS" }
 
   const id = normalizePlanIdForRead(sub.planId)
   const meta = PLAN_BADGE_META[id] ?? { label: id, color: "#64748b" }

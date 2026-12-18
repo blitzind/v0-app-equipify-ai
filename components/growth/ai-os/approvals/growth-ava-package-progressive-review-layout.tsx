@@ -277,7 +277,7 @@ export function GrowthAvaPackageProgressiveReviewLayout({
             <p className="mt-1 text-sm text-foreground">{recommendation.primaryAngle.rationale}</p>
             {recommendation.primaryAngle.equipifyValue ? (
               <p className="mt-1 text-xs text-muted-foreground">
-                Equipify fit: {recommendation.primaryAngle.equipifyValue}
+                EQUIP:OPS fit: {recommendation.primaryAngle.equipifyValue}
               </p>
             ) : null}
           </div>

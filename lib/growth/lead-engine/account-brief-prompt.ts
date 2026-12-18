@@ -11,7 +11,7 @@ function formatUpstreamJsonBlock(
 }
 
 export function buildGrowthLeadEngineAccountBriefSystemPrompt(): string {
-  return `You are an Account Brief Engine for the Equipify Lead Engine.
+  return `You are an Account Brief Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to synthesize an evidence-backed account brief from upstream Lead Engine outputs ONLY.
 

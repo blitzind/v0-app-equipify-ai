@@ -141,7 +141,7 @@ const ROUTE_META: Record<string, RouteMeta> = {
   },
   "/integrations": {
     title: "Integrations",
-    subtitle: "Connect Equipify.ai with the tools you already use to automate workflows, sync data, and streamline operations.",
+    subtitle: "Connect EQUIP:OPS with the tools you already use to automate workflows, sync data, and streamline operations.",
     icon: Plug,
     cta: { label: "Request Integration" },
   },

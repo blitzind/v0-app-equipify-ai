@@ -11,7 +11,7 @@ export const GE_AI_ARCH_2C_QA_MARKER = "ge-ai-arch-2c-ai-os-v1-product-alignment
 export const GROWTH_HOME_SERVICE_OPERATOR_VISIBLE = false as const
 
 export function aiOsV1ProductStory(teammate: AiTeammatePresentation): string {
-  return `${teammate.name} is Equipify's autonomous AI Growth Operator. ${teammate.subjectPronoun} researches prospects, prepares campaigns, books meetings, learns from results, and helps us sell Equipify.`
+  return `${teammate.name} is EQUIP:OPS's autonomous AI Growth Operator. ${teammate.subjectPronoun} researches prospects, prepares campaigns, books meetings, learns from results, and helps us sell EQUIP:OPS.`
 }
 
 export function isGrowthHomeServiceOperatorVisible(): boolean {

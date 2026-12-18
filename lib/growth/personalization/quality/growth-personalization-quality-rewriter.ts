@@ -91,8 +91,8 @@ function rewriteFeatureDump(input: {
   const replacement = input.industryFact
     ? input.industryFact
     : input.industryLabel
-      ? `Many ${input.industryLabel.toLowerCase()} teams eventually reach a point where PM schedules, service history, and compliance activities become difficult to coordinate across technicians and locations. Equipify centralizes those workflows so teams gain visibility without adding administrative overhead.`
-      : "Many field service teams eventually reach a point where PM schedules, service history, and dispatch coordination become difficult to manage across technicians and locations. Equipify centralizes those workflows so teams gain visibility without adding administrative overhead."
+      ? `Many ${input.industryLabel.toLowerCase()} teams eventually reach a point where PM schedules, service history, and compliance activities become difficult to coordinate across technicians and locations. EQUIP:OPS centralizes those workflows so teams gain visibility without adding administrative overhead.`
+      : "Many field service teams eventually reach a point where PM schedules, service history, and dispatch coordination become difficult to manage across technicians and locations. EQUIP:OPS centralizes those workflows so teams gain visibility without adding administrative overhead."
 
   for (const pattern of GROWTH_PERSONALIZATION_FEATURE_DUMP_PATTERNS) {
     if (pattern.test(body)) {

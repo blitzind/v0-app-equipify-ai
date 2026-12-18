@@ -120,7 +120,7 @@ function resolveStripePricePresence(planId: PlanId, cycle: "monthly" | "annual")
 
 function brandedPlanDisplayCandidate(planId: string): string {
   const plan = getPlan(planId)
-  return `Equipify ${plan.name}`
+  return `EQUIP:OPS ${plan.name}`
 }
 
 export function runEquipifyCoreReadinessChecks(): ReadinessReport {

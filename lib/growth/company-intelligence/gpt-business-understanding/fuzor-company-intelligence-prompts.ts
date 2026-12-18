@@ -18,7 +18,7 @@ export function buildFuzorCompanyIntelligenceSystemPrompt(): string {
     "Do not treat empty verified fields as proof that nothing is known if website excerpts, descriptions, or other sections contain usable information.",
     "",
     "Do not recommend software.",
-    "Do not mention Equipify.",
+    "Do not mention EQUIP:OPS.",
     "Do not determine ICP fit or sales suitability.",
     "Do not output confidence percentages, maturity scores, fit scores, or probabilities.",
     "",

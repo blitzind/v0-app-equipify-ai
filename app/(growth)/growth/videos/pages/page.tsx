@@ -10,7 +10,7 @@ export default function GrowthVideosPagesPage() {
     <GrowthWorkspacePageContent>
       <GrowthWorkspacePageHeader
         title="Videos"
-        description="Branded shareable video pages for Equipify outreach."
+        description="Branded shareable video pages for EQUIP:OPS outreach."
         icon={Video}
         iconClassName="bg-violet-50 text-violet-600"
       />

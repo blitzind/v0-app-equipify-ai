@@ -5,7 +5,7 @@
   const linkedinStatus = window.EquipifyGrowthLinkedInStatus
   const crmContextUi = window.EquipifyGrowthCrmContext
   const config = window.EquipifyGrowthExtensionConfig
-  const INTELLIGENCE_LOG_PREFIX = "[Equipify Sales:intelligence]"
+  const INTELLIGENCE_LOG_PREFIX = "[EQUIP:OPS Sales:intelligence]"
   const PUBLIC_NOT_FOUND = "Not found on public profile"
   const COMPANY_NOT_FOUND = "Not found on public company page"
   const COMPANY_NOT_DETECTED = "Company not detected"
@@ -338,8 +338,8 @@
     if (!hasMatch) {
       return {
         label: "Add Contact",
-        reason: "This prospect is not in Equipify yet.",
-        cta: "Add to Equipify",
+        reason: "This prospect is not in EQUIP:OPS yet.",
+        cta: "Add to EQUIP:OPS",
         action: "add_contact",
       }
     }
@@ -715,7 +715,7 @@
     if (!events.length) {
       container.innerHTML = context?.lead_id
         ? '<p class="es-ws-empty">No recent CRM or Growth activity loaded for this record.</p>'
-        : '<p class="es-ws-empty">No recent activity yet. Capture this page to start tracking activity in Equipify.</p>'
+        : '<p class="es-ws-empty">No recent activity yet. Capture this page to start tracking activity in EQUIP:OPS.</p>'
       intelLog("activity", { count: 0, hasMatch: Boolean(context?.lead_id) })
       return
     }
@@ -773,7 +773,7 @@
             .join("")}
         </dl>`
     } else {
-      summaryEl.textContent = "Capture this page to build a research snapshot in Equipify."
+      summaryEl.textContent = "Capture this page to build a research snapshot in EQUIP:OPS."
     }
 
     const signals = []
@@ -1460,7 +1460,7 @@
     if (!hasMatch) {
       setHtml(
         "es-ws-crm-relationship-list",
-        '<p class="es-ws-empty">This profile or company is not matched in Equipify CRM yet. Capture to create or match a lead.</p>',
+        '<p class="es-ws-empty">This profile or company is not matched in EQUIP:OPS CRM yet. Capture to create or match a lead.</p>',
       )
       intelLog("crm", { matched: false })
       return
@@ -1486,7 +1486,7 @@
     const context = crmPayload?.context ?? null
     const hasMatch = Boolean(context?.lead_id)
     const display = linkedinStatus?.resolveProspectDisplayBadge?.(crmPayload) ?? {
-      displayLabel: "Not In Equipify",
+      displayLabel: "Not In EQUIP:OPS",
       emoji: "⚪",
       tone: "neutral",
       matchSummary: null,
@@ -1527,7 +1527,7 @@
 
     renderContactIntelligence(input)
 
-    console.log("[Equipify Sales:workspace]", "render_input_payload", {
+    console.log("[EQUIP:OPS Sales:workspace]", "render_input_payload", {
       person: {
         name,
         title,

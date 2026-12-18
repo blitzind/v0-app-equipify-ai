@@ -134,7 +134,7 @@ export function buildServiceMissions(input: GrowthHomeServiceMissionInput): Grow
   if (callReady > 0 && missions.length < SERVICE_MISSION_LIMIT) {
     missions.push({
       id: "service-call-ready",
-      customer: "New Equipify accounts",
+      customer: "New EQUIP:OPS accounts",
       workOrder: `ONB-Q-${callReady}`,
       currentStage: "Onboarding",
       technician: "Ava · Customer Growth",
@@ -204,7 +204,7 @@ export function buildServiceHealth(input: GrowthHomeServiceMissionInput): Growth
   if (repliesNeedingAttention > 0 || blockedJobs > 0) {
     items.push({
       id: "health-awaiting-confirmation",
-      summary: `${Math.max(repliesNeedingAttention, blockedJobs)} Equipify ${pluralize(Math.max(repliesNeedingAttention, blockedJobs), "account", "accounts")} ${Math.max(repliesNeedingAttention, blockedJobs) === 1 ? "needs" : "need"} onboarding follow-up.`,
+      summary: `${Math.max(repliesNeedingAttention, blockedJobs)} EQUIP:OPS ${pluralize(Math.max(repliesNeedingAttention, blockedJobs), "account", "accounts")} ${Math.max(repliesNeedingAttention, blockedJobs) === 1 ? "needs" : "need"} onboarding follow-up.`,
       evidence: sanitizeHomeNarrative(briefing?.section_summaries.inbox ?? "Inbox and approval queue read models."),
     })
   }
@@ -231,7 +231,7 @@ export function buildTechnicianAwareness(input: GrowthHomeServiceMissionInput): 
   if (callsToday > 0) {
     items.push({
       id: "tech-mike",
-      summary: `I completed ${callsToday} onboarding ${pluralize(callsToday, "check-in", "check-ins")} with new Equipify accounts today.`,
+      summary: `I completed ${callsToday} onboarding ${pluralize(callsToday, "check-in", "check-ins")} with new EQUIP:OPS accounts today.`,
       evidence: `${callsToday} calls logged in activity read model.`,
     })
   }
@@ -239,7 +239,7 @@ export function buildTechnicianAwareness(input: GrowthHomeServiceMissionInput): 
   if (callReady <= 2) {
     items.push({
       id: "tech-james-capacity",
-      summary: "I have capacity to onboard more Equipify accounts this week.",
+      summary: "I have capacity to onboard more EQUIP:OPS accounts this week.",
       evidence: `${callReady} accounts in the onboarding queue.`,
     })
   }
@@ -274,7 +274,7 @@ export function buildServiceFollowUps(input: GrowthHomeServiceMissionInput): Gro
   if (preparingCount > 0) {
     items.push({
       id: "follow-up-preparing",
-      summary: `I'm preparing ${preparingCount} post-sale ${pluralize(preparingCount, "follow-up", "follow-ups")} for Equipify accounts.`,
+      summary: `I'm preparing ${preparingCount} post-sale ${pluralize(preparingCount, "follow-up", "follow-ups")} for EQUIP:OPS accounts.`,
       evidence: `${repliesNeedingAttention} ${pluralize(repliesNeedingAttention, "reply", "replies")} needing attention · ${callsToday} onboarding touchpoints today.`,
     })
   }
@@ -283,7 +283,7 @@ export function buildServiceFollowUps(input: GrowthHomeServiceMissionInput): Gro
     const reviewReady = Math.max(positiveInterest, callsToday)
     items.push({
       id: "follow-up-reviews",
-      summary: `${reviewReady} Equipify ${pluralize(reviewReady, "account", "accounts")} ${reviewReady === 1 ? "is" : "are"} ready for testimonial requests.`,
+      summary: `${reviewReady} EQUIP:OPS ${pluralize(reviewReady, "account", "accounts")} ${reviewReady === 1 ? "is" : "are"} ready for testimonial requests.`,
       evidence: `${positiveInterest} positive interest signals in inbox.`,
     })
   }
@@ -291,7 +291,7 @@ export function buildServiceFollowUps(input: GrowthHomeServiceMissionInput): Gro
   if (repliesNeedingAttention > 0) {
     items.push({
       id: "follow-up-no-response",
-      summary: "One Equipify account hasn't responded after onboarding.",
+      summary: "One EQUIP:OPS account hasn't responded after onboarding.",
       evidence: sanitizeHomeNarrative(briefing?.section_summaries.inbox ?? "Inbox read model."),
     })
   }
@@ -393,7 +393,7 @@ export function buildServiceOperatorVoice(
   const total = countTotalServiceMissions(dashboard)
 
   if (total > 0) {
-    lines.push(`I'm tracking ${total} Equipify onboarding ${pluralize(total, "journey", "journeys")}.`)
+    lines.push(`I'm tracking ${total} EQUIP:OPS onboarding ${pluralize(total, "journey", "journeys")}.`)
   }
 
   const onTrack = health.find((item) => item.id === "health-on-track")

@@ -138,7 +138,7 @@ export default function BillingTaxesSettingsPage() {
           </div>
           <p className="mt-1 max-w-xl text-sm text-muted-foreground leading-relaxed">
             Workspace-level defaults for US sales tax on invoices, quotes, and recurring membership billing. Rates come
-            from the Equipify reference catalog (extendable per state). This engine is deterministic — it does not file
+            from the EQUIP:OPS reference catalog (extendable per state). This engine is deterministic — it does not file
             or remit taxes.
           </p>
           <p className="mt-2 text-xs text-muted-foreground">

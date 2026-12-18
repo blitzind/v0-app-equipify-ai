@@ -13,7 +13,7 @@ export const COMMUNICATION_AUTOMATION_BLUEPRINTS: CommunicationAutomationBluepri
     key: "unpaid_invoice_reminders",
     label: "Unpaid invoice reminders",
     trigger: "Invoice past due or unpaid (synced in-app reminders)",
-    description: "Surfaces overdue invoices inside Equipify and optional workflow emails.",
+    description: "Surfaces overdue invoices inside EQUIP:OPS and optional workflow emails.",
     eventTypes: ["invoice_reminder"],
   },
   {

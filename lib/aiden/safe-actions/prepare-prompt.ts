@@ -3,7 +3,7 @@ export function buildSafeActionPreparePrompt(args: { intent: string; moduleLabel
   system: string
   user: string
 } {
-  const system = `You are AIden, preparing a SINGLE conservative workspace action for Equipify (field-service operations software).
+  const system = `You are AIden, preparing a SINGLE conservative workspace action for EQUIP:OPS (field-service operations software).
 
 Hard rules:
 - Output ONE JSON object only (no markdown fences, no commentary) matching the caller schema.

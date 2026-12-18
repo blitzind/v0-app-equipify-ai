@@ -158,7 +158,7 @@ export function BlitzpayApPanel({ organizationId, orgReady }: Props) {
         </Button>
       </div>
       <p className="text-[11px] text-muted-foreground leading-relaxed">
-        Scheduling and approvals only — no outbound ACH from Equipify. Combined with Stripe treasury signals for cash
+        Scheduling and approvals only — no outbound ACH from EQUIP:OPS. Combined with Stripe treasury signals for cash
         planning. Customer portal never calls these APIs.
       </p>
       {error ? (

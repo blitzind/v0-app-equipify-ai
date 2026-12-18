@@ -69,7 +69,7 @@ export function HowHeardSelect({
     <div ref={rootRef} className="space-y-3">
       <div className="relative">
         <label id={`${listboxId}-label`} className="block text-sm font-medium text-gray-700 mb-1.5">
-          How did you hear about Equipify?
+          How did you hear about EQUIP:OPS?
           <span className="text-gray-400 font-normal ml-1">(optional)</span>
         </label>
         <button
@@ -104,7 +104,7 @@ export function HowHeardSelect({
                 placeholder="Search options…"
                 className="w-full border-0 bg-transparent text-sm text-gray-900 placeholder:text-gray-400 focus:outline-none focus:ring-0"
                 autoComplete="off"
-                aria-label="Search how you heard about Equipify"
+                aria-label="Search how you heard about EQUIP:OPS"
               />
             </div>
             <ul

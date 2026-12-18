@@ -66,7 +66,7 @@ export async function buildBrowserIntakeCallPrep(
     return {
       matched: false,
       artifact: null,
-      message: "No matching lead found. Save the prospect to Equipify first.",
+      message: "No matching lead found. Save the prospect to EQUIP:OPS first.",
     }
   }
 

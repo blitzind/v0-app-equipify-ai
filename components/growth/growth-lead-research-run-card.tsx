@@ -130,7 +130,7 @@ export function ResearchResultBody({
       <ListSection title="Service area clues" items={result.serviceAreaClues} />
       {result.companySizeEstimate ? <Section title="Company size estimate" body={result.companySizeEstimate} /> : null}
       <ListSection title="Equipment / service indicators" items={result.equipmentServiceIndicators} />
-      <ListSection title="Equipify pain points" items={result.equipifyPainPoints} />
+      <ListSection title="EQUIP:OPS pain points" items={result.equipifyPainPoints} />
       <ListSection title="Outreach angles (internal only — do not auto-send)" items={result.outreachAngles} />
       <Section title="Recommended next action" body={result.recommendedNextAction} />
       <ListSection title="Caveats" items={result.caveats} />

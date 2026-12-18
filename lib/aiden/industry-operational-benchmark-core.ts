@@ -208,7 +208,7 @@ export function buildComparisonForMetric(args: {
       position: "unavailable",
       versusMedian: "unknown",
       explainability:
-        "Equipify only shows peer bands when the latest aggregate snapshot includes enough anonymized workspaces — this avoids noisy or misleading benchmarks.",
+        "EQUIP:OPS only shows peer bands when the latest aggregate snapshot includes enough anonymized workspaces — this avoids noisy or misleading benchmarks.",
       operationalRecommendation:
         "No automated peer comparison is emitted until the aggregate job publishes a statistically meaningful row.",
     }

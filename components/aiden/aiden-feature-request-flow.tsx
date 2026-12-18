@@ -140,7 +140,7 @@ export function AidenFeatureRequestFlow({
             Feature request · <AidenWordmark size="sm" />
           </h3>
           <p className="text-[11px] text-muted-foreground">
-            Sent to the Equipify team for review — not an operational change in your workspace.
+            Sent to the EQUIP:OPS team for review — not an operational change in your workspace.
           </p>
         </div>
         {step !== "success" ? (

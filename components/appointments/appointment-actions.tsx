@@ -73,7 +73,7 @@ function buildEmail(params: EmailParams): { subject: string; body: string; mailt
 
   const body = `Dear ${params.customerName},
 
-This is a confirmation of your upcoming service appointment with Equipify.ai.
+This is a confirmation of your upcoming service appointment with EQUIP:OPS.
 
 APPOINTMENT DETAILS
 -------------------
@@ -87,7 +87,7 @@ Please ensure the equipment is accessible at the time of service. If you need to
 We look forward to seeing you.
 
 Best regards,
-Equipify Service Team`
+EQUIP:OPS Service Team`
 
   const to = params.customerEmail ?? ""
   const cc = params.ccEmails?.join(",") ?? ""

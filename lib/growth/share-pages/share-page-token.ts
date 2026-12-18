@@ -96,7 +96,7 @@ function sharePageBaseUrl(baseUrl?: string): string {
     process.env.GROWTH_TRACKING_BASE_URL?.trim() ||
     process.env.NEXT_PUBLIC_APP_URL?.trim() ||
     process.env.APP_URL?.trim() ||
-    "https://app.equipify.ai"
+    "https://access.equipops.app"
   ).replace(/\/+$/, "")
 }
 

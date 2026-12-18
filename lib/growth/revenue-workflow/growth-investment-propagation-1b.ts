@@ -88,14 +88,14 @@ const EVIDENCE_TO_ACTIONS: Record<string, readonly string[]> = {
     "identify compliance or inspection obligations",
     "identify service-contract model",
     "identify dispatch, asset, warranty, or documentation workflow",
-    "identify relevant Equipify value proposition",
+    "identify relevant EQUIP:OPS value proposition",
   ],
   outreach_angle: [
     "identify recurring maintenance pain",
     "identify compliance or inspection obligations",
     "identify service-contract model",
     "identify dispatch, asset, warranty, or documentation workflow",
-    "identify relevant Equipify value proposition",
+    "identify relevant EQUIP:OPS value proposition",
   ],
   sufficient_company_context: [
     "inspect About page",

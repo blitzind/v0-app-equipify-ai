@@ -2,7 +2,7 @@
  * Deterministic Contact Intelligence scoring for Equipify Sales SDR workspace.
  */
 ;(function initEquipifyGrowthContactIntelligence() {
-  const LOG_PREFIX = "[Equipify Sales:contact-intelligence]"
+  const LOG_PREFIX = "[EQUIP:OPS Sales:contact-intelligence]"
 
   function trimOrNull(value) {
     const trimmed = typeof value === "string" ? value.trim() : String(value ?? "").trim()
@@ -216,7 +216,7 @@
     if (hasCrmMatch) {
       return {
         next_best_action: "Open CRM record",
-        next_best_action_reason: "This contact is already matched in Equipify CRM.",
+        next_best_action_reason: "This contact is already matched in EQUIP:OPS CRM.",
       }
     }
 
@@ -254,7 +254,7 @@
     }
 
     return {
-      next_best_action: "Add to Equipify",
+      next_best_action: "Add to EQUIP:OPS",
       next_best_action_reason: "Capture this contact to begin account research.",
     }
   }

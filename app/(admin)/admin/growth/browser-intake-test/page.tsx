@@ -138,9 +138,9 @@ export default function AdminGrowthBrowserIntakeTestPage() {
               <Globe size={17} />
             </span>
             <div>
-              <h1 className={PAGE_STANDARD_PAGE_TITLE}>Equipify Sales Test</h1>
+              <h1 className={PAGE_STANDARD_PAGE_TITLE}>EQUIP:OPS Sales Test</h1>
               <p className="text-sm text-muted-foreground">
-                Debug form for the Equipify Sales Chrome extension intake API. Submits operator-captured company and
+                Debug form for the EQUIP:OPS Sales Chrome extension intake API. Submits operator-captured company and
                 contact data into Growth Engine without outreach or sequence enrollment.
               </p>
             </div>

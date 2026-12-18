@@ -174,7 +174,7 @@ function FuzorFeaturedCard({ entry }: { entry: MarketingCatalogEntry }) {
 }
 
 const INTEREST_MODAL_PREVIEW_NOTE =
-  "Preview only — this form does not send data to Equipify servers. Use it to copy what you might send support, or tell your admin what you need."
+  "Preview only — this form does not send data to EQUIP:OPS servers. Use it to copy what you might send support, or tell your admin what you need."
 
 function InterestModal({
   integrationName,
@@ -229,7 +229,7 @@ function InterestModal({
               </div>
               <p className="text-sm font-semibold text-foreground">Captured locally only</p>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                No request was sent to Equipify. If you need this integration, contact your workspace admin or Equipify
+                No request was sent to EQUIP:OPS. If you need this integration, contact your workspace admin or EQUIP:OPS
                 support through your normal channel.
               </p>
               <Button className="mt-2 cursor-pointer" onClick={onClose}>
@@ -312,7 +312,7 @@ function RequestIntegrationModal({ onClose }: { onClose: () => void }) {
           <div>
             <p className="text-base font-semibold text-foreground">Request an Integration</p>
             <p className="text-xs text-muted-foreground mt-0.5">
-              Draft details locally — nothing is submitted to Equipify from this dialog.
+              Draft details locally — nothing is submitted to EQUIP:OPS from this dialog.
             </p>
           </div>
           <button
@@ -438,7 +438,7 @@ export default function IntegrationsPage() {
 
       <PageHeroCard
         title="Integrations"
-        subtitle="What is live in Equipify today vs planned. Use Settings → Integrations for QuickBooks; Billing for Stripe Checkout."
+        subtitle="What is live in EQUIP:OPS today vs planned. Use Settings → Integrations for QuickBooks; Billing for Stripe Checkout."
         icon={Plug}
         featureColor="#2563eb"
         trailing={

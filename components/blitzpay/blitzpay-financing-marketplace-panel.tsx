@@ -105,7 +105,7 @@ export function BlitzpayFinancingMarketplacePanel({ organizationId, orgReady }: 
           <div className="min-w-0">
             <h3 className="text-base font-semibold text-foreground">Financing marketplace</h3>
             <p className="text-sm text-muted-foreground leading-snug">
-              Orchestration and readiness only — Equipify does not lend or hold funds.
+              Orchestration and readiness only — EQUIP:OPS does not lend or hold funds.
             </p>
           </div>
         </div>

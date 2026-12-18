@@ -235,9 +235,9 @@ export const AIDEN_MODULES: AidenModuleDefinition[] = [
 
 const FALLBACK_MODULE: AidenModuleDefinition = {
   id: "equipify",
-  label: "Equipify",
+  label: "EQUIP:OPS",
   routes: [],
-  summary: "Equipify workspace help.",
+  summary: "EQUIP:OPS workspace help.",
   quickPrompts: ["How do I create a work order?", "How do I send an invoice?", "How do I connect QuickBooks?"],
   allowedActions: [{ label: "Open Dashboard", href: "/" }],
 }

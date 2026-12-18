@@ -69,7 +69,7 @@ export function executeGrowthMediaVoiceGenerationDiagnostics(input: {
     personalizationContext: {
       prospectName: "Alex Rivera",
       senderName: "Jordan Lee",
-      senderCompany: "Equipify",
+      senderCompany: "EQUIP:OPS",
     },
   })
   pushCheck(

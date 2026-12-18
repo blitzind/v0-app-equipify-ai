@@ -106,7 +106,7 @@ export function buildWorkOrderTechnicianAssistMessages(params: {
     "- partsAndToolsChecklist: likely consumables/tools by generic description (no ordering or pricing).",
     "- safetyAndEscalation: PPE, lockout/tagout reminders, when to stop and escalate to supervisor or OEM.",
     "- customerSafeWording: professional wording the tech could say aloud or paste into a customer message — must NOT leak internal-only notes, diagnosis confidence, or office/dispatcher commentary.",
-    "- If context is thin, stay general and advise verifying in Equipify / with the shop.",
+    "- If context is thin, stay general and advise verifying in EQUIP:OPS / with the shop.",
     "No markdown. Plain strings only inside arrays and customerSafeWording.",
   ].join("\n")
 

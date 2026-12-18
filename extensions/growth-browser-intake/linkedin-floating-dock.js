@@ -10,7 +10,7 @@
   const lookupCache = window.EquipifyGrowthExtensionLookupCache
 
   if (!storage || !config || !linkedinContext || !linkedinStatus) {
-    console.error("[Equipify Sales:dock] missing content-script dependencies")
+    console.error("[EQUIP:OPS Sales:dock] missing content-script dependencies")
     return
   }
 
@@ -40,13 +40,13 @@
       matched: false,
       context: null,
       status_badge: "not_added",
-      status_badge_label: "Not In Equipify",
+      status_badge_label: "Not In EQUIP:OPS",
     }
   }
 
   function logError(scope, error, details = {}) {
     const message = error instanceof Error ? error.message : String(error ?? "unknown")
-    console.error("[Equipify Sales:dock]", scope, message, details, error)
+    console.error("[EQUIP:OPS Sales:dock]", scope, message, details, error)
   }
 
   function pageKindSupported() {
@@ -187,7 +187,7 @@
     dock.id = DOCK_ID
     dock.className = "equipify-sales-floating-dock"
     dock.setAttribute("role", "complementary")
-    dock.setAttribute("aria-label", "Equipify Sales")
+    dock.setAttribute("aria-label", "EQUIP:OPS Sales")
 
     const stack = document.createElement("div")
     stack.className = "equipify-sales-floating-dock__stack"
@@ -196,14 +196,14 @@
     mainBtn.type = "button"
     mainBtn.className = "equipify-sales-floating-dock__main"
     mainBtn.title = display.matchSummary
-      ? `${display.displayLabel} — ${display.matchSummary}. Open Equipify Sales.`
-      : `${display.displayLabel}. Open Equipify Sales.`
+      ? `${display.displayLabel} — ${display.matchSummary}. Open EQUIP:OPS Sales.`
+      : `${display.displayLabel}. Open EQUIP:OPS Sales.`
     mainBtn.dataset.tone = tone
 
     const logo = document.createElement("img")
     logo.className = "equipify-sales-floating-dock__logo"
     logo.src = LOGO_URL
-    logo.alt = "Equipify Sales"
+    logo.alt = "EQUIP:OPS Sales"
     logo.width = 28
     logo.height = 28
 
@@ -225,7 +225,7 @@
     dragHandle.type = "button"
     dragHandle.className = "equipify-sales-floating-dock__drag"
     dragHandle.title = "Drag to move"
-    dragHandle.setAttribute("aria-label", "Drag Equipify Sales button")
+    dragHandle.setAttribute("aria-label", "Drag EQUIP:OPS Sales button")
     dragHandle.innerHTML = '<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>'
     dragHandle.addEventListener("mousedown", startDrag)
 
@@ -237,8 +237,8 @@
     const hideBtn = document.createElement("button")
     hideBtn.type = "button"
     hideBtn.className = "equipify-sales-floating-dock__hide"
-    hideBtn.title = "Hide Equipify Sales button"
-    hideBtn.setAttribute("aria-label", "Hide Equipify Sales button")
+    hideBtn.title = "Hide EQUIP:OPS Sales button"
+    hideBtn.setAttribute("aria-label", "Hide EQUIP:OPS Sales button")
     hideBtn.innerHTML =
       '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 5c-5 0-9.3 3.1-10.7 7.5 1.4 4.4 5.7 7.5 10.7 7.5s9.3-3.1 10.7-7.5C21.3 8.1 17 5 12 5zm0 12.5a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/><line x1="4" y1="4" x2="20" y2="20" stroke="currentColor" stroke-width="2"/></svg>'
     hideBtn.addEventListener("click", (event) => {
@@ -268,8 +268,8 @@
       if (mainBtn) {
         mainBtn.dataset.tone = tone
         mainBtn.title = display.matchSummary
-          ? `${display.displayLabel} — ${display.matchSummary}. Open Equipify Sales.`
-          : `${display.displayLabel}. Open Equipify Sales.`
+          ? `${display.displayLabel} — ${display.matchSummary}. Open EQUIP:OPS Sales.`
+          : `${display.displayLabel}. Open EQUIP:OPS Sales.`
       }
       return
     }

@@ -91,7 +91,7 @@ export function BlitzpayExecutiveDashboard({ organizationId, orgReady }: Props) 
           <div className="min-w-0">
             <p className="text-sm font-semibold text-foreground">Executive business health</p>
             <p className="text-sm text-muted-foreground leading-relaxed mt-0.5">
-              Deterministic BlitzPay + Equipify signals — no AI, no customer portal data, no payment identifiers.
+              Deterministic BlitzPay + EQUIP:OPS signals — no AI, no customer portal data, no payment identifiers.
             </p>
           </div>
         </div>

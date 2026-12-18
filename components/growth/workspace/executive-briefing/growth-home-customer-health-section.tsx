@@ -14,7 +14,7 @@ export function GrowthHomeCustomerHealthSection({ items }: Props) {
     <section data-qa-section="home-customer-health" className="space-y-4">
       <div>
         <h2 className="text-xl font-semibold tracking-tight">{AI_CS_CUSTOMER_HEALTH_TITLE}</h2>
-        <p className="mt-1 text-sm text-muted-foreground">Human-readable health for Equipify customer accounts.</p>
+        <p className="mt-1 text-sm text-muted-foreground">Human-readable health for EQUIP:OPS customer accounts.</p>
       </div>
       <div className="space-y-3">
         {items.map((item) => (

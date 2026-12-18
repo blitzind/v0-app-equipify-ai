@@ -18,7 +18,7 @@ export function GrowthHomeServiceMissionsSection({ missions }: Props) {
       <div>
         <h2 className="text-xl font-semibold tracking-tight">{AI_DELIVERY_INTELLIGENCE_TITLE}</h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Post-sale visibility for Equipify customer onboarding and adoption — future vision, hidden in v1 by default.
+          Post-sale visibility for EQUIP:OPS customer onboarding and adoption — future vision, hidden in v1 by default.
         </p>
       </div>
       <div className="space-y-4">

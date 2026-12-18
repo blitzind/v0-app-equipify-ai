@@ -1206,7 +1206,7 @@ export const notificationLog: NotificationLogEntry[] = [
     equipmentName: "Cat 320 GC Excavator", customerName: "Summit Construction",
     channel: "SMS", triggerDays: 7, sentAt: "2026-04-27T08:00:00Z",
     recipient: "(216) 555-0812",
-    message: "Equipify: Excavator 320 GC PM due in 7 days (May 4). Reply STOP to opt out.",
+    message: "EQUIP:OPS: Excavator 320 GC PM due in 7 days (May 4). Reply STOP to opt out.",
     status: "Sent",
   },
   {
@@ -2615,7 +2615,7 @@ export const technicians: Technician[] = [
     utilizationPct: 71,
     totalCompleted: 389,
     avgJobDurationHrs: 3.8,
-    bio: "Denise is the most experienced technician on the team with over 8 years at Equipify. She mentors junior technicians and handles escalated repairs across HVAC and complex electrical systems.",
+    bio: "Denise is the most experienced technician on the team with over 8 years at EQUIP:OPS. She mentors junior technicians and handles escalated repairs across HVAC and complex electrical systems.",
     certifications: [
       { name: "EPA 608 Universal", issuer: "Environmental Protection Agency", issuedDate: "2018-04-01", expiryDate: "2028-04-01" },
       { name: "NATE Core", issuer: "NATE", issuedDate: "2019-08-10", expiryDate: "2025-08-10" },

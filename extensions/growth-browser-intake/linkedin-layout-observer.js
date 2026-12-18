@@ -2,7 +2,7 @@
  * Layout observer for manual comparison against other extensions (audit only).
  */
 ;(function initEquipifyGrowthLayoutObserver() {
-  const LOG_PREFIX = "[Equipify Sales:layout-observer]"
+  const LOG_PREFIX = "[EQUIP:OPS Sales:layout-observer]"
   const PANEL_WIDTH_PX = 420
 
   function isHtmlElement(node) {

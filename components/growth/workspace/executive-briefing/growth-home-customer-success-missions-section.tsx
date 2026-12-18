@@ -18,7 +18,7 @@ export function GrowthHomeCustomerSuccessMissionsSection({ missions }: Props) {
       <div>
         <h2 className="text-xl font-semibold tracking-tight">{AI_CUSTOMER_GROWTH_OPPORTUNITIES_TITLE}</h2>
         <p className="mt-1 text-sm text-muted-foreground">
-          Onboarding, adoption, expansion, renewals, and advocacy for Equipify customer accounts.
+          Onboarding, adoption, expansion, renewals, and advocacy for EQUIP:OPS customer accounts.
         </p>
       </div>
       <div className="space-y-4">

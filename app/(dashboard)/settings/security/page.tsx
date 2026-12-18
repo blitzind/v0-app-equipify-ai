@@ -15,7 +15,7 @@ export default function SecurityPage() {
         <Shield className="h-4 w-4" />
         <AlertTitle>Security controls are not connected yet</AlertTitle>
         <AlertDescription className="text-muted-foreground">
-          Two-factor authentication, session timeout, device lists, and security event feeds are planned. Nothing here reads or changes your live Equipify session today — use a strong password, protect your email account, and sign out on shared devices.
+          Two-factor authentication, session timeout, device lists, and security event feeds are planned. Nothing here reads or changes your live EQUIP:OPS session today — use a strong password, protect your email account, and sign out on shared devices.
         </AlertDescription>
       </Alert>
 

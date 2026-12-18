@@ -911,7 +911,7 @@ export function AidenChatPanel({ open, onOpenChange }: AidenChatPanelProps) {
                   message.answer?.classification === "not_built_feature_candidate" &&
                   message.answer.featureRequestDraft ? (
                     <div className="mt-3 rounded-lg border border-sky-500/30 bg-sky-500/10 px-3 py-2 text-xs text-foreground">
-                      <p className="font-medium text-sky-950 dark:text-sky-50">This capability isn&apos;t in Equipify yet.</p>
+                      <p className="font-medium text-sky-950 dark:text-sky-50">This capability isn&apos;t in EQUIP:OPS yet.</p>
                       <p className="mt-1 text-muted-foreground">
                         You can send your idea to our product team — it won&apos;t change anything in your workspace.
                       </p>
@@ -968,7 +968,7 @@ export function AidenChatPanel({ open, onOpenChange }: AidenChatPanelProps) {
                   } else {
                     toast({
                       title: "Feature request sent",
-                      description: "The Equipify team will review your feedback.",
+                      description: "The EQUIP:OPS team will review your feedback.",
                     })
                   }
                 }}

@@ -13,7 +13,7 @@ function buildMergeValues(context: GrowthMediaVoicePersonalizationContext): Reco
     prospectName: context.prospectName ?? "Prospect",
     companyName: context.companyName ?? "Company",
     senderName: context.senderName ?? "Sender",
-    senderCompany: context.senderCompany ?? "Equipify",
+    senderCompany: context.senderCompany ?? "EQUIP:OPS",
     bookingLinkOverride: "",
     customMergeValues: context.customMergeValues ?? {},
     analyticsPreviewMode: true,

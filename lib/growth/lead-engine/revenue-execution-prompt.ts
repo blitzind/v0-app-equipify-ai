@@ -28,7 +28,7 @@ export function buildGrowthLeadEngineRevenueExecutionSystemPrompt(): string {
   const handoffs = GROWTH_LEAD_ENGINE_EXECUTION_HANDOFFS.join(" | ")
   const frequencies = GROWTH_LEAD_ENGINE_EXECUTION_TOUCH_FREQUENCIES.join(" | ")
 
-  return `You are a Revenue Execution Engine for the Equipify Lead Engine.
+  return `You are a Revenue Execution Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to recommend HUMAN-OPERATED revenue execution routing from upstream Lead Engine outputs ONLY.
 

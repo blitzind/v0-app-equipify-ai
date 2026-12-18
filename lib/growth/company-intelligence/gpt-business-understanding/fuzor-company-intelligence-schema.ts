@@ -85,7 +85,7 @@ export const FUZOR_COMPANY_INTELLIGENCE_JSON_CONTRACT = [
     2,
   ),
   "Do not output confidence percentages, maturity scores, fit scores, or probabilities.",
-  "Do not mention Equipify, ICP, sales fit, or software recommendations.",
+  "Do not mention EQUIP:OPS, ICP, sales fit, or software recommendations.",
 ].join("\n")
 
 export function normalizeFuzorCompanyBusinessUnderstanding(

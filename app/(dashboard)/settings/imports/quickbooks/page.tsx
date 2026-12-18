@@ -143,14 +143,14 @@ export default function QuickBooksMigrationPage() {
           QuickBooks continuity
         </h1>
         <p className="text-sm text-muted-foreground mt-1">
-          Import historical QuickBooks data into Equipify. This reads from QuickBooks and will not modify QuickBooks or run
+          Import historical QuickBooks data into EQUIP:OPS. This reads from QuickBooks and will not modify QuickBooks or run
           outbound export sync.
         </p>
       </div>
       <div className="rounded-lg border border-border bg-card p-5 space-y-5">
         <div className="rounded-md border border-[color:var(--status-info)]/30 bg-[color:var(--status-info)]/10 px-3 py-2 text-xs text-muted-foreground">
           <span className="font-semibold text-foreground">Import FROM QuickBooks:</span> bring past customers, items/services,
-          and invoices into Equipify. This does not modify QuickBooks.
+          and invoices into EQUIP:OPS. This does not modify QuickBooks.
         </div>
 
         <div className="grid gap-3 sm:grid-cols-3">

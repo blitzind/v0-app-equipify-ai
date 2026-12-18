@@ -47,7 +47,7 @@ const OBJECTION_RULES: ObjectionRule[] = [
     patterns: [/never heard of/i, /who are you/i, /is this legit/i, /skeptical/i],
     summary: "Trust or credibility concern.",
     suggestedResponseAngle: "Provide verifiable social proof and transparent next steps.",
-    suggestedReplyDraft: "Fair question — we're Equipify. Happy to share references or a brief overview so you can evaluate comfortably.",
+    suggestedReplyDraft: "Fair question — we're EQUIP:OPS. Happy to share references or a brief overview so you can evaluate comfortably.",
     confidence: 0.7,
   },
   {

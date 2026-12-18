@@ -42,7 +42,7 @@ export const DEFAULT_GROWTH_SHARE_PAGE_TEMPLATE_PREVIEW_CONTEXT: GrowthSharePage
     prospectName: "Alex Rivera",
     companyName: "Summit Field Services",
     senderName: "Jordan Lee",
-    senderCompany: "Equipify",
+    senderCompany: "EQUIP:OPS",
     bookingLinkOverride: "",
     customMergeValues: {},
     analyticsPreviewMode: true,

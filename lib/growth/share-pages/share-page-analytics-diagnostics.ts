@@ -176,7 +176,7 @@ export async function executeGrowthSharePageAnalyticsDiagnostics(
     rawToken: created.publicToken,
     eventType: "SHARE_PAGE_SESSION_STARTED",
     sessionKey,
-    pageUrl: "https://app.equipify.ai/p/cert-analytics",
+    pageUrl: "https://access.equipops.app/p/cert-analytics",
   })
   pushCheck(
     checks,

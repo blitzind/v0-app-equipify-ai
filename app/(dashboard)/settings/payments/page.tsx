@@ -430,7 +430,7 @@ function BlitzPaySettingsPageInner() {
         <h1 className={cn(PAGE_STANDARD_PAGE_TITLE, "text-foreground")}>Payments</h1>
         <p className="text-sm text-muted-foreground mt-1 leading-relaxed">
           Connect BlitzPay to accept customer payments, and set workspace-wide payment terms for{" "}
-          <strong className="font-medium text-foreground/90">customer invoices</strong> you create in Equipify.
+          <strong className="font-medium text-foreground/90">customer invoices</strong> you create in EQUIP:OPS.
         </p>
       </div>
 
@@ -440,7 +440,7 @@ function BlitzPaySettingsPageInner() {
           <h2 className="text-base font-semibold text-foreground">BlitzPay</h2>
         </div>
         <p className="text-sm text-muted-foreground mt-1 leading-relaxed">
-          Accept card and ACH payments through Equipify using BlitzPay. This step connects your workspace to a Stripe
+          Accept card and ACH payments through EQUIP:OPS using BlitzPay. This step connects your workspace to a Stripe
           Express account so you can get paid by your customers. Card charges and ACH collection arrive in a later
           release — for now, complete onboarding and keep this status current.
         </p>
@@ -570,7 +570,7 @@ function BlitzPaySettingsPageInner() {
 
               <p className="text-xs font-semibold">BlitzPay fee policy</p>
               <p className="text-[11px] text-muted-foreground leading-relaxed">
-                BlitzPay online payment fees are managed by Equipify. If enabled for your account, customers will see
+                BlitzPay online payment fees are managed by EQUIP:OPS. If enabled for your account, customers will see
                 the processing fee before paying online.
               </p>
               <p className="text-xs font-semibold">Accepted payment methods</p>
@@ -646,7 +646,7 @@ function BlitzPaySettingsPageInner() {
               </label>
               <p className="text-xs font-semibold pt-2 border-t border-border mt-2">Revenue acceleration (Phase 2O)</p>
               <p className="text-[11px] text-muted-foreground leading-relaxed">
-                Financing workflows are provider-agnostic placeholders — Equipify does not make lending decisions.
+                Financing workflows are provider-agnostic placeholders — EQUIP:OPS does not make lending decisions.
                 Installment plans schedule expectations; payments still post through BlitzPay and standard invoice
                 payments.
               </p>
@@ -773,7 +773,7 @@ function BlitzPaySettingsPageInner() {
                       {launchTechnicalItems && launchTechnicalItems.length > 0 ? (
                         <details className="rounded-md border border-border/80 bg-muted/20 px-2 py-1.5 text-[11px]">
                           <summary className="cursor-pointer font-medium text-foreground select-none">
-                            Technical details (Equipify platform)
+                            Technical details (EQUIP:OPS platform)
                           </summary>
                           <p className="text-muted-foreground mt-1.5 mb-1 leading-relaxed">
                             Environment variables, schema probe output, and migration-related signals. For full org-wide

@@ -218,24 +218,24 @@ const PROOF_BLOCKS: MessageBlockTemplate[] = [
     id: "capacity_proof",
     label: "Capacity proof",
     variants: [
-      "Equipify helps teams reduce dispatch friction and keep more jobs moving without adding admin overhead.",
-      "Teams use Equipify to tighten dispatch handoffs and keep service work visible as volume grows.",
+      "EQUIP:OPS helps teams reduce dispatch friction and keep more jobs moving without adding admin overhead.",
+      "Teams use EQUIP:OPS to tighten dispatch handoffs and keep service work visible as volume grows.",
     ],
   },
   {
     id: "workflow_proof",
     label: "Workflow proof",
     variants: [
-      "Equipify gives operators one workflow for scheduling, dispatch, and service follow-up.",
-      "Operators use Equipify to replace manual status checks with a clearer service workflow.",
+      "EQUIP:OPS gives operators one workflow for scheduling, dispatch, and service follow-up.",
+      "Operators use EQUIP:OPS to replace manual status checks with a clearer service workflow.",
     ],
   },
   {
     id: "field_ops_proof",
     label: "Field ops proof",
     variants: [
-      "Equipify helps field teams coordinate jobs, technician updates, and customer follow-up in one place.",
-      "Field teams use Equipify to keep dispatch, job status, and follow-up aligned.",
+      "EQUIP:OPS helps field teams coordinate jobs, technician updates, and customer follow-up in one place.",
+      "Field teams use EQUIP:OPS to keep dispatch, job status, and follow-up aligned.",
     ],
   },
 ]

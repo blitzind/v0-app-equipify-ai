@@ -158,7 +158,7 @@ export function GrowthAiTeammateSettingsPanel() {
           <div className="mt-4 space-y-1 rounded-lg border border-dashed border-border/60 bg-muted/20 p-4">
             <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Role</p>
             <p className="font-medium">{AI_TEAMMATE_DEFAULT_ROLE}</p>
-            <p className="text-xs text-muted-foreground">Managed by Equipify</p>
+            <p className="text-xs text-muted-foreground">Managed by EQUIP:OPS</p>
           </div>
         </GrowthSettingsCard>
       </AiTeammateSettingsSection>

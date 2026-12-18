@@ -2,7 +2,7 @@
  * Deterministic Opportunity Intelligence scoring for Equipify Sales.
  */
 ;(function initEquipifyGrowthOpportunityIntelligence() {
-  const LOG_PREFIX = "[Equipify Sales:opportunity-intelligence]"
+  const LOG_PREFIX = "[EQUIP:OPS Sales:opportunity-intelligence]"
 
   const INDUSTRY_KEYWORDS = [
     /\bservices?\b/,
@@ -252,7 +252,7 @@
 
   function buildCrmContext(input) {
     const parts = []
-    if (input.has_crm_match) parts.push("Matched lead in Equipify")
+    if (input.has_crm_match) parts.push("Matched lead in EQUIP:OPS")
     if ((input.existing_crm_contacts_count ?? 0) > 0) {
       parts.push(`${input.existing_crm_contacts_count} CRM contact${input.existing_crm_contacts_count === 1 ? "" : "s"}`)
     }

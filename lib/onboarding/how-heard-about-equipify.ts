@@ -68,14 +68,14 @@ export function parseHowHeardAboutEquipifyInput(args: {
   if (!raw) {
     const otherOnly = typeof args.other === "string" ? args.other.trim() : ""
     if (otherOnly) {
-      return { ok: false, message: "Select how you heard about Equipify, or leave both fields blank." }
+      return { ok: false, message: "Select how you heard about EQUIP:OPS, or leave both fields blank." }
     }
     return { ok: true, value: null, other: null }
   }
 
   const normalized = raw.toLowerCase()
   if (!isHowHeardAboutEquipifyValue(normalized)) {
-    return { ok: false, message: "Please choose a valid option for how you heard about Equipify." }
+    return { ok: false, message: "Please choose a valid option for how you heard about EQUIP:OPS." }
   }
 
   const otherRaw = typeof args.other === "string" ? args.other.trim().slice(0, OTHER_MAX) : ""

@@ -215,7 +215,7 @@ function payoutSummary(input: BlitzpayStripeLiveReadinessInput): string {
 
 function disputeSummary(input: BlitzpayStripeLiveReadinessInput): string {
   if (input.openDisputesCount <= 0) {
-    return "Dispute exposure: no open disputes in Equipify’s bounded dispute sample for this org."
+    return "Dispute exposure: no open disputes in EQUIP:OPS’s bounded dispute sample for this org."
   }
   if (input.openDisputesCount >= 4 || input.openDisputesAmountCents >= 50_000_00) {
     return `Dispute exposure: elevated — ${String(input.openDisputesCount)} open dispute(s) with material contested balance (staff review).`

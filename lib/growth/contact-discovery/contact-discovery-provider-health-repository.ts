@@ -251,9 +251,9 @@ export async function runGrowthPdlTestLookup(input: {
     linkedin_url: row.linkedin_url ?? null,
     confidence: row.confidence ?? null,
     verification_hint: row.email
-      ? "Email present — Equipify verification runs after merge."
+      ? "Email present — EQUIP:OPS verification runs after merge."
       : row.phone
-        ? "Phone present — Equipify verification runs after merge."
+        ? "Phone present — EQUIP:OPS verification runs after merge."
         : "Name/title only — verify before outreach.",
   }))
 

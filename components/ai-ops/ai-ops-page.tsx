@@ -124,7 +124,7 @@ export function AiOpsPage() {
     <div className="space-y-6">
       <PageHeroCard
         title="AI Operations"
-        subtitle="Operational recommendations from your live data. Use the command center for lifecycle, timelines, and approval-based actions — Equipify never sends customer emails or mutates records without your explicit confirmation."
+        subtitle="Operational recommendations from your live data. Use the command center for lifecycle, timelines, and approval-based actions — EQUIP:OPS never sends customer emails or mutates records without your explicit confirmation."
         icon={Brain}
         featureColor="#7c3aed"
       />

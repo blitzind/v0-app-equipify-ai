@@ -81,7 +81,7 @@ function buildMergeValues(input: GrowthMediaMeetingReadinessInput): Record<strin
     prospectName: input.prospectName ?? "Prospect",
     companyName: input.companyName ?? "Company",
     senderName: "Sender",
-    senderCompany: "Equipify",
+    senderCompany: "EQUIP:OPS",
     bookingLinkOverride: "",
     customMergeValues: {},
     analyticsPreviewMode: true,

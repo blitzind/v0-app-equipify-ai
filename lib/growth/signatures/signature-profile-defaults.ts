@@ -3,7 +3,7 @@
 import type { GrowthSenderProfile } from "@/lib/growth/signatures/signature-types"
 import type { SignatureRenderInput } from "@/lib/growth/signatures/signature-template-render"
 
-export const GROWTH_SIGNATURE_DEFAULT_COMPANY_NAME = "Equipify.ai" as const
+export const GROWTH_SIGNATURE_DEFAULT_COMPANY_NAME = "EQUIP:OPS" as const
 export const GROWTH_SIGNATURE_DEFAULT_BOOKING_LABEL = "Schedule a 15-minute demo" as const
 
 export const GROWTH_SIGNATURE_TOGGLES_DEFAULT = {

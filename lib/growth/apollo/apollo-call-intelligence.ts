@@ -94,7 +94,7 @@ export function buildApolloCallIntelligence(
 
   return {
     qa_marker: APOLLO_CALL_INTELLIGENCE_QA_MARKER,
-    opening_angle: openingParts.join(" ") || `Introduce Equipify relevance for ${company}.`,
+    opening_angle: openingParts.join(" ") || `Introduce EQUIP:OPS relevance for ${company}.`,
     likely_pain_points: painPoints.length
       ? painPoints
       : ["Equipment service coordination and uptime visibility (generic — limited research)."],

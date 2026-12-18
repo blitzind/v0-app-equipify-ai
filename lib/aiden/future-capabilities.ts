@@ -35,7 +35,7 @@ export const AIDEN_FUTURE_CAPABILITIES: AidenFutureCapability[] = [
     id: "ai_generated_sops",
     label: "AI-Generated SOPs",
     status: "planned",
-    note: "Reserved for future SOP drafts generated from Equipify workflows.",
+    note: "Reserved for future SOP drafts generated from EQUIP:OPS workflows.",
   },
   {
     id: "customer_facing_support_agent",

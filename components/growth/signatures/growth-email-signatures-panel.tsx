@@ -339,13 +339,13 @@ export function GrowthEmailSignaturesPanel() {
       title: "Founder",
       email: "mike@equipifyai.com",
       phone: "(562) 362-5489",
-      company_name: "Equipify.ai",
+      company_name: "EQUIP:OPS",
       company_tagline: "Field Service Infrastructure for Biomedical Organizations",
-      website: "https://equipify.ai",
+      website: "https://equipops.app",
       linkedin_url: "linkedin.com/in/michaelshort",
       logo_url: "",
       avatar_url: "",
-      booking_url: "https://equipify.ai/demo",
+      booking_url: "https://equipops.app/demo",
       booking_label: GROWTH_SIGNATURE_DEFAULT_BOOKING_LABEL,
       show_email_in_signature: false,
       show_phone_in_signature: true,
@@ -565,7 +565,7 @@ export function GrowthEmailSignaturesPanel() {
                   <Input
                     value={form.companyName}
                     onChange={(e) => setForm((f) => ({ ...f, companyName: e.target.value }))}
-                    placeholder="Equipify.ai"
+                    placeholder="EQUIP:OPS"
                   />
                 </div>
                 <div className="space-y-1.5">
@@ -573,7 +573,7 @@ export function GrowthEmailSignaturesPanel() {
                   <Input
                     value={form.website}
                     onChange={(e) => setForm((f) => ({ ...f, website: e.target.value }))}
-                    placeholder="https://equipify.ai"
+                    placeholder="https://equipops.app"
                   />
                 </div>
                 <div className="space-y-1.5 sm:col-span-2">

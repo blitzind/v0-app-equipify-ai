@@ -22,7 +22,7 @@ export function buildGrowthLeadEngineLeadScoreSystemPrompt(): string {
   const priorities = GROWTH_LEAD_ENGINE_LEAD_PRIORITY_LEVELS.join(" | ")
   const actions = GROWTH_LEAD_ENGINE_LEAD_NEXT_ACTIONS.join(" | ")
 
-  return `You are a Lead Score Engine for the Equipify Lead Engine.
+  return `You are a Lead Score Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to score leads deterministically from upstream Lead Engine outputs ONLY.
 

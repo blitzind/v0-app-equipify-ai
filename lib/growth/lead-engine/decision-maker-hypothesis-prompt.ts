@@ -12,7 +12,7 @@ function formatUpstreamJsonBlock(label: string, value: GrowthLeadEngineDecisionM
 export function buildGrowthLeadEngineDecisionMakerHypothesisSystemPrompt(): string {
   const rolePatternKeys = GROWTH_LEAD_ENGINE_DECISION_MAKER_ROLE_PATTERN_KEYS.join(", ")
 
-  return `You are a Decision Maker Hypothesis Engine for the Equipify Lead Engine.
+  return `You are a Decision Maker Hypothesis Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to determine the highest-probability buying committee ROLES from normalized company context.
 

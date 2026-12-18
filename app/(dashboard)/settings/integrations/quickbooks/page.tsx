@@ -636,8 +636,8 @@ function QuickBooksIntegrationPageInner() {
         <CardHeader className="pb-2">
           <CardTitle className="text-base">Mapped records</CardTitle>
           <CardDescription>
-            QuickBooks entity IDs stored per Equipify record. Badges reflect last sync state (stale = changed in
-            Equipify since the last successful push).
+            QuickBooks entity IDs stored per EQUIP:OPS record. Badges reflect last sync state (stale = changed in
+            EQUIP:OPS since the last successful push).
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-3">

@@ -155,7 +155,7 @@ export default function ApiDevelopersSettingsPage() {
           <h2 className="text-lg font-semibold text-foreground">API / Developers</h2>
         </div>
         <p className="text-sm text-muted-foreground leading-relaxed max-w-2xl">
-          Developer access lets your team connect Equipify with approved external systems using secure API keys and
+          Developer access lets your team connect EQUIP:OPS with approved external systems using secure API keys and
           signed webhooks.
         </p>
       </div>

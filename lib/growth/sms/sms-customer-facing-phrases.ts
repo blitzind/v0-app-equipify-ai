@@ -62,15 +62,15 @@ export const BLOCKED_CUSTOMER_FACING_TERMS: RegExp[] = [
 
 const BENEFIT_BY_THEME: Record<ResearchTheme, string> = {
   dispatch_scheduling:
-    "Equipify helps service teams manage scheduling, dispatching, customer communication, and invoicing in one place.",
+    "EQUIP:OPS helps service teams manage scheduling, dispatching, customer communication, and invoicing in one place.",
   communication:
-    "Equipify helps service teams keep customer communication, scheduling, and follow-ups organized in one place.",
+    "EQUIP:OPS helps service teams keep customer communication, scheduling, and follow-ups organized in one place.",
   invoicing:
-    "Equipify helps service teams connect field work, customer updates, and invoicing without juggling separate tools.",
+    "EQUIP:OPS helps service teams connect field work, customer updates, and invoicing without juggling separate tools.",
   field_service:
-    "Equipify helps field service teams run scheduling, dispatch, customer communication, and invoicing from one platform.",
+    "EQUIP:OPS helps field service teams run scheduling, dispatch, customer communication, and invoicing from one platform.",
   general:
-    "Equipify helps service teams simplify day-to-day operations — scheduling, dispatch, customer communication, and invoicing.",
+    "EQUIP:OPS helps service teams simplify day-to-day operations — scheduling, dispatch, customer communication, and invoicing.",
 }
 
 const CALL_QUESTION_BY_THEME: Record<ResearchTheme, string> = {
@@ -212,7 +212,7 @@ export function toCustomerFacingEmailFollowUpSummary(kind: string, contactLabel:
     case "send_details_by_email":
       return `${contactLabel}: follow up with a concise email that answers their question — you send manually.`
     case "send_short_overview":
-      return `${contactLabel}: email a brief overview of how Equipify can help — you send manually.`
+      return `${contactLabel}: email a brief overview of how EQUIP:OPS can help — you send manually.`
     case "send_scheduling_link":
       return `${contactLabel}: email a scheduling link or offer 2–3 times — you send manually.`
     case "send_proposal_context":

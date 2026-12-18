@@ -297,7 +297,7 @@ export function mapApolloPersonToContactDiscoveryRaw(
       apollo_last_name_source: person.apollo_name_fields?.last_name_source ?? null,
       apollo_last_name_obfuscated_present: Boolean(asTrimmedString(person.last_name_obfuscated)),
       equipify_ranking_note:
-        "Raw Apollo ordering ignored — Equipify contact-native ranking applies after merge.",
+        "Raw Apollo ordering ignored — EQUIP:OPS contact-native ranking applies after merge.",
     },
   }
 }

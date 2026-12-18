@@ -44,7 +44,7 @@ function scoreSellerKnowledgeCompleteness(
   else missing.push("Approved Business Profile")
 
   if (isEquipifyMasterKnowledgeEnriched(profile)) points += 2
-  else missing.push("Equipify master knowledge enrichment")
+  else missing.push("EQUIP:OPS master knowledge enrichment")
 
   if (profile?.businessStrategy?.messaging.elevatorPitch?.trim()) points += 1
   else missing.push("Business Strategy elevator pitch")

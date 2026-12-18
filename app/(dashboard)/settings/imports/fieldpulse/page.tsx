@@ -81,7 +81,7 @@ const FIELD_PULSE_TYPES: Array<{
     templateKind: "invoice",
     title: "Import FieldPulse historical invoices",
     description:
-      "Preserve FieldPulse invoice numbers, totals, balances, dates, and status as historical Equipify invoices. Emails and QuickBooks export sync are not triggered.",
+      "Preserve FieldPulse invoice numbers, totals, balances, dates, and status as historical EQUIP:OPS invoices. Emails and QuickBooks export sync are not triggered.",
   },
   {
     value: "quote",
@@ -91,7 +91,7 @@ const FIELD_PULSE_TYPES: Array<{
     templateKind: "quote",
     title: "Import FieldPulse quotes",
     description:
-      "Normalize quote and estimate exports with the Equipify template, then preview mapping. Quote row commits are staged for a follow-up release — templates are ready today.",
+      "Normalize quote and estimate exports with the EQUIP:OPS template, then preview mapping. Quote row commits are staged for a follow-up release — templates are ready today.",
   },
 ]
 
@@ -138,7 +138,7 @@ export default function FieldPulseMigrationPage() {
               automations, or sync imported invoices to QuickBooks.
             </p>
             <p className="mt-3 text-sm text-muted-foreground">
-              Download a template, match your exported FieldPulse columns to Equipify&apos;s fields, then upload the cleaned
+              Download a template, match your exported FieldPulse columns to EQUIP:OPS&apos;s fields, then upload the cleaned
               CSV for preview.
             </p>
           </div>

@@ -67,7 +67,7 @@ export function GrowthAiTeammateOnboardingDialog() {
         {step === "welcome" ? (
           <>
             <DialogHeader>
-              <DialogTitle>Welcome to Equipify Sales</DialogTitle>
+              <DialogTitle>Welcome to EQUIP:OPS Sales</DialogTitle>
               <DialogDescription>
                 Your AI sales teammate researches accounts, prepares outreach, and brings you drafts to approve — you stay in control.
               </DialogDescription>

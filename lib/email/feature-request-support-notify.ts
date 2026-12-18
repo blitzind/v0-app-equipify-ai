@@ -48,7 +48,7 @@ export async function notifySupportNewFeatureRequest(params: FeatureRequestSuppo
     return
   }
 
-  const subject = `[Equipify] Feature request · ${params.title.slice(0, 80)}${params.title.length > 80 ? "…" : ""}`
+  const subject = `[EQUIP:OPS] Feature request · ${params.title.slice(0, 80)}${params.title.length > 80 ? "…" : ""}`
 
   const metaRows = [
     ["Submitted at (UTC)", params.submittedAtIso],

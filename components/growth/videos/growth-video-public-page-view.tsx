@@ -82,7 +82,7 @@ export function GrowthVideoPublicPageView({ page }: { page: GrowthVideoPublicPag
             // eslint-disable-next-line @next/next/no-img-element
             <img src={page.branding.logoUrl} alt="" className="h-10 w-auto object-contain" />
           ) : (
-            <div className="text-sm font-semibold tracking-wide text-slate-300">Equipify</div>
+            <div className="text-sm font-semibold tracking-wide text-slate-300">EQUIP:OPS</div>
           )}
         </header>
 

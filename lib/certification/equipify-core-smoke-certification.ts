@@ -908,7 +908,7 @@ async function runPortalSmokeChecks(
 
 export function renderSmokeCertificationMarkdown(report: SmokeCertReport): string {
   const lines: string[] = [
-    "# Equipify Core Smoke Certification (EC-7)",
+    "# EQUIP:OPS Core Smoke Certification (EC-7)",
     "",
     `**QA marker:** \`${report.qa_marker}\``,
     `**Production host:** ${report.production_host}`,

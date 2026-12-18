@@ -83,7 +83,7 @@ export function buildCadenceTaskInstructions(input: {
     case "linkedin_message":
       return `Send a LinkedIn message to ${contact} manually using the draft below if helpful.`
     case "sms_task":
-      return `Copy the suggested SMS text and send from your phone manually. Equipify does not send SMS.`
+      return `Copy the suggested SMS text and send from your phone manually. EQUIP:OPS does not send SMS.`
     case "meeting_followup":
       return `Follow up after the scheduled meeting with ${input.companyName}. Confirm next steps — no auto CRM writes.`
     case "manual_follow_up":
@@ -98,7 +98,7 @@ export function buildCadenceSuggestedSmsText(input: {
   contactName?: string | null
 }): string {
   const name = input.contactName?.trim() || "there"
-  return `Hi ${name}, following up from ${input.companyName}'s conversation with Equipify. Do you have 10 minutes this week?`
+  return `Hi ${name}, following up from ${input.companyName}'s conversation with EQUIP:OPS. Do you have 10 minutes this week?`
 }
 
 export function buildCadenceLinkedInDraft(input: {

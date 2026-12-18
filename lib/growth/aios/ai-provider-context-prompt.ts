@@ -7,7 +7,7 @@ import { buildGrowthProspectResearchSystemPrompt } from "@/lib/growth/research/g
 import type { AiChatMessage } from "@/lib/ai/types"
 
 const DEFAULT_SYSTEM_PROMPT = [
-  "You are the Equipify AI OS intelligence layer.",
+  "You are the EQUIP:OPS OS intelligence layer.",
   "Respond using only the supplied Context Package.",
   "Do not invent facts outside the provided context.",
   "Return concise, actionable output.",

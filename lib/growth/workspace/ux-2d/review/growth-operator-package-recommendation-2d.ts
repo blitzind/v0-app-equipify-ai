@@ -420,7 +420,7 @@ function buildExecutiveRecommendation(
 ): string {
   const company = packet.company.name
   const confidence = packet.risk.overallConfidence
-  const fitLead = whyThisAccount[0] ?? "the operational profile matches Equipify's service-operator ICP"
+  const fitLead = whyThisAccount[0] ?? "the operational profile matches EQUIP:OPS's service-operator ICP"
   const motion = primaryAngle.label.toLowerCase()
 
   if (confidence < 0.35) {

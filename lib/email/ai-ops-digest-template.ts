@@ -166,7 +166,7 @@ function recommendationRowHtml(rec: Recommendation, appUrl: string): string {
       <p style="margin:6px 0 4px;font-size:14px;font-weight:600;color:#0f172a;">${escapeHtml(rec.title)}</p>
       <p style="margin:0;font-size:12px;color:#475569;line-height:1.5;">${escapeHtml(rec.explanation)}${metricLabel}${entityLabel}</p>
       <p style="margin:8px 0 0;font-size:12px;">
-        <a href="${escapeHtml(href)}" style="color:#6d28d9;text-decoration:none;font-weight:600;">Open in Equipify →</a>
+        <a href="${escapeHtml(href)}" style="color:#6d28d9;text-decoration:none;font-weight:600;">Open in EQUIP:OPS →</a>
       </p>
     </td>
   </tr>
@@ -187,7 +187,7 @@ function categoriesHtml(payload: DigestPayload, appUrl: string): string {
 </li>`
         })
         .join("")
-      const more = items.length > tail.length ? `<li style="margin:4px 0;font-size:11px;color:#94a3b8;">+ ${items.length - tail.length} more in Equipify</li>` : ""
+      const more = items.length > tail.length ? `<li style="margin:4px 0;font-size:11px;color:#94a3b8;">+ ${items.length - tail.length} more in EQUIP:OPS</li>` : ""
       return `
 <div style="margin:14px 0;">
   <p style="margin:0 0 4px;font-size:11px;text-transform:uppercase;letter-spacing:0.06em;color:#6d28d9;font-weight:600;">${escapeHtml(CATEGORY_LABEL[category])}</p>

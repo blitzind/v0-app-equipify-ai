@@ -27,7 +27,7 @@ function formatUtc(iso: string): string {
  * Full Markdown document for ChatGPT / GPT project planning. No secrets or env values.
  */
 export function getEquipifyMasterContext(): string {
-  return `# Equipify Master Context Doc
+  return `# EQUIP:OPS Master Context Doc
 
 ## Last Updated
 ${formatUtc(MASTER_CONTEXT_LAST_UPDATED_ISO)}

@@ -95,7 +95,7 @@ function LoginPageInner() {
       <div className="hidden lg:flex lg:w-[480px] xl:w-[560px] flex-col justify-between p-12"
         style={{ background: "#0f172a" }}>
         <div className="flex items-center gap-2.5">
-          <Link href="https://equipify.ai" className="w-full max-w-[198px] cursor-pointer">
+          <Link href="https://equipops.app" className="w-full max-w-[198px] cursor-pointer">
             <BrandLogo
               priority
               sizes="(min-width: 768px) 198px, 182px"
@@ -105,7 +105,7 @@ function LoginPageInner() {
         </div>
         <div>
           <blockquote className="text-2xl font-medium leading-relaxed mb-6" style={{ color: "#e2e8f0" }}>
-            &ldquo;Equipify cut our equipment downtime by 40% in the first 90 days. The AI insights pay for themselves.&rdquo;
+            &ldquo;EQUIP:OPS cut our equipment downtime by 40% in the first 90 days. The AI insights pay for themselves.&rdquo;
           </blockquote>
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-full flex items-center justify-center text-sm font-semibold text-white"
@@ -130,7 +130,7 @@ function LoginPageInner() {
         <div className="w-full max-w-[400px]">
           {/* Mobile logo */}
           <div className="mb-8 lg:hidden rounded-xl bg-[#0F172A] px-4 py-3">
-            <Link href="https://equipify.ai" className="mx-auto block w-full max-w-[198px] cursor-pointer">
+            <Link href="https://equipops.app" className="mx-auto block w-full max-w-[198px] cursor-pointer">
               <BrandLogo
                 priority
                 sizes="(min-width: 768px) 198px, 182px"

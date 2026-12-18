@@ -93,7 +93,7 @@ export function MarkHandledButton({
       <PopoverContent align="start" className="w-72 p-3">
         <p className="text-xs font-semibold mb-1">What did you do?</p>
         <p className="text-[11px] text-muted-foreground mb-2 leading-snug">
-          Optional. Used in the weekly digest activity recap. Equipify will not change any
+          Optional. Used in the weekly digest activity recap. EQUIP:OPS will not change any
           records or send messages — this is just a note for your team.
         </p>
         <Textarea

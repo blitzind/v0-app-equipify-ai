@@ -947,7 +947,7 @@ function BillingPageContent() {
               <h4 className="text-xs font-semibold text-foreground">Change or cancel plan</h4>
               <p className="text-xs text-muted-foreground leading-relaxed">
                 <span className="font-medium text-foreground">Compare and change plan:</span> choose a plan on this page
-                to start checkout (you may leave Equipify briefly for secure payment).
+                to start checkout (you may leave EQUIP:OPS briefly for secure payment).
               </p>
               <Button type="button" variant="outline" size="sm" className="w-full sm:w-auto" onClick={handleComparePlansFromManageBilling}>
                 Compare plans on this page
@@ -1027,7 +1027,7 @@ function BillingPageContent() {
 
           <div className="flex shrink-0 flex-col gap-3 border-t border-border bg-background px-5 py-4">
             <p className="text-[10px] text-muted-foreground leading-snug text-center sm:text-left">
-              You will be billed by Blitz Industries, Inc., the parent company of Equipify.ai.
+              You will be billed by Short Operations, Inc., the parent company of EQUIP:OPS.
             </p>
           </div>
         </DialogContent>
@@ -1035,10 +1035,10 @@ function BillingPageContent() {
 
       {/* Equipify account subscription billing — customer invoice defaults live under Settings → Payments */}
       <div className="rounded-lg border border-border bg-muted/15 px-4 py-3">
-        <h2 className="text-sm font-semibold text-foreground">Equipify subscription & account billing</h2>
+        <h2 className="text-sm font-semibold text-foreground">EQUIP:OPS subscription & account billing</h2>
         <p className="text-xs text-muted-foreground mt-1 leading-relaxed">
-          Manage your workspace plan, saved payment method, and Equipify subscription invoices. Defaults for{" "}
-          <strong className="font-medium text-foreground/90">customer invoices</strong> you issue in Equipify live under{" "}
+          Manage your workspace plan, saved payment method, and EQUIP:OPS subscription invoices. Defaults for{" "}
+          <strong className="font-medium text-foreground/90">customer invoices</strong> you issue in EQUIP:OPS live under{" "}
           <Link href="/settings/payments" className="text-primary font-medium underline-offset-4 hover:underline">
             Settings → Payments
           </Link>{" "}
@@ -1515,7 +1515,7 @@ function BillingPageContent() {
 
         <div className="px-6 pt-5 pb-1">
           <p className="text-xs text-muted-foreground">
-            Equipify helps reduce admin work, recover missed service revenue, and automate operations with built-in AI.
+            EQUIP:OPS helps reduce admin work, recover missed service revenue, and automate operations with built-in AI.
           </p>
         </div>
 

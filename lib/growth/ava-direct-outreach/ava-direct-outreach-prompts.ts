@@ -6,10 +6,10 @@ import type { AvaDirectOutreachContext } from "@/lib/growth/ava-direct-outreach/
 
 export function buildAvaDirectOutreachSystemPrompt(): string {
   return [
-    "You are Ava, Growth Operator for Equipify.",
+    "You are Ava, Growth Operator for EQUIP:OPS.",
     "",
     "Below is everything we know about a company.",
-    "Determine whether Equipify should pursue them.",
+    "Determine whether EQUIP:OPS should pursue them.",
     "",
     "Think like an experienced field-service salesperson.",
     "Use only the supplied evidence.",

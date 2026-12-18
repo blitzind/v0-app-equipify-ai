@@ -15,7 +15,7 @@ function initIntakeApp(options) {
   const lookupCache = window.EquipifyGrowthExtensionLookupCache
   const extensionVersion = window.EquipifyGrowthExtensionVersion
   const panelLoad = window.EquipifyGrowthPanelLoad
-  const logPrefix = `[Equipify Sales:${surface}]`
+  const logPrefix = `[EQUIP:OPS Sales:${surface}]`
 
   window.__equipifyOpenLeadAdmin = (leadId) => {
     if (!leadId) return
@@ -163,7 +163,7 @@ function initIntakeApp(options) {
     logInfo("bootstrap_terminal", { label: terminal.label, tabUrl, matched: crmPayload?.matched === true })
   }
 
-  function showFallbackError(message = "Could not read this page. Reload LinkedIn or re-open Equipify Sales.") {
+  function showFallbackError(message = "Could not read this page. Reload LinkedIn or re-open EQUIP:OPS Sales.") {
     setCaptureStatus("Error", "status-error")
     if (els.bootstrapLoading) {
       const span = els.bootstrapLoading.querySelector("span:last-child")
@@ -202,7 +202,7 @@ function initIntakeApp(options) {
       matched: false,
       context: null,
       status_badge: "not_added",
-      status_badge_label: "Not In Equipify",
+      status_badge_label: "Not In EQUIP:OPS",
     }
   }
 
@@ -462,7 +462,7 @@ function initIntakeApp(options) {
         matched: false,
         context: null,
         status_badge: "not_added",
-        status_badge_label: "Not In Equipify",
+        status_badge_label: "Not In EQUIP:OPS",
         error_status: 0,
         error: "crm_context_timeout",
         message: "CRM lookup timed out.",
@@ -477,7 +477,7 @@ function initIntakeApp(options) {
         context: null,
         status_badge: response.status === 403 ? "needs_review" : "not_added",
         status_badge_label:
-          response.status === 403 ? "Not authorized" : "Not In Equipify",
+          response.status === 403 ? "Not authorized" : "Not In EQUIP:OPS",
         error_status: response.status,
         error: body?.error ?? "crm_context_failed",
         message: body?.message ?? "Could not load CRM context.",
@@ -510,7 +510,7 @@ function initIntakeApp(options) {
       visibleLinkedInPeople: state.visibleLinkedInPeople ?? [],
     }
 
-    console.log("[Equipify Sales:inpage]", "render_input_payload", {
+    console.log("[EQUIP:OPS Sales:inpage]", "render_input_payload", {
       hasDetected: Boolean(state.detected),
       contact: state.detected?.contact_name ?? null,
       company: state.detected?.company_name ?? null,
@@ -563,7 +563,7 @@ function initIntakeApp(options) {
     const matched = crmPayload?.matched === true && state.crmContext
     const display =
       linkedinStatus?.resolveProspectDisplayBadge?.(crmPayload) ?? {
-        displayLabel: crmPayload?.status_badge_label ?? "Not In Equipify",
+        displayLabel: crmPayload?.status_badge_label ?? "Not In EQUIP:OPS",
         emoji: "⚪",
         tone: "neutral",
         matchSummary: state.crmContext?.match_summary ?? null,
@@ -588,9 +588,9 @@ function initIntakeApp(options) {
     if (els.linkedinStatusContext) els.linkedinStatusContext.textContent = contextParts.join(" · ")
 
     if (crmPayload?.error_status === 403) {
-      showFallbackError("Not authorized. Sign in to Equipify as a platform admin, then retry.")
+      showFallbackError("Not authorized. Sign in to EQUIP:OPS as a platform admin, then retry.")
     } else if (crmPayload?.error_status) {
-      showFallbackError("Could not read this page. Reload LinkedIn or re-open Equipify Sales.")
+      showFallbackError("Could not read this page. Reload LinkedIn or re-open EQUIP:OPS Sales.")
     }
 
     const profileName =
@@ -1100,7 +1100,7 @@ function initIntakeApp(options) {
         crmPayload = defaultCrmPayload()
         panelLoad?.showPartialRetry?.(
           "contact-intelligence",
-          "CRM lookup timed out. Profile is shown — refresh to retry Equipify match.",
+          "CRM lookup timed out. Profile is shown — refresh to retry EQUIP:OPS match.",
         )
         panelLoad?.showPartialRetry?.(
           "opportunity-intelligence",
@@ -1132,7 +1132,7 @@ function initIntakeApp(options) {
     const nextUrl = payload.tabUrl ?? payload.metadata?.source_url ?? null
     const urlChanged = Boolean(nextUrl && nextUrl !== state.inpageTabUrl)
     const metadata = payload.metadata ?? null
-    console.log("[Equipify Sales:inpage]", "sidebar_context_received", {
+    console.log("[EQUIP:OPS Sales:inpage]", "sidebar_context_received", {
       hasMetadata: Boolean(metadata),
       contact: metadata?.contact_name ?? null,
       title: metadata?.job_title ?? metadata?.title ?? metadata?.headline ?? null,
@@ -1234,7 +1234,7 @@ function initIntakeApp(options) {
         return false
       }
 
-      let message = "Saved to Equipify."
+      let message = "Saved to EQUIP:OPS."
       if (result.status === "created") message = "Lead created."
       if (result.status === "updated") message = "Existing lead updated."
       if (result.capture_type === "company_only") message += " Company prospect saved."
@@ -1291,7 +1291,7 @@ function initIntakeApp(options) {
     } catch (error) {
       const message = error instanceof Error ? error.message : "Network error"
       logError("submit_capture_network", error)
-      setStatus(`Could not reach Equipify (${message}).`, "error")
+      setStatus(`Could not reach EQUIP:OPS (${message}).`, "error")
       setCaptureStatus("Error", "status-error")
       return false
     } finally {
@@ -1335,7 +1335,7 @@ function initIntakeApp(options) {
     if (els.extensionVersionWarning) {
       if (snapshot.is_outdated && snapshot.latest_available_version) {
         els.extensionVersionWarning.hidden = false
-        els.extensionVersionWarning.textContent = `Update available: v${snapshot.latest_available_version} is ready. Download the latest Equipify Sales ZIP from Growth Engine settings.`
+        els.extensionVersionWarning.textContent = `Update available: v${snapshot.latest_available_version} is ready. Download the latest EQUIP:OPS Sales ZIP from Growth Engine settings.`
       } else {
         els.extensionVersionWarning.hidden = true
         els.extensionVersionWarning.textContent = ""
@@ -1651,7 +1651,7 @@ function initIntakeApp(options) {
   init().catch((error) => {
     logError("init_failed", error)
     setLoadingState(false)
-    showFallbackError("Could not read this page. Reload LinkedIn or re-open Equipify Sales.")
+    showFallbackError("Could not read this page. Reload LinkedIn or re-open EQUIP:OPS Sales.")
   })
 }
 

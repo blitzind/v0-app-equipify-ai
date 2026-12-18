@@ -49,8 +49,8 @@ export const AidenAnswerSchema = z
   })
   .transform((value) => ({
     ...value,
-    answer: value.answer ?? value.message ?? "I don't see that functionality documented in Equipify yet.",
-    message: value.message ?? value.answer ?? "I don't see that functionality documented in Equipify yet.",
+    answer: value.answer ?? value.message ?? "I don't see that functionality documented in EQUIP:OPS yet.",
+    message: value.message ?? value.answer ?? "I don't see that functionality documented in EQUIP:OPS yet.",
   }))
 
 export type AidenChatMessage = z.infer<typeof AidenChatMessageSchema>

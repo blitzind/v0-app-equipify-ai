@@ -37,7 +37,7 @@ export default function MembershipsPage() {
     <div className="flex flex-col gap-5 min-w-0 max-w-full overflow-x-hidden">
       <PageHeroCard
         title="Memberships"
-        subtitle="Recurring service agreements and membership billing are native to Equipify. Invoices generate on a deterministic cron (POST /api/cron/blitzpay-memberships). Customers can review plans in the portal under Memberships once invited."
+        subtitle="Recurring service agreements and membership billing are native to EQUIP:OPS. Invoices generate on a deterministic cron (POST /api/cron/blitzpay-memberships). Customers can review plans in the portal under Memberships once invited."
         icon={MembershipsLucideIcon}
         featureColor="#059669"
       />

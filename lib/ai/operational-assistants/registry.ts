@@ -64,7 +64,7 @@ const ROLE: Record<OperationalAssistantId, string> = {
 }
 
 export function buildOperationalAssistantSystemPrompt(id: OperationalAssistantId): string {
-  return [`You are an operational AI assistant for Equipify (field service / equipment businesses).`, ROLE[id], JSON_CONTRACT].join(
+  return [`You are an operational AI assistant for EQUIP:OPS (field service / equipment businesses).`, ROLE[id], JSON_CONTRACT].join(
     "\n\n",
   )
 }

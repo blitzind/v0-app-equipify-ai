@@ -200,7 +200,7 @@ export function PortalShell({ children }: { children: React.ReactNode }) {
           background: "#0F172A",
         }}
       >
-        <ProvidedByEquipify variant="onDark" size="lg" logoHref="https://equipify.ai" />
+        <ProvidedByEquipify variant="onDark" size="lg" logoHref="https://equipops.app" />
       </footer>
     </div>
   )

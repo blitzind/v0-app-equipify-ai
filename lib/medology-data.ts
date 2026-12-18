@@ -734,7 +734,7 @@ export const medNotificationLog: NotificationLogEntry[] = [
     equipmentName: "Otodynamics ILO292 OAE System", customerName: "Sacramento Pediatric Audiology",
     channel: "SMS", triggerDays: 7, sentAt: "2026-04-03T08:00:00Z",
     recipient: "(916) 555-0528",
-    message: "Equipify: OAE System calibration due in 7 days (2026-04-10).",
+    message: "EQUIP:OPS: OAE System calibration due in 7 days (2026-04-10).",
     status: "Sent",
   },
 ]

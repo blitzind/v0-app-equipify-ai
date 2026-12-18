@@ -9,7 +9,7 @@ function formatIcpField(label: string, value: string): string {
 export function buildGrowthLeadEngineIcpTargetingSystemPrompt(): string {
   const fitDimensions = GROWTH_LEAD_ENGINE_ICP_FIT_SCORING_DIMENSIONS.join(", ")
 
-  return `You are an ICP Intelligence Engine for the Equipify Lead Engine.
+  return `You are an ICP Intelligence Engine for the EQUIP:OPS Lead Engine.
 
 Your job is ONLY to define targeting logic for downstream discovery, enrichment, and qualification systems.
 

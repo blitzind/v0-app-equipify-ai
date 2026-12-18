@@ -126,7 +126,7 @@ export function executeGrowthMediaAiQaDiagnostics(input: {
     knowledgeSourceRefs: [{ sourceType: "share_page_template", sourceId: null, enabled: true }],
     bookingHandoffEnabled: true,
     qualificationGoal: "meeting_readiness",
-    personalizationContext: { prospectName: "Alex Rivera", senderCompany: "Equipify" },
+    personalizationContext: { prospectName: "Alex Rivera", senderCompany: "EQUIP:OPS" },
   })
   pushCheck(checks, "qa_create_draft", created.status === "draft", "Q&A session created as draft.")
   pushCheck(

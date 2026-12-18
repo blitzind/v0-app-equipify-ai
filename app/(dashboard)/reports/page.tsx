@@ -153,7 +153,7 @@ function Section({ title, sub, action, children }: {
 function reportToCsvRows(a: ReportAnalyticsResponse): string[][] {
   const { summary: s } = a
   const rows: string[][] = [
-    ["Equipify operational report", `${a.from} through ${a.to}`],
+    ["EQUIP:OPS operational report", `${a.from} through ${a.to}`],
     [],
     ["Metric", "Value"],
     ["Period revenue (USD)", String(Math.round(s.periodRevenueCents / 100))],
@@ -497,7 +497,7 @@ export default function ReportsPage() {
 
   const printPdf = () => {
     const prev = document.title
-    document.title = `Equipify Report ${from} — ${to}`
+    document.title = `EQUIP:OPS Report ${from} — ${to}`
     window.print()
     document.title = prev
   }

@@ -185,7 +185,7 @@ export function MasterContextDocClient({
               <ScrollText className="h-7 w-7 text-primary shrink-0 mt-0.5" aria-hidden />
               <div className="space-y-2 min-w-0">
                 <h1 className="text-xl sm:text-2xl font-semibold tracking-tight text-foreground">
-                  Equipify Master Context Doc
+                  EQUIP:OPS Master Context Doc
                 </h1>
                 <p className="text-sm sm:text-base text-muted-foreground leading-relaxed">
                   This document is intended to be pasted into GPT before requesting implementation prompts.

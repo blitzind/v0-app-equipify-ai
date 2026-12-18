@@ -74,7 +74,7 @@ export async function runServiceRequestAiAssist(args: {
   const messages: AiChatMessage[] = [
     {
       role: "system",
-      content: `You assist field-service dispatchers reviewing inbound service requests for Equipify.
+      content: `You assist field-service dispatchers reviewing inbound service requests for EQUIP:OPS.
 Return JSON only with keys: summary (string), suggested_urgency (one of low, normal, high, critical),
 suggested_work_order_title (string), suggested_work_order_description (string),
 missing_info_questions (array of short strings), draft_customer_response (string, polite, does not promise a date).

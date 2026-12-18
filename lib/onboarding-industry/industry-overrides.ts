@@ -9,7 +9,7 @@ export const ONBOARDING_INDUSTRY_PARTIALS: Partial<Record<WorkspaceIndustryKey, 
   hvac_r: {
     welcomeTitle: "Welcome to your HVAC-R workspace",
     welcomeParagraphs: [
-      "We have loaded example commercial accounts, rooftop and packaged equipment, and seasonal PM-style work so you can see how Equipify tracks refrigerant-related and contract work — not an empty shell.",
+      "We have loaded example commercial accounts, rooftop and packaged equipment, and seasonal PM-style work so you can see how EQUIP:OPS tracks refrigerant-related and contract work — not an empty shell.",
       "Your workspace is tuned for heating, cooling, and refrigeration service. Add your own customers and assets whenever you like; they stay separate from the examples.",
       "Removing example data clears only labeled demo rows. Nothing you create is touched, and you can re-import examples under Settings → Sample data.",
     ],

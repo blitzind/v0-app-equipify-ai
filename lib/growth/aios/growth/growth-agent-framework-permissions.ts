@@ -46,7 +46,7 @@ export const GROWTH_AGENT_PERMISSION_RULES: Record<
     allowsDirectExecution: false,
   },
   core_requires_explicit_approval: {
-    summary: "Equipify Core mutations require explicit operator approval.",
+    summary: "EQUIP:OPS Core mutations require explicit operator approval.",
     allowsOutbound: false,
     allowsCoreMutation: false,
     allowsDirectExecution: false,

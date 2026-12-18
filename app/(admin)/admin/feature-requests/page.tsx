@@ -243,7 +243,7 @@ export default function AdminFeatureRequestsPage() {
                     <span className="block">{row.organizationName}</span>
                     <span className="text-xs text-muted-foreground">{row.submittedByEmail ?? row.submittedByName ?? "Unknown submitter"}</span>
                   </span>
-                  <span className="text-muted-foreground">{row.module ?? "Equipify"}</span>
+                  <span className="text-muted-foreground">{row.module ?? "EQUIP:OPS"}</span>
                   <span>
                     <span className={cn("inline-flex rounded-full border px-2 py-0.5 text-xs capitalize", statusClass(row.status))}>
                       {statusLabel(row.status)}
@@ -276,7 +276,7 @@ export default function AdminFeatureRequestsPage() {
                   </div>
                   <div>
                     <p className="text-xs uppercase tracking-wide text-muted-foreground">Module</p>
-                    <p className="font-medium">{selected.module ?? "Equipify"}</p>
+                    <p className="font-medium">{selected.module ?? "EQUIP:OPS"}</p>
                   </div>
                   <div>
                     <p className="text-xs uppercase tracking-wide text-muted-foreground">Path</p>

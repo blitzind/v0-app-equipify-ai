@@ -4,7 +4,7 @@ import type { SupabaseClient } from "@supabase/supabase-js"
 import { qbFetchJson, qbSqlEscape } from "@/lib/integrations/quickbooks/api"
 import { readQuickBooksFaultMessage } from "@/lib/integrations/quickbooks/qb-fault"
 
-const MISC_ITEM_NAME = "Equipify — Miscellaneous line"
+const MISC_ITEM_NAME = "EQUIP:OPS — Miscellaneous line"
 
 type ItemResp = { Item?: { Id?: string; SyncToken?: string } }
 

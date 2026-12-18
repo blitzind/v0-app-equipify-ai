@@ -209,7 +209,7 @@ export const GE_V1_5_BUILTIN_PLAYBOOKS: GeV15AutomationPlaybook[] = [
         title: "High-intent voice drop",
         summary: "Draft voice drop script for strong buying intent.",
         draftContent:
-          "Hi {{first_name}}, this is {{sender_name}} from Equipify. Saw strong interest on your personalized page — happy to walk through next steps.",
+          "Hi {{first_name}}, this is {{sender_name}} from EQUIP:OPS. Saw strong interest on your personalized page — happy to walk through next steps.",
       },
       {
         action: "dashboard_card",

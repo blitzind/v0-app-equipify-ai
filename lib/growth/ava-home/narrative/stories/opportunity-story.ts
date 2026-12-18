@@ -13,7 +13,7 @@ export function buildOpportunityStory(fact: AvaNarrativeFact): AvaStoryBlock | n
         id: `opportunity:${fact.id}`,
         kind: "opportunity",
         priority: resolveStoryPriority("opportunity"),
-        text: `I prepared outreach for ${fact.companyName} because their recent expansion makes them a strong fit for Equipify.`,
+        text: `I prepared outreach for ${fact.companyName} because their recent expansion makes them a strong fit for EQUIP:OPS.`,
         href: fact.href ?? null,
       }
     }

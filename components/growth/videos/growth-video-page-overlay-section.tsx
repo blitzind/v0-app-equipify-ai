@@ -52,7 +52,7 @@ export function GrowthVideoPageOverlaySection({ pageId }: { pageId: string }) {
   const [industry, setIndustry] = useState("Medical Equipment")
   const [title, setTitle] = useState("Director of Operations")
   const [senderName, setSenderName] = useState("Alex Rivera")
-  const [senderCompany, setSenderCompany] = useState("Equipify")
+  const [senderCompany, setSenderCompany] = useState("EQUIP:OPS")
   const [ctaLabel, setCtaLabel] = useState("Book a demo")
 
   const previewFormBody = () => ({

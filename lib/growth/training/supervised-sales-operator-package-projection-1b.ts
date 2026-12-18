@@ -76,7 +76,7 @@ export function projectSupervisedSalesOperatorPackage(input: {
   const packageRationale =
     seller?.primaryValueProposition ??
     seller?.elevatorPitch ??
-    "Equipify aligns dispatch-to-cash workflows for equipment-service operators."
+    "EQUIP:OPS aligns dispatch-to-cash workflows for equipment-service operators."
 
   const equipifySolution = uniqueLines([
     strategy?.businessValue,

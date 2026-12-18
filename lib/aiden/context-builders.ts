@@ -106,7 +106,7 @@ export function buildClientAidenContext(args: {
   return {
     currentPath: args.pathname,
     currentModule: mod.label,
-    visibleTitle: typeof document !== "undefined" ? document.title.replace(/\s*\|\s*Equipify.*$/i, "").trim() || mod.label : mod.label,
+    visibleTitle: typeof document !== "undefined" ? document.title.replace(/\s*\|\s*(?:Equipify|EQUIP:OPS).*$/i, "").trim() || mod.label : mod.label,
     organizationId: args.organizationId,
     selectedEntityIds: inferSelectedEntityIdsFromLocation(args.pathname, args.search),
     pageState: {

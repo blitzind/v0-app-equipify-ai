@@ -498,7 +498,7 @@ export function AiOpsCommandCenterDrawer({
                       <div>
                         <p className="text-xs font-semibold text-foreground">Operational actions</p>
                         <p className="text-[10px] text-muted-foreground mt-1 leading-snug">
-                          Every action requires confirmation below. Customer-facing email sends only when you explicitly confirm — Equipify never sends autonomously from AI Ops.
+                          Every action requires confirmation below. Customer-facing email sends only when you explicitly confirm — EQUIP:OPS never sends autonomously from AI Ops.
                         </p>
                       </div>
 
@@ -590,7 +590,7 @@ export function AiOpsCommandCenterDrawer({
           <AlertDialogHeader>
             <AlertDialogTitle>Confirm operational action</AlertDialogTitle>
             <AlertDialogDescription className="text-sm">
-              This runs immediately after you confirm. Customer-facing emails require explicit approval — you are responsible for the recipient and contents shown in Equipify.
+              This runs immediately after you confirm. Customer-facing emails require explicit approval — you are responsible for the recipient and contents shown in EQUIP:OPS.
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>

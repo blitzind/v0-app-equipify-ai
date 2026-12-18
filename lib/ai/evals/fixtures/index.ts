@@ -114,7 +114,7 @@ export const AI_EVAL_FIXTURES: readonly AiEvalFixture[] = [
     input: {
       system: customerEmailPrompt.systemPrompt,
       user: [
-        "Organization context: internal Equipify user drafting follow-up (category: maintenance).",
+        "Organization context: internal EQUIP:OPS user drafting follow-up (category: maintenance).",
         "Insight title: Repeat calibration drift on ICU monitors",
         "Insight: Three devices required early recalibration this month.",
         "Suggested next step: Offer a preventive maintenance scheduling call.",

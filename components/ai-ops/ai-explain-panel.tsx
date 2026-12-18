@@ -125,7 +125,7 @@ export function AiExplainPanel({
                     : warning === "budget_exceeded"
                       ? "Monthly AI budget reached — showing fallback."
                       : provider
-                        ? `AI-assisted by Equipify · ${provider}`
+                        ? `AI-assisted by EQUIP:OPS · ${provider}`
                         : "Deterministic fallback shown."}
               </p>
             </>

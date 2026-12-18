@@ -42,7 +42,7 @@
     const wrapper = img.closest(".es-ws-brand-logo, .es-launcher-header")
     const computed = window.getComputedStyle(img)
     const wrapperComputed = wrapper ? window.getComputedStyle(wrapper) : null
-    console.log("[Equipify Sales:logo-audit]", {
+    console.log("[EQUIP:OPS Sales:logo-audit]", {
       loaded_logo_url: img.currentSrc || img.src,
       natural_width: img.naturalWidth,
       natural_height: img.naturalHeight,
@@ -58,7 +58,7 @@
     const onReady = () => logLogoAudit(img)
     img.addEventListener("load", onReady, { once: true })
     img.addEventListener("error", () => {
-      console.error("[Equipify Sales:logo-audit]", {
+      console.error("[EQUIP:OPS Sales:logo-audit]", {
         loaded_logo_url: url,
         error: "panel-logo-load-failed",
       })

@@ -28,7 +28,7 @@ export async function fetchDeployedGrowthAiosAutonomyTickHealth(input: {
   bearerToken: string
   baseUrl?: string | null
 }): Promise<GrowthAiosAutonomyTickHealthDeployedProbeResult> {
-  const baseUrl = (input.baseUrl ?? resolveGrowthDeployedRuntimeBaseUrl() ?? "https://app.equipify.ai").replace(
+  const baseUrl = (input.baseUrl ?? resolveGrowthDeployedRuntimeBaseUrl() ?? "https://access.equipops.app").replace(
     /\/$/,
     "",
   )

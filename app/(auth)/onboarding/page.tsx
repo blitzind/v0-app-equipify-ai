@@ -691,7 +691,7 @@ function OnboardingPageContent() {
       {/* Top bar */}
       <header className="border-b border-white/10 bg-[#0F172A] shadow-sm">
         <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-          <Link href="https://equipify.ai" className="cursor-pointer">
+          <Link href="https://equipops.app" className="cursor-pointer">
             <BrandLogo className="h-8 w-auto sm:h-9" priority />
           </Link>
           <p className="text-sm text-gray-300">

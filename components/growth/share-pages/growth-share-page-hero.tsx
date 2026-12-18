@@ -23,7 +23,7 @@ export function GrowthSharePageHero({ model }: { model: GrowthSharePageRenderMod
           <img src={model.theme.logoUrl} alt="" className="h-10 w-auto object-contain" />
         ) : (
           <div className="text-sm font-semibold uppercase tracking-[0.18em] text-[var(--share-brand-color)]">
-            Equipify
+            EQUIP:OPS
           </div>
         )}
       </div>

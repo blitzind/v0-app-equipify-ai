@@ -116,7 +116,7 @@ export async function PATCH(
       return jsonError(
         403,
         "forbidden_fee_controls",
-        "BlitzPay convenience fee policy is managed by Equipify and cannot be edited at workspace level.",
+        "BlitzPay convenience fee policy is managed by EQUIP:OPS and cannot be edited at workspace level.",
       )
     }
     const platformOnly = picksPlatformOnlyOrgSettings(body as Record<string, unknown>)
@@ -124,7 +124,7 @@ export async function PATCH(
       return jsonError(
         403,
         "forbidden_platform_controls",
-        "This BlitzPay setting is managed by Equipify and cannot be edited at workspace level.",
+        "This BlitzPay setting is managed by EQUIP:OPS and cannot be edited at workspace level.",
       )
     }
   }

@@ -351,7 +351,7 @@ export function buildMarketingOperatorVoice(
   const pendingDrafts = dashboard.briefing?.approval_queue.pending_drafts ?? 0
 
   if (missions.length > 0) {
-    lines.push(`I prepared ${missions.length} growth ${pluralize(missions.length, "initiative", "initiatives")} to sell Equipify.`)
+    lines.push(`I prepared ${missions.length} growth ${pluralize(missions.length, "initiative", "initiatives")} to sell EQUIP:OPS.`)
   }
 
   const blocked = missions.find((m) => m.health === "blocked")
@@ -362,7 +362,7 @@ export function buildMarketingOperatorVoice(
   }
 
   if (pendingDrafts > 0) {
-    lines.push(`I prepared new content for next week's Equipify launch.`)
+    lines.push(`I prepared new content for next week's EQUIP:OPS launch.`)
   }
 
   const healthcare = missions.find((m) => m.campaign.toLowerCase().includes("biomedical") || m.campaign.toLowerCase().includes("health"))

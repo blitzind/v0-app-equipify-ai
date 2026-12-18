@@ -140,7 +140,7 @@ export function PreparedPaymentLinkPreview({ preview }: { preview: PaymentLinkPr
       <Separator />
 
       <p className="rounded-lg border border-sky-500/30 bg-sky-500/10 px-3 py-2 text-xs text-sky-950 dark:text-sky-50">
-        <strong>No automatic contact.</strong> Equipify does not email or text the customer, and does not charge saved
+        <strong>No automatic contact.</strong> EQUIP:OPS does not email or text the customer, and does not charge saved
         cards. After you confirm, you get a checkout link to copy and send yourself.
       </p>
 

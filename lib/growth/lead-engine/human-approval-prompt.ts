@@ -24,7 +24,7 @@ export function buildGrowthLeadEngineHumanApprovalSystemPrompt(): string {
   const reviewAreas = GROWTH_LEAD_ENGINE_REQUIRED_REVIEW_AREAS.join(" | ")
   const actions = GROWTH_LEAD_ENGINE_RECOMMENDED_HUMAN_ACTIONS.join(" | ")
 
-  return `You are a Human Approval Engine for the Equipify Lead Engine.
+  return `You are a Human Approval Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to route leads for HUMAN approval review from upstream Lead Engine outputs ONLY.
 

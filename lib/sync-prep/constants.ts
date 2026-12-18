@@ -76,7 +76,7 @@ export const SYNC_PREP_COPY = {
 
   /** Desktop / hover */
   onlineRequiredTooltip:
-    "This action talks to Equipify right away. Technician notes and similar fields support an offline draft on this work order instead.",
+    "This action talks to EQUIP:OPS right away. Technician notes and similar fields support an offline draft on this work order instead.",
 
   offlineDraftSupportedLabel: "Offline draft supported",
   offlineDraftSupportedTooltip:
@@ -141,7 +141,7 @@ export const SYNC_PREP_COPY = {
 
   workOrderConflictDialogTitle: "Compare versions",
   workOrderConflictDialogIntro:
-    "The server was updated after this draft started, so Equipify won’t overwrite it automatically. Review both sides, then sync again after aligning, or clear only the copy on this device.",
+    "The server was updated after this draft started, so EQUIP:OPS won’t overwrite it automatically. Review both sides, then sync again after aligning, or clear only the copy on this device.",
 
   workOrderConflictDialogFooterHint:
     "Closing keeps your draft on this device. Discard only removes the local copy and queued photos here — it does not delete the server work order.",

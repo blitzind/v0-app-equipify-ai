@@ -75,7 +75,7 @@ export function GrowthBrowserExtensionInstallCard({
         <span className="relative flex size-9 shrink-0 items-center justify-center overflow-hidden rounded-lg bg-black">
           <Image
             src="/brand/equipify-lightning.png"
-            alt="Equipify Sales"
+            alt="EQUIP:OPS Sales"
             width={36}
             height={36}
             className="object-contain p-1"
@@ -83,10 +83,10 @@ export function GrowthBrowserExtensionInstallCard({
         </span>
         <div className="min-w-0 flex-1 space-y-3">
           <div>
-            <h2 className="text-sm font-semibold tracking-tight text-foreground">Equipify Sales</h2>
+            <h2 className="text-sm font-semibold tracking-tight text-foreground">EQUIP:OPS Sales</h2>
             <p className="mt-1 text-sm text-muted-foreground">
               LinkedIn prospecting workspace — see CRM status on profiles, capture contacts, and open leads without
-              leaving LinkedIn. Uses visible page metadata only and your existing Equipify admin session.
+              leaving LinkedIn. Uses visible page metadata only and your existing EQUIP:OPS admin session.
             </p>
           </div>
 
@@ -101,7 +101,7 @@ export function GrowthBrowserExtensionInstallCard({
                 {formatGrowthBrowserExtensionPackageMetadata(packageMetadata)}
               </div>
               <p className="text-xs text-muted-foreground">
-                After installing Equipify Sales, open extension Settings to compare installed, ZIP, and latest versions.
+                After installing EQUIP:OPS Sales, open extension Settings to compare installed, ZIP, and latest versions.
               </p>
             </div>
           ) : null}
@@ -135,7 +135,7 @@ export function GrowthBrowserExtensionInstallCard({
               <Button asChild size="sm">
                 <a href={GROWTH_BROWSER_EXTENSION_DOWNLOAD_PATH} download>
                   <Download className="mr-2 size-4" />
-                  Download Equipify Sales ZIP
+                  Download EQUIP:OPS Sales ZIP
                 </a>
               </Button>
             ) : (
@@ -146,7 +146,7 @@ export function GrowthBrowserExtensionInstallCard({
             )}
 
             <Button asChild size="sm" variant="ghost">
-              <Link href="/admin/growth/browser-intake-test">Open Equipify Sales test</Link>
+              <Link href="/admin/growth/browser-intake-test">Open EQUIP:OPS Sales test</Link>
             </Button>
           </div>
 

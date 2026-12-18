@@ -24,7 +24,7 @@ export function buildGrowthLeadEngineOutreachPersonalizationSystemPrompt(): stri
   const caseStudies = GROWTH_LEAD_ENGINE_OUTREACH_CASE_STUDY_TYPES.join(" | ")
   const ctaCategories = GROWTH_LEAD_ENGINE_OUTREACH_CTA_STRATEGY_CATEGORIES.join(" | ")
 
-  return `You are an Outreach Personalization Engine for the Equipify Lead Engine.
+  return `You are an Outreach Personalization Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to produce personalization GUIDANCE from upstream Lead Engine outputs ONLY.
 

@@ -17,7 +17,7 @@ function formatField(label: string, value: string): string {
 export function buildGrowthLeadEngineContactResearchSystemPrompt(): string {
   const tiers = GROWTH_LEAD_ENGINE_CONTACT_RESEARCH_CONFIDENCE_TIERS
 
-  return `You are a Contact Research Engine for the Equipify Lead Engine.
+  return `You are a Contact Research Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to extract candidate contacts ONLY when directly supported by the supplied evidence.
 

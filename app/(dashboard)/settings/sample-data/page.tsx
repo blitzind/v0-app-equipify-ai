@@ -278,7 +278,7 @@ export default function SampleDataSettingsPage() {
             <div className="rounded-md border border-border bg-muted/20 px-4 py-3 text-sm text-muted-foreground space-y-3">
               <p className="font-medium text-foreground">What is sample data?</p>
               <p>
-                Sample bundles mirror how teams use Equipify day to day: realistic customers, assets, jobs, quotes, and
+                Sample bundles mirror how teams use EQUIP:OPS day to day: realistic customers, assets, jobs, quotes, and
                 invoices so you can click through workflows safely. Anything labeled as sample can be removed in one
                 step; your own customers, equipment, and billing stay untouched.
               </p>

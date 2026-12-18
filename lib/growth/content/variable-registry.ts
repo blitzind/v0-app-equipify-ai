@@ -81,7 +81,7 @@ export const DEFAULT_CONTENT_VARIABLE_SEED: Array<
     description: "Rendered outbound email signature block",
     namespace: "sender",
     allowed: true,
-    exampleValue: "Jamie Rivera\nFounder · Equipify",
+    exampleValue: "Jamie Rivera\nFounder · EQUIP:OPS",
     fallbackToken: "",
   },
   {
@@ -99,7 +99,7 @@ export const DEFAULT_CONTENT_VARIABLE_SEED: Array<
     description: "Outbound sender company name",
     namespace: "sender",
     allowed: true,
-    exampleValue: "Equipify",
+    exampleValue: "EQUIP:OPS",
     fallbackToken: "",
   },
   {
@@ -108,7 +108,7 @@ export const DEFAULT_CONTENT_VARIABLE_SEED: Array<
     description: "Outbound sender website URL",
     namespace: "sender",
     allowed: true,
-    exampleValue: "equipify.ai",
+    exampleValue: "equipops.app",
     fallbackToken: "",
   },
   {
@@ -135,7 +135,7 @@ export const DEFAULT_CONTENT_VARIABLE_SEED: Array<
     description: "Published personalized video page URL (resolved at send time)",
     namespace: "video",
     allowed: true,
-    exampleValue: "https://app.equipify.ai/videos/example",
+    exampleValue: "https://access.equipops.app/videos/example",
     fallbackToken: "[video page]",
   },
   {
@@ -144,7 +144,7 @@ export const DEFAULT_CONTENT_VARIABLE_SEED: Array<
     description: "Legacy merge key — prefer video.page_url. Still resolved at send time.",
     namespace: "video",
     allowed: true,
-    exampleValue: "https://app.equipify.ai/videos/example",
+    exampleValue: "https://access.equipops.app/videos/example",
     fallbackToken: "[video page]",
   },
   {

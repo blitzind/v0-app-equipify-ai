@@ -81,7 +81,7 @@ export function auditSellerKnowledgeCompleteness(input: {
       [
         "profile_json.company.productsServices",
         "profile_json.canonicalSellerKnowledge.products.modules",
-        "lib/plans.ts (platform tier matrix — Equipify SaaS only)",
+        "lib/plans.ts (platform tier matrix — EQUIP:OPS SaaS only)",
       ],
     ),
   )

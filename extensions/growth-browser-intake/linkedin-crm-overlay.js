@@ -10,7 +10,7 @@
   const lookupCache = window.EquipifyGrowthExtensionLookupCache
 
   if (!storage || !config || !linkedinContext || !linkedinStatus) {
-    console.error("[Equipify Sales:linkedin-badge] missing content-script dependencies")
+    console.error("[EQUIP:OPS Sales:linkedin-badge] missing content-script dependencies")
     return
   }
 
@@ -47,7 +47,7 @@
   }
 
   function logStatusPillAudit(payload) {
-    console.log("[Equipify Sales:status-pill]", payload)
+    console.log("[EQUIP:OPS Sales:status-pill]", payload)
   }
 
   function clearLoadingBadgeDeadline() {
@@ -78,17 +78,17 @@
       matched: false,
       context: null,
       status_badge: "not_added",
-      status_badge_label: "Not In Equipify",
+      status_badge_label: "Not In EQUIP:OPS",
     }
   }
 
   function logError(scope, error, details = {}) {
     const message = error instanceof Error ? error.message : String(error ?? "unknown")
-    console.error("[Equipify Sales:linkedin-badge]", scope, message, details, error)
+    console.error("[EQUIP:OPS Sales:linkedin-badge]", scope, message, details, error)
   }
 
   function logInfo(scope, details = {}) {
-    console.log("[Equipify Sales:linkedin-badge]", scope, details)
+    console.log("[EQUIP:OPS Sales:linkedin-badge]", scope, details)
   }
 
   async function loadSettings() {
@@ -393,8 +393,8 @@
     btn.dataset.tone = display.tone
     btn.dataset.scan = prospectingMode ? "true" : "false"
     btn.title = display.matchSummary
-      ? `${display.displayLabel} — ${display.matchSummary}. Click to open Equipify Sales.`
-      : `${display.displayLabel}. Click to open Equipify Sales.`
+      ? `${display.displayLabel} — ${display.matchSummary}. Click to open EQUIP:OPS Sales.`
+      : `${display.displayLabel}. Click to open EQUIP:OPS Sales.`
 
     const dot = document.createElement("span")
     dot.className = "equipify-sales-linkedin-badge__dot"
@@ -518,7 +518,7 @@
     btn.type = "button"
     btn.className = "equipify-sales-linkedin-badge equipify-sales-linkedin-badge--loading"
     btn.dataset.tone = "neutral"
-    btn.title = "Checking Equipify status…"
+    btn.title = "Checking EQUIP:OPS status…"
 
     const logo = document.createElement("img")
     logo.className = "equipify-sales-linkedin-badge__logo"
@@ -529,7 +529,7 @@
 
     const label = document.createElement("span")
     label.className = "equipify-sales-linkedin-badge__label"
-    label.textContent = "Checking Equipify…"
+    label.textContent = "Checking EQUIP:OPS…"
 
     btn.appendChild(logo)
     btn.appendChild(label)
@@ -659,13 +659,13 @@
       ok: true,
       matched: true,
       status_badge: "already_added",
-      status_badge_label: "Already in Equipify",
+      status_badge_label: "Already in EQUIP:OPS",
       context: {
         lead_id: detail.lead_id,
         company_name: detail.company_name,
         contact_name: detail.contact_name,
         status_badge: "already_added",
-        status_badge_label: "Already in Equipify",
+        status_badge_label: "Already in EQUIP:OPS",
         links: detail.crm_url ? { lead: detail.crm_url } : {},
       },
     }

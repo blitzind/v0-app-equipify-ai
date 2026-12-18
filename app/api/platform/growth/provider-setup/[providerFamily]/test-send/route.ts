@@ -22,7 +22,7 @@ export async function POST(request: Request, context: RouteContext) {
   const body = (await request.json().catch(() => ({}))) as Record<string, unknown>
   const senderAccountId = typeof body.sender_account_id === "string" ? body.sender_account_id.trim() : ""
   const to = typeof body.to === "string" ? body.to.trim() : ""
-  const subject = typeof body.subject === "string" ? body.subject.trim() : "Equipify provider test send"
+  const subject = typeof body.subject === "string" ? body.subject.trim() : "EQUIP:OPS provider test send"
   const humanApprovalConfirmed = body.humanApprovalConfirmed === true
 
   if (!senderAccountId || !to) {
@@ -37,7 +37,7 @@ export async function POST(request: Request, context: RouteContext) {
     senderAccountId,
     to,
     subject,
-    text: typeof body.text === "string" ? body.text : "Equipify Growth Engine provider setup test send.",
+    text: typeof body.text === "string" ? body.text : "EQUIP:OPS Growth Engine provider setup test send.",
     html: typeof body.html === "string" ? body.html : undefined,
     humanApprovalConfirmed,
     actorUserId: access.userId,

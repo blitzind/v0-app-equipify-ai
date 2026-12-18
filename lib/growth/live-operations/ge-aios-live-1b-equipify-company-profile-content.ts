@@ -27,8 +27,8 @@ export const LIVE_1B_OPERATOR_EXCLUDED_SIC = [
 ] as const
 
 export const LIVE_1B_EQUIPIFY_COMPANY_INPUT: BusinessProfileInput = {
-  companyName: "Equipify",
-  website: "https://equipify.ai",
+  companyName: "EQUIP:OPS",
+  website: "https://equipops.app",
   notes: "GE-AIOS-LIVE-1B operator-authored equipment-service ICP update.",
   whatTheySell:
     "AI-native revenue and operations platform for companies that maintain, service, and manage physical equipment.",
@@ -39,10 +39,10 @@ export const LIVE_1B_EQUIPIFY_COMPANY_INPUT: BusinessProfileInput = {
 export function buildLive1bEquipifyCompanyProfileContent(): BusinessProfileDraftContent {
   const base: BusinessProfileDraftContent = {
     company: {
-      companyName: "Equipify",
-      website: "https://equipify.ai",
+      companyName: "EQUIP:OPS",
+      website: "https://equipops.app",
       shortDescription:
-        "Equipify helps equipment-service organizations run smarter revenue and operations workflows — from lead discovery through work orders, dispatch, and customer equipment history.",
+        "EQUIP:OPS helps equipment-service organizations run smarter revenue and operations workflows — from lead discovery through work orders, dispatch, and customer equipment history.",
       productsServices: [
         "AI OS for revenue operations",
         "Lead discovery and admission",

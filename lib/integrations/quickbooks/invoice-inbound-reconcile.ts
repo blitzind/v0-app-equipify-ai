@@ -320,7 +320,7 @@ export async function reconcileQuickBooksInvoiceInboundStatuses(params: {
       if (qbFullyPaid && sumPay > 0) {
         reviewState = "needs_review"
         reviewReason =
-          "QuickBooks shows this invoice paid, but Equipify has recorded payments. Reconcile before changing paid status."
+          "QuickBooks shows this invoice paid, but EQUIP:OPS has recorded payments. Reconcile before changing paid status."
       } else if (qbFullyPaid && alloc.allocationState !== "paid" && sumPay === 0) {
         const txn = qbInv?.TxnDate?.trim()
         const paidOn =
@@ -331,13 +331,13 @@ export async function reconcileQuickBooksInvoiceInboundStatuses(params: {
         suggestApplyPaidOn = paidOn
       } else if (!qbFullyPaid && alloc.allocationState === "paid") {
         reviewState = "needs_review"
-        reviewReason = "Equipify shows paid in full, but QuickBooks still shows a balance."
+        reviewReason = "EQUIP:OPS shows paid in full, but QuickBooks still shows a balance."
       } else if (qbPartiallyPaid || (qbBalanceCents != null && qbBalanceCents > CENTS_TOLERANCE)) {
         reviewState = "needs_review"
-        reviewReason = "QuickBooks balance does not match Equipify payments; review allocation in both systems."
+        reviewReason = "QuickBooks balance does not match EQUIP:OPS payments; review allocation in both systems."
       } else {
         reviewState = "needs_review"
-        reviewReason = "QuickBooks payment status does not match Equipify."
+        reviewReason = "QuickBooks payment status does not match EQUIP:OPS."
       }
     }
 

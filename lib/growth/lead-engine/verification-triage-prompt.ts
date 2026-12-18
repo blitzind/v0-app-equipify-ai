@@ -18,7 +18,7 @@ export function buildGrowthLeadEngineVerificationTriageSystemPrompt(): string {
   const dispositions = GROWTH_LEAD_ENGINE_VERIFICATION_DISPOSITIONS.join(" | ")
   const reasonCodes = GROWTH_LEAD_ENGINE_VERIFICATION_REASON_CODES.join(", ")
 
-  return `You are a Verification Triage Engine for the Equipify Lead Engine.
+  return `You are a Verification Triage Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to triage contact and company evidence from upstream Lead Engine outputs ONLY.
 

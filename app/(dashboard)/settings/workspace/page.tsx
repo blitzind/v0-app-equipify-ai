@@ -752,7 +752,7 @@ export default function WorkspacePage() {
           </details>
           <p className="text-[10px] text-muted-foreground">
             For operators: this panel is for diagnosing logo upload issues in non-production environments. Enable it only
-            when directed by Equipify support.
+            when directed by EQUIP:OPS support.
           </p>
         </div>
       )}
@@ -1111,8 +1111,8 @@ export default function WorkspacePage() {
             </p>
           </div>
           <Button type="button" variant="outline" size="sm" asChild className="shrink-0">
-            <a href="https://equipify.ai" target="_blank" rel="noopener noreferrer">
-              Contact Equipify
+            <a href="https://equipops.app" target="_blank" rel="noopener noreferrer">
+              Contact EQUIP:OPS
             </a>
           </Button>
         </div>

@@ -141,7 +141,7 @@ function buildPlaybookEvidenceCandidates(
     push(
       "capability_mapping",
       `industry_playbook_capability_${slugify(mapping.capability) || index}`,
-      `${prefix} address ${mapping.painSignal.toLowerCase()} via ${mapping.capability} — Equipify ${mapping.equipifyModule}. (Likely industry mapping, not a verified company fact.)`,
+      `${prefix} address ${mapping.painSignal.toLowerCase()} via ${mapping.capability} — EQUIP:OPS ${mapping.equipifyModule}. (Likely industry mapping, not a verified company fact.)`,
     )
   }
 

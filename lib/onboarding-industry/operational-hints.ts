@@ -8,7 +8,7 @@ export const OPERATIONAL_HINTS: Record<WorkspaceIndustryKey, string> = {
   plumbing: "Booster pumps, backflow checks, and recurring PM visits work well as first examples.",
   field_service: "Dispatch-first teams usually start with a customer, an asset, and a first work order.",
   garage_door:
-    "Install, balance, and safety-check work orders mirror how teams use Equipify day to day.",
+    "Install, balance, and safety-check work orders mirror how teams use EQUIP:OPS day to day.",
   locksmith: "Access work, rekeys, and scheduled maintenance visits are easy to model first.",
   property_management:
     "Building rounds, tenant requests, and shared equipment registers are a natural fit.",

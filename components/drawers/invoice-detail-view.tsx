@@ -3425,7 +3425,7 @@ function PaymentsTab({
                   ) : null}
                   {qbPayload.invoice.inbound.reviewState === "apply_available" ? (
                     <p className="text-[color:var(--status-success)]">
-                      You can mark this invoice paid in Equipify to match QuickBooks (no recorded payments here).
+                      You can mark this invoice paid in EQUIP:OPS to match QuickBooks (no recorded payments here).
                     </p>
                   ) : null}
                 </div>
@@ -3441,7 +3441,7 @@ function PaymentsTab({
                   onClick={() => void applyQuickBooksPaid()}
                 >
                   {qbBusy === "apply" ? <Loader2 className="w-3 h-3 animate-spin" /> : null}
-                  Mark paid in Equipify (from QuickBooks)
+                  Mark paid in EQUIP:OPS (from QuickBooks)
                 </Button>
               ) : null}
             </div>
@@ -5139,7 +5139,7 @@ export function InvoiceDetailView({ invoice, onClose, onSelectInvoiceId }: Invoi
             </AlertDialogTitle>
             <AlertDialogDescription>
               {destructiveDialog === "void" ?
-                "Void invoices cannot collect payment in Equipify. This status change is intended for invoices that should not be collected."
+                "Void invoices cannot collect payment in EQUIP:OPS. This status change is intended for invoices that should not be collected."
               : "This records the invoice balance as paid. Confirm the customer has satisfied the balance."}
             </AlertDialogDescription>
           </AlertDialogHeader>
