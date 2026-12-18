@@ -38,7 +38,7 @@ const NARRATIVE_DESCRIPTIONS: Record<GrowthNarrativeType, { primary: string; sec
   },
   compliance: {
     primary: "Compliance narrative — emphasize audit-ready records, recall traceability, and inspection documentation.",
-    secondary: "Position Equipify as reducing survey prep burden while keeping clinical/regulatory language accurate.",
+    secondary: "Position EQUIP:OPS as reducing survey prep burden while keeping clinical/regulatory language accurate.",
   },
   scaling: {
     primary: "Scaling narrative — emphasize hiring, dispatch capacity, technician utilization, and onboarding consistency.",
@@ -167,7 +167,7 @@ export function buildGrowthNarrativeContextFromInput(input: GrowthNarrativeConte
   const secondaryNarrative = descriptions.secondary
 
   const recommendedProof = capability
-    ? `Highlight ${capability.capability} for ${capability.painSignal.toLowerCase()} — Equipify ${capability.equipifyModule}.`
+    ? `Highlight ${capability.capability} for ${capability.painSignal.toLowerCase()} — EQUIP:OPS ${capability.equipifyModule}.`
     : null
 
   return {

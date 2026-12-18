@@ -8,7 +8,7 @@ import type {
 } from "@/lib/growth/workspace/executive-briefing/growth-home-executive-briefing-types"
 export const GROWTH_HOME_EXECUTIVE_BRIEFING_2A_QA_MARKER = "ge-growth-home-executive-briefing-2a-v1" as const
 
-export const GROWTH_HOME_AVA_OPERATOR_TAGLINE = "Equipify's AI Growth Operator" as const
+export const GROWTH_HOME_AVA_OPERATOR_TAGLINE = "EQUIP:OPS's AI Growth Operator" as const
 export const GROWTH_HOME_EXECUTIVE_SNAPSHOT_TITLE = "Where things stand" as const
 export const GROWTH_HOME_TODAYS_FOCUS_TITLE = "Today's focus" as const
 export const GROWTH_HOME_REVIEW_TODAYS_WORK_LABEL = "Review Today's Work" as const
@@ -76,7 +76,7 @@ export function buildExecutiveSnapshotKpis(input: {
 export function buildHeroNarrativeSummary(marketingMissionCount: number, hero: GrowthHomeExecutiveBriefingHero): string {
   if (marketingMissionCount > 0) {
     const noun = marketingMissionCount === 1 ? "growth initiative" : "growth initiatives"
-    return `I'm currently running ${marketingMissionCount} ${noun} to sell Equipify.`
+    return `I'm currently running ${marketingMissionCount} ${noun} to sell EQUIP:OPS.`
   }
   return hero.introLine
 }

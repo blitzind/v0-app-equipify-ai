@@ -9,7 +9,7 @@ export const AI_CUSTOMER_GROWTH_OPPORTUNITIES_TITLE = "Customer Growth Opportuni
 /** @deprecated GE-AI-ARCH-2C */
 export const AI_CS_MISSIONS_TITLE = AI_CUSTOMER_GROWTH_OPPORTUNITIES_TITLE
 
-export const AI_EQUIPIFY_ACCOUNT_HEALTH_TITLE = "Equipify Account Health" as const
+export const AI_EQUIPIFY_ACCOUNT_HEALTH_TITLE = "EQUIP:OPS Account Health" as const
 /** @deprecated GE-AI-ARCH-2C */
 export const AI_CS_CUSTOMER_HEALTH_TITLE = AI_EQUIPIFY_ACCOUNT_HEALTH_TITLE
 
@@ -17,7 +17,7 @@ export const AI_CUSTOMER_GROWTH_EXPANSION_TITLE = "Expansion Opportunities" as c
 /** @deprecated GE-AI-ARCH-2C */
 export const AI_CS_EXPANSION_OPPORTUNITIES_TITLE = AI_CUSTOMER_GROWTH_EXPANSION_TITLE
 
-export const AI_EQUIPIFY_RENEWALS_TITLE = "Equipify Renewals I'm Monitoring" as const
+export const AI_EQUIPIFY_RENEWALS_TITLE = "EQUIP:OPS Renewals I'm Monitoring" as const
 /** @deprecated GE-AI-ARCH-2C */
 export const AI_CS_RENEWALS_MONITORING_TITLE = AI_EQUIPIFY_RENEWALS_TITLE
 
@@ -60,7 +60,7 @@ export const AI_CS_FORBIDDEN_ACTIONS = AI_CUSTOMER_GROWTH_FORBIDDEN_ACTIONS
 export function customerGrowthOperatorSummary(activeCount: number): string | null {
   if (activeCount <= 0) return null
   const noun = activeCount === 1 ? "opportunity" : "opportunities"
-  return `I'm tracking ${activeCount} customer growth ${noun} across Equipify accounts.`
+  return `I'm tracking ${activeCount} customer growth ${noun} across EQUIP:OPS accounts.`
 }
 
 /** @deprecated GE-AI-ARCH-2C */

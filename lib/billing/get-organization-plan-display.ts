@@ -47,7 +47,7 @@ export function getOrganizationPlanDisplay(input: OrganizationPlanDisplayInput =
     (input.subscription === undefined && input.tenantSubscription === null)
 
   if (subscriptionExplicitlyNull) {
-    return "Equipify"
+    return "EQUIP:OPS"
   }
 
   const subscription =
@@ -56,7 +56,7 @@ export function getOrganizationPlanDisplay(input: OrganizationPlanDisplayInput =
 
   const rawPlanId = subscription?.plan_id ?? input.planId ?? null
   if (!rawPlanId || String(rawPlanId).trim() === "") {
-    return "Equipify"
+    return "EQUIP:OPS"
   }
 
   const effectivePlanId = subscription
@@ -72,7 +72,7 @@ export function getOrganizationPlanDisplay(input: OrganizationPlanDisplayInput =
 /** Convenience for chrome that already holds `TenantWorkspace` (sidebar, account footer). */
 export function getOrganizationPlanDisplayFromWorkspace(workspace: TenantWorkspace): string {
   if (workspace.organizationSubscription === null) {
-    return "Equipify"
+    return "EQUIP:OPS"
   }
 
   return getOrganizationPlanDisplay({

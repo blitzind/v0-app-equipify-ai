@@ -51,7 +51,7 @@ export async function buildGeV14RetellProviderReadinessReport(
 
   if (!process.env.RETELL_API_KEY?.trim()) {
     warnings.push(
-      "RETELL_API_KEY is not configured — demo assistant uses the static Equipify knowledge bundle.",
+      "RETELL_API_KEY is not configured — demo assistant uses the static EQUIP:OPS knowledge bundle.",
     )
   }
   if (!isGrowthRetellDemoAssistantEnabled() && process.env.RETELL_API_KEY?.trim()) {

@@ -28,7 +28,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
         sectionType: "hero",
         content: {
           headline: "A personalized walkthrough for {{company_name}}",
-          body: "Hi {{first_name}} — here is how Equipify helps equipment service teams dispatch smarter, schedule faster, and keep customers in the loop.",
+          body: "Hi {{first_name}} — here is how EQUIP:OPS helps equipment service teams dispatch smarter, schedule faster, and keep customers in the loop.",
           trustLine: "Trusted by service businesses nationwide.",
         },
       },
@@ -36,7 +36,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
         sectionType: "text",
         content: {
           presentationKind: "benefits",
-          headline: "Why teams choose Equipify",
+          headline: "Why teams choose EQUIP:OPS",
           items: [
             { title: "Dispatch & routing" },
             { title: "Scheduling & capacity" },
@@ -60,7 +60,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
             },
             {
               question: "Do I need to prepare anything?",
-              answer: "Just bring your current process — we will map Equipify to your team.",
+              answer: "Just bring your current process — we will map EQUIP:OPS to your team.",
             },
           ],
         },
@@ -134,7 +134,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
       {
         sectionType: "hero",
         content: {
-          headline: "Your personalized Equipify walkthrough",
+          headline: "Your personalized EQUIP:OPS walkthrough",
           body: "Hi {{first_name}} — press play when you are ready. When it resonates, book time with our team.",
         },
       },
@@ -144,8 +144,8 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
           presentationKind: "resources",
           headline: "Resources",
           items: [
-            { title: "Platform overview", description: "How Equipify fits field service operations." },
-            { title: "Customer stories", description: "See how similar teams scale with Equipify." },
+            { title: "Platform overview", description: "How EQUIP:OPS fits field service operations." },
+            { title: "Customer stories", description: "See how similar teams scale with EQUIP:OPS." },
           ],
         },
       },
@@ -178,7 +178,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
         sectionType: "hero",
         content: {
           headline: "Still thinking it over, {{first_name}}?",
-          body: "We put together a refreshed walkthrough for {{company_name}} — no pressure, just clarity on what Equipify could unlock.",
+          body: "We put together a refreshed walkthrough for {{company_name}} — no pressure, just clarity on what EQUIP:OPS could unlock.",
         },
       },
       {
@@ -188,7 +188,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
           headline: "What customers say",
           items: [
             {
-              quote: "Equipify helped us cut dispatch chaos and respond to customers faster.",
+              quote: "EQUIP:OPS helped us cut dispatch chaos and respond to customers faster.",
               author: "Operations Director",
               company: "Regional service company",
             },
@@ -200,16 +200,16 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
   },
   {
     id: "equipify_demo",
-    label: "Equipify Demo",
-    description: "Canonical Equipify sales experience — hero, video, benefits, booking, social proof.",
+    label: "EQUIP:OPS Demo",
+    description: "Canonical EQUIP:OPS sales experience — hero, video, benefits, booking, social proof.",
     industry: "medical equipment",
-    suggestedTitle: "{{company_name}} — Equipify Demo",
+    suggestedTitle: "{{company_name}} — EQUIP:OPS Demo",
     sections: [
       {
         sectionType: "hero",
         content: {
-          headline: "A personalized Equipify walkthrough for {{company_name}}",
-          body: "Hi {{first_name}} — see how Equipify helps medical equipment service teams dispatch smarter, track assets, and grow service revenue.",
+          headline: "A personalized EQUIP:OPS walkthrough for {{company_name}}",
+          body: "Hi {{first_name}} — see how EQUIP:OPS helps medical equipment service teams dispatch smarter, track assets, and grow service revenue.",
           trustLine: "Built for biomedical, ISO, and imaging service teams.",
         },
       },
@@ -224,7 +224,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
       {
         sectionType: "video",
         content: {
-          headline: "Equipify platform demo",
+          headline: "EQUIP:OPS platform demo",
           caption: "Replace with your uploaded demo video in Media Assets when ready.",
         },
       },
@@ -232,7 +232,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
         sectionType: "text",
         content: {
           presentationKind: "benefits",
-          headline: "Why medical equipment teams choose Equipify",
+          headline: "Why medical equipment teams choose EQUIP:OPS",
           items: [
             { title: "Dispatch & technician routing" },
             { title: "Equipment asset tracking" },
@@ -247,7 +247,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
       },
       {
         sectionType: "calendar",
-        content: { label: "Book with Equipify", href: "{{meeting_link}}" },
+        content: { label: "Book with EQUIP:OPS", href: "{{meeting_link}}" },
       },
       {
         sectionType: "text",
@@ -256,7 +256,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
           headline: "Social proof",
           items: [
             {
-              quote: "Equipify helped us cut dispatch chaos and respond to hospital customers faster.",
+              quote: "EQUIP:OPS helped us cut dispatch chaos and respond to hospital customers faster.",
               author: "Operations Director",
               company: "Regional biomedical service company",
             },
@@ -266,7 +266,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
       {
         sectionType: "custom_html",
         content: {
-          html: '<footer style="font-family:Arial,sans-serif;font-size:12px;color:#6b7280;text-align:center;padding:24px 0;">© Equipify · <a href="https://equipify.ai">equipify.ai</a></footer>',
+          html: '<footer style="font-family:Arial,sans-serif;font-size:12px;color:#6b7280;text-align:center;padding:24px 0;">© EQUIP:OPS · <a href="https://equipops.app">equipops.app</a></footer>',
         },
       },
     ],

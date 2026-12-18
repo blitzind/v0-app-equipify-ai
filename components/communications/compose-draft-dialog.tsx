@@ -145,7 +145,7 @@ export function ComposeDraftDialog({
           </DialogTitle>
           <DialogDescription className="text-xs">
             Saves a draft into the Communications feed. Open the draft from the feed and use &quot;Send draft
-            now&quot; to hand off to the live email routes (invoice, quote, work order, prospect). Equipify does not
+            now&quot; to hand off to the live email routes (invoice, quote, work order, prospect). EQUIP:OPS does not
             auto-send while saving here.
           </DialogDescription>
         </DialogHeader>
@@ -156,7 +156,7 @@ export function ComposeDraftDialog({
               <AlertDescription className="text-xs">
                 Email hand-off from Communications does not cover {relatedType.replace(/_/g, " ")} drafts yet. To
                 message the customer from their profile, use{" "}
-                <strong className="font-medium text-foreground">Send with Equipify</strong> on the customer contact
+                <strong className="font-medium text-foreground">Send with EQUIP:OPS</strong> on the customer contact
                 actions, or link this draft to a quote, invoice, or work order before sending.
               </AlertDescription>
             </Alert>

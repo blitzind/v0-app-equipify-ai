@@ -395,22 +395,22 @@ export function buildCustomerSuccessOperatorVoice(
   const relationshipAlerts = metricValue(dashboard, "intelligence", "Relationship alerts")
 
   if (missions.length > 0) {
-    lines.push(`I'm tracking ${missions.length} customer growth ${pluralize(missions.length, "opportunity", "opportunities")} across Equipify accounts.`)
+    lines.push(`I'm tracking ${missions.length} customer growth ${pluralize(missions.length, "opportunity", "opportunities")} across EQUIP:OPS accounts.`)
   }
 
   if (renewals.length >= 2) {
-    lines.push(`I'm monitoring ${renewals.length} upcoming Equipify renewals.`)
+    lines.push(`I'm monitoring ${renewals.length} upcoming EQUIP:OPS renewals.`)
   } else if (renewals.length === 1) {
-    lines.push("I'm monitoring one upcoming Equipify renewal.")
+    lines.push("I'm monitoring one upcoming EQUIP:OPS renewal.")
   }
 
   if (expansions.length > 0) {
-    lines.push("I found one Equipify account ready for expansion.")
+    lines.push("I found one EQUIP:OPS account ready for expansion.")
   }
 
   const atRisk = missions.find((m) => m.health === "blocked" || m.blocker)
   if (atRisk || relationshipAlerts > 0) {
-    lines.push("One Equipify account may need attention before renewal.")
+    lines.push("One EQUIP:OPS account may need attention before renewal.")
   }
 
   return lines.slice(0, 4)

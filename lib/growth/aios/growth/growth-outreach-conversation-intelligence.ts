@@ -1040,7 +1040,7 @@ export function enrichOutreachSalesStrategyBrief(input: {
 
   const company = input.brief.companyName
   const dmName = input.brief.decisionMakerAnalysis.name
-  const sellerName = seller.sellerCompanyName || "Equipify"
+  const sellerName = seller.sellerCompanyName || "EQUIP:OPS"
 
   const primaryHook =
     evidenceIntelligence.primaryInsight && outcome.leadWithOutcome

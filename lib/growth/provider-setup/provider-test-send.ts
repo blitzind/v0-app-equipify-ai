@@ -73,7 +73,7 @@ export async function runProviderTestSend(
   try {
     const defaultText =
       input.text?.trim() ||
-      "Equipify Growth Engine provider setup test send. Sender merge fields and signature render at send time."
+      "EQUIP:OPS Growth Engine provider setup test send. Sender merge fields and signature render at send time."
     const prepared = await prepareOutboundEmailContent(admin, {
       senderAccountId: input.senderAccountId,
       subject: input.subject,

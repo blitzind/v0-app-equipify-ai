@@ -1,5 +1,5 @@
 chrome.runtime.onInstalled.addListener(() => {
-  console.info("[Equipify Sales:background] installed")
+  console.info("[EQUIP:OPS Sales:background] installed")
   if (chrome.sidePanel?.setPanelBehavior) {
     chrome.sidePanel.setPanelBehavior({ openPanelOnActionClick: false })
   }
@@ -29,7 +29,7 @@ const CONTENT_CSS_FILES = [
 
 function logError(scope, error, details = {}) {
   const message = error instanceof Error ? error.message : String(error ?? "unknown")
-  console.error("[Equipify Sales:background]", scope, message, details, error)
+  console.error("[EQUIP:OPS Sales:background]", scope, message, details, error)
 }
 
 async function sendOpenSidebar(tabId) {

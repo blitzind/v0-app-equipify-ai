@@ -29,7 +29,7 @@ export const AI_OS_ADVANCED_NAV_GROUP_LABEL = "Advanced" as const
 export function getSubscriptionPlanShortDisplay(input: OrganizationPlanDisplayInput = {}): string {
   const branded = getOrganizationPlanDisplay(input)
   if (branded.startsWith("Equipify ")) {
-    return branded.slice("Equipify ".length)
+    return branded.slice("EQUIP:OPS ".length)
   }
   return branded
 }

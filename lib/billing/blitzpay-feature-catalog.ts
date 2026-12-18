@@ -242,7 +242,7 @@ const ROWS = [
     minimumPackagingTier: "enterprise",
     moduleClassification: "platform_admin",
     commercialLane: "platform_operations",
-    packagingHint: "Equipify staff consoles — not a tenant entitlement surface.",
+    packagingHint: "EQUIP:OPS staff consoles — not a tenant entitlement surface.",
   },
 ] as const satisfies ReadonlyArray<{
   key: string

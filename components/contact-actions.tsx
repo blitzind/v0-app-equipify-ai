@@ -46,9 +46,9 @@ function buildMailto(params: ContactEmailParams, type: "appointment" | "reminder
     custom:      params.subject ?? `Message · ${params.customerName}`,
   }
   const bodyMap = {
-    appointment: `Dear ${params.customerName},\n\nThis is a confirmation of your upcoming service appointment with Equipify.ai.\n\nPlease ensure the equipment is accessible at the time of service. If you need to reschedule, contact us at least 24 hours in advance.\n\nBest regards,\nEquipify Service Team`,
-    reminder:    `Dear ${params.customerName},\n\nThis is a friendly reminder that you have a scheduled service appointment coming up with Equipify.ai.\n\nPlease don't hesitate to contact us if you have any questions.\n\nBest regards,\nEquipify Service Team`,
-    followup:    `Dear ${params.customerName},\n\nThank you for your recent service with Equipify.ai. We wanted to follow up and make sure everything is working as expected.\n\nPlease let us know if you need any additional assistance.\n\nBest regards,\nEquipify Service Team`,
+    appointment: `Dear ${params.customerName},\n\nThis is a confirmation of your upcoming service appointment with EQUIP:OPS.\n\nPlease ensure the equipment is accessible at the time of service. If you need to reschedule, contact us at least 24 hours in advance.\n\nBest regards,\nEQUIP:OPS Service Team`,
+    reminder:    `Dear ${params.customerName},\n\nThis is a friendly reminder that you have a scheduled service appointment coming up with EQUIP:OPS.\n\nPlease don't hesitate to contact us if you have any questions.\n\nBest regards,\nEQUIP:OPS Service Team`,
+    followup:    `Dear ${params.customerName},\n\nThank you for your recent service with EQUIP:OPS. We wanted to follow up and make sure everything is working as expected.\n\nPlease let us know if you need any additional assistance.\n\nBest regards,\nEQUIP:OPS Service Team`,
     custom:      params.body ?? "",
   }
 
@@ -204,7 +204,7 @@ function EmailMenu({
               }}
             >
               <Send className="w-3.5 h-3.5 text-primary shrink-0" />
-              Send with Equipify…
+              Send with EQUIP:OPS…
             </DropdownMenuItem>
           ) : null}
           {canEquipify && hasMailto ? <DropdownMenuSeparator /> : null}

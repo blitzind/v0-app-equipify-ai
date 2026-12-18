@@ -4,7 +4,7 @@ export function GrowthSharePageFooter({ model }: { model: GrowthSharePageRenderM
   return (
     <footer className="mt-12 border-t border-slate-200 pt-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:text-slate-400">
       {model.theme.footerNote ? <p className="mb-2">{model.theme.footerNote}</p> : null}
-      <p>Powered by Equipify</p>
+      <p>Powered by EQUIP:OPS</p>
     </footer>
   )
 }

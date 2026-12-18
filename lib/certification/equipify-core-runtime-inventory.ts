@@ -5,7 +5,7 @@
 
 export const EQUIPIFY_CORE_CERTIFICATION_QA_MARKER = "equipify-core-certification-ec-1-v1" as const
 
-export const EQUIPIFY_CORE_PRODUCTION_HOST = "https://app.equipify.ai" as const
+export const EQUIPIFY_CORE_PRODUCTION_HOST = "https://access.equipops.app" as const
 
 export const EQUIPIFY_CORE_CERTIFICATION_CATEGORIES = [
   "authentication",

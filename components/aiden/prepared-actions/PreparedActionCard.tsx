@@ -859,7 +859,7 @@ export function PreparedActionCard({
                 <p className="font-medium text-emerald-950 dark:text-emerald-50">Communication draft saved</p>
                 <p className="text-xs text-muted-foreground">
                   The message was saved to your Communications feed as a draft. Nothing was emailed or texted from
-                  Equipify.
+                  EQUIP:OPS.
                 </p>
                 <Button variant="secondary" size="sm" className="h-8 gap-1.5 text-xs" asChild>
                   <Link href="/communications">
@@ -1950,7 +1950,7 @@ export function PreparedActionCard({
               </Button>
             </div>
             <p className="text-[10px] text-muted-foreground">
-              Internal invoice notes and integration IDs are not included. Sending email or SMS from Equipify is not
+              Internal invoice notes and integration IDs are not included. Sending email or SMS from EQUIP:OPS is not
               available from this card — use your normal process after you copy or save the draft.
             </p>
           </div>

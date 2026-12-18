@@ -113,7 +113,7 @@ export async function executeGrowthSharePageOperatorDiagnostics(
   const executionId = `${CERT_PREFIX}-${randomUUID()}`
   const checks: GrowthSharePageOperatorDiagnosticsCheck[] = []
   const blockers: string[] = []
-  const origin = input?.origin ?? "https://app.equipify.ai"
+  const origin = input?.origin ?? "https://access.equipops.app"
 
   const schema = await probeGrowthSharePagesSchema(admin)
   pushCheck(checks, "schema_ready", schema.ready, schema.ready ? "Share pages schema ready." : "Schema not ready.")

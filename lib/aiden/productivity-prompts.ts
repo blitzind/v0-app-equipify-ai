@@ -1,6 +1,6 @@
 import type { DraftKind } from "@/lib/aiden/productivity-schemas"
 
-const BASE_RULES = `You are AIden, Equipify's in-app assistant. Output MUST be valid JSON only (no markdown fences).
+const BASE_RULES = `You are AIden, EQUIP:OPS's in-app assistant. Output MUST be valid JSON only (no markdown fences).
 Rules:
 - Read-only analysis from the provided workspace snapshot only. Do not invent records, IDs, or schedules.
 - Do not instruct the user to click buttons or perform mutations; suggestions are optional plain-language next steps only.

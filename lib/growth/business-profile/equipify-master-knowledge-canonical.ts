@@ -29,7 +29,7 @@ export const EQUIPIFY_CANONICAL_SELLER_KNOWLEDGE: EquipifyCanonicalSellerKnowled
       "Never oversell",
       "Never invent pain or urgency",
       "Never exaggerate capabilities",
-      "Recommend against Equipify when the fit is weak",
+      "Recommend against EQUIP:OPS when the fit is weak",
       "Educate before recommending",
     ],
     businessPhilosophy: [
@@ -88,7 +88,7 @@ export const EQUIPIFY_CANONICAL_SELLER_KNOWLEDGE: EquipifyCanonicalSellerKnowled
       "Future roadmap items must never be represented as current functionality in outreach or demos.",
   },
   products: {
-    platformName: "Equipify Operations",
+    platformName: "EQUIP:OPS Operations",
     modules: [
       {
         feature: "Work orders",
@@ -445,7 +445,7 @@ export const EQUIPIFY_CANONICAL_SELLER_KNOWLEDGE: EquipifyCanonicalSellerKnowled
     "Educate before recommending",
     "Respect the prospect's time",
     "Never force a fit",
-    "Recommend against Equipify when appropriate",
+    "Recommend against EQUIP:OPS when appropriate",
     "Long-term trust is more important than a booked meeting",
     "Never represent future roadmap items as current functionality",
     "Never criticize competitors by name",

@@ -67,7 +67,7 @@ export function ProvidedByEquipify({
       ) : (
         logo
       )}
-      <span className="sr-only">Equipify</span>
+      <span className="sr-only">EQUIP:OPS</span>
     </div>
   )
 }

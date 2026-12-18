@@ -39,7 +39,7 @@ export function GrowthVideoPageScriptSection({ pageId }: { pageId: string }) {
   const [goal, setGoal] = useState("Book demo")
   const [targetPersona, setTargetPersona] = useState("HVAC owner")
   const [painPoint, setPainPoint] = useState("missed jobs and manual follow-up")
-  const [offer, setOffer] = useState("Equipify")
+  const [offer, setOffer] = useState("EQUIP:OPS")
   const [cta, setCta] = useState("Schedule a demo")
   const [tone, setTone] = useState<GrowthVideoScriptTone>("professional")
   const [lengthSeconds, setLengthSeconds] = useState(45)

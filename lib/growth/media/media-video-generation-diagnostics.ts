@@ -64,7 +64,7 @@ export function executeGrowthMediaVideoGenerationDiagnostics(input: {
     scriptTemplate: "Hi {{prospect.name}} from {{sender.company}}",
     personalizationContext: {
       prospectName: "Alex Rivera",
-      senderCompany: "Equipify",
+      senderCompany: "EQUIP:OPS",
     },
   })
   pushCheck(

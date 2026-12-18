@@ -57,7 +57,7 @@ export function GrowthVideoPagePreviewCard({
             // eslint-disable-next-line @next/next/no-img-element
             <img src={model.logoUrl.trim()} alt="" className="h-8 w-auto max-w-[140px] object-contain" />
           ) : (
-            <div className="text-xs font-semibold tracking-wide text-slate-300">Equipify</div>
+            <div className="text-xs font-semibold tracking-wide text-slate-300">EQUIP:OPS</div>
           )}
         </header>
 

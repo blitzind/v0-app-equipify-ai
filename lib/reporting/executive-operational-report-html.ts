@@ -141,7 +141,7 @@ export function renderExecutiveOperationalReportHtml(report: ExecutiveOperationa
   <ul class="compact">${lim || "<li>None noted.</li>"}</ul>
 
   <footer class="footer">
-    Schema ${escapeHtml(report.schemaVersion)} · Equipify executive operational reporting — deterministic assembly only; no LLM conclusions.
+    Schema ${escapeHtml(report.schemaVersion)} · EQUIP:OPS executive operational reporting — deterministic assembly only; no LLM conclusions.
   </footer>
 </body>
 </html>`

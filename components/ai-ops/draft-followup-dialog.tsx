@@ -108,7 +108,7 @@ export function DraftFollowupDialog({
             AI follow-up draft
           </DialogTitle>
           <DialogDescription>
-            Reviewed by you, sent by you. Equipify never auto-sends drafts —
+            Reviewed by you, sent by you. EQUIP:OPS never auto-sends drafts —
             copy the message into your inbox or open the prospect to send via the live route.
           </DialogDescription>
         </DialogHeader>

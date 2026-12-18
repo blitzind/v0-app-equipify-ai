@@ -549,7 +549,7 @@ export async function fetchComplianceHealthDashboard(admin: SupabaseClient, orga
     policy === "prohibited" ?
       ["Convenience-fee rules are marked not allowed for your configuration — review before pass-through."]
     : policy === "conditional" ?
-      ["Conditional convenience fee: ensure customer disclosure is documented outside Equipify."]
+      ["Conditional convenience fee: ensure customer disclosure is documented outside EQUIP:OPS."]
     : []
   return {
     generatedAt: new Date().toISOString(),

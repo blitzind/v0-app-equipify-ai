@@ -410,7 +410,7 @@ export default function PortalSettingsPage() {
       >
         {consolidatedSchemaPending ? (
           <p className="text-xs text-muted-foreground">
-            Consolidated document settings are not available on this workspace until your environment is updated to the latest Equipify release.
+            Consolidated document settings are not available on this workspace until your environment is updated to the latest EQUIP:OPS release.
           </p>
         ) : (
           <>
@@ -602,7 +602,7 @@ export default function PortalSettingsPage() {
         icon={Link2}
       >
         <p className="text-xs text-muted-foreground leading-relaxed">
-          Customers use the shared Equipify portal URL. Vanity domains and DNS verification are{" "}
+          Customers use the shared EQUIP:OPS portal URL. Vanity domains and DNS verification are{" "}
           <strong className="text-foreground">planned</strong> — there is nothing to configure here today.
         </p>
       </SectionCard>

@@ -883,7 +883,7 @@ export function CsvImportFlow({
                 <div>
                   <h3 className="text-sm font-medium text-foreground">Field mapping</h3>
                   <p className="text-xs text-muted-foreground">
-                    Review each source column, confirm the suggested Equipify field, or ignore columns you do not want imported.
+                    Review each source column, confirm the suggested EQUIP:OPS field, or ignore columns you do not want imported.
                   </p>
                 </div>
                 <div className="flex flex-wrap gap-2">
@@ -937,7 +937,7 @@ export function CsvImportFlow({
                 <div className="grid grid-cols-1 sm:grid-cols-[minmax(150px,1fr)_minmax(160px,1fr)_minmax(220px,260px)] bg-muted/40 text-xs font-medium text-muted-foreground">
                   <div className="px-3 py-2">Source column</div>
                   <div className="px-3 py-2">Sample value</div>
-                  <div className="px-3 py-2">Equipify field</div>
+                  <div className="px-3 py-2">EQUIP:OPS field</div>
                 </div>
                 {detectedColumns.map((column) => {
                   const target = targetForSourceColumn(column)

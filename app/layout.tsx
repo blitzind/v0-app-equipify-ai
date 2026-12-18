@@ -64,7 +64,7 @@ function buildEquipifyGoogleTagBootstrap(): string {
 }
 
 export const metadata: Metadata = {
-  title: 'Equipify.ai — Equipment & Field Service Management',
+  title: 'EQUIP:OPS — Equipment & Field Service Management',
   description: 'Modern SaaS platform for managing equipment, work orders, service schedules, and field technicians.',
   generator: 'v0.app',
   icons: {

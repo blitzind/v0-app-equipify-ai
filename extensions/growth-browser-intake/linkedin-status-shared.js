@@ -9,8 +9,8 @@ const EXTENSION_STATUS_BADGE_LABELS = {
 }
 
 const PAGE_STATUS_BADGE_LABELS = {
-  not_added: "Not In Equipify",
-  already_added: "In Equipify",
+  not_added: "Not In EQUIP:OPS",
+  already_added: "In EQUIP:OPS",
   needs_review: "Needs Review",
   verified: "Verified Lead",
   company_captured_only: "Company Only",
@@ -19,8 +19,8 @@ const PAGE_STATUS_BADGE_LABELS = {
 }
 
 const PROSPECT_DISPLAY_BADGES = {
-  not_added: { label: "Not in Equipify", emoji: "⚪", tone: "neutral" },
-  already_added: { label: "Already in Equipify", emoji: "🟢", tone: "good" },
+  not_added: { label: "Not in EQUIP:OPS", emoji: "⚪", tone: "neutral" },
+  already_added: { label: "Already in EQUIP:OPS", emoji: "🟢", tone: "good" },
   needs_review: { label: "Needs Review", emoji: "🟡", tone: "warn" },
   verified: { label: "Verified Lead", emoji: "🟢", tone: "good" },
   company_captured_only: { label: "Company Only", emoji: "🔵", tone: "info" },

@@ -119,7 +119,7 @@ export function buildGrowthOutboundIdentitySystemPromptAppendix(
   return buildGrowthOutboundIdentityPromptBlock({
     displayName: identity.displayName,
     title: identity.title,
-    company: identity.company || "Equipify.ai",
+    company: identity.company || "EQUIP:OPS",
     personaInstructions: identity.personaInstructions,
   })
 }

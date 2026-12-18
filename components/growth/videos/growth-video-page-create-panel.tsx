@@ -109,7 +109,7 @@ export function GrowthVideoPageCreatePanel() {
   const publicUrlPreview = useMemo(() => {
     if (effectiveSlug.length < 3) return null
     const origin =
-      typeof window !== "undefined" ? window.location.origin : "https://app.equipify.ai"
+      typeof window !== "undefined" ? window.location.origin : "https://access.equipops.app"
     return `${origin}${buildGrowthVideoPublicPath(effectiveSlug)}`
   }, [effectiveSlug])
 

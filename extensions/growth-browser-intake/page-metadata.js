@@ -2,7 +2,7 @@
  * Visible page metadata extraction for injected scripts.
  * Visible DOM / public metadata only — no hidden LinkedIn scraping or private endpoints.
  */
-console.log("[Equipify Sales] page-metadata start")
+console.log("[EQUIP:OPS Sales] page-metadata start")
 
 function trimOrNull(value) {
   const trimmed = typeof value === "string" ? value.trim() : ""
@@ -529,23 +529,23 @@ function findLocationTextInHeroContainer(container, personName) {
 }
 
 function logHeroCompanySignals(payload) {
-  console.log("[Equipify Sales:hero-company-signals]", payload)
+  console.log("[EQUIP:OPS Sales:hero-company-signals]", payload)
 }
 
 function logHeroCompanyCandidates(payload) {
-  console.log("[Equipify Sales:hero-company-candidates]", payload)
+  console.log("[EQUIP:OPS Sales:hero-company-candidates]", payload)
 }
 
 function logCompanyFinalSelection(payload) {
-  console.log("[Equipify Sales:company-final-selection]", payload)
+  console.log("[EQUIP:OPS Sales:company-final-selection]", payload)
 }
 
 function logHeadlineExtraction(payload) {
-  console.log("[Equipify Sales:headline-extraction]", payload)
+  console.log("[EQUIP:OPS Sales:headline-extraction]", payload)
 }
 
 function logHeadlineCandidates(payload) {
-  console.log("[Equipify Sales:headline-candidates]", payload)
+  console.log("[EQUIP:OPS Sales:headline-candidates]", payload)
 }
 
 const MIN_HEADLINE_CANDIDATE_LENGTH = 8
@@ -2249,7 +2249,7 @@ function parseStructuredProfileHeadline(rawHeadline) {
 }
 
 function logTitleClassification(payload) {
-  console.log("[Equipify Sales:title-classification]", payload)
+  console.log("[EQUIP:OPS Sales:title-classification]", payload)
 }
 
 function collectEntityLinePlainTextCompanies(topCard) {
@@ -2372,7 +2372,7 @@ function parseTopCardEntityAnchors(topCard) {
 }
 
 function logDomMap(context) {
-  console.log("[Equipify Sales:dom-map]", {
+  console.log("[EQUIP:OPS Sales:dom-map]", {
     profile_name_node: describeElementForAudit(context.nameNode),
     profile_name_parent_chain: describeElementChain(context.nameNode),
     experience_heading: describeElementForAudit(context.experienceHeading),
@@ -2440,7 +2440,7 @@ function findCompanyBlockForSnapshot(doc, topCard) {
 
 function logDomSnapshot(doc, topCard, experienceSection) {
   const companyBlock = findCompanyBlockForSnapshot(doc, topCard)
-  console.log("[Equipify Sales:dom-snapshot]", {
+  console.log("[EQUIP:OPS Sales:dom-snapshot]", {
     top_card_html: trimHtmlSnapshot(topCard),
     experience_html: trimHtmlSnapshot(experienceSection),
     company_block_html: trimHtmlSnapshot(companyBlock),
@@ -2448,18 +2448,18 @@ function logDomSnapshot(doc, topCard, experienceSection) {
 }
 
 function logExtractionAudit(payload) {
-  console.log("[Equipify Sales:extraction-audit]", payload)
+  console.log("[EQUIP:OPS Sales:extraction-audit]", payload)
 }
 
 function logHeroDiscovery(topCard) {
-  console.log("[Equipify Sales:hero-discovery]", {
+  console.log("[EQUIP:OPS Sales:hero-discovery]", {
     selected_container: describeElementForAudit(topCard),
     visible_text_preview: trimOrNull(topCard?.textContent)?.replace(/\s+/g, " ").slice(0, 300) ?? null,
   })
 }
 
 function logCompanySelection(extractionAudit, companySelection) {
-  console.log("[Equipify Sales:company-selection]", {
+  console.log("[EQUIP:OPS Sales:company-selection]", {
     company_candidates: extractionAudit.company_candidates ?? [],
     selected_company: companySelection.company_name ?? null,
     source: companySelection.source_selector ?? null,
@@ -2467,15 +2467,15 @@ function logCompanySelection(extractionAudit, companySelection) {
 }
 
 function logExperienceDiscovery(audit) {
-  console.log("[Equipify Sales:experience-discovery]", audit)
+  console.log("[EQUIP:OPS Sales:experience-discovery]", audit)
 }
 
 function logProfileImageAudit(payload) {
-  console.log("[Equipify Sales:profile-image]", payload)
+  console.log("[EQUIP:OPS Sales:profile-image]", payload)
 }
 
 function logDomAudit(payload) {
-  console.log("[Equipify Sales:dom-audit]", payload)
+  console.log("[EQUIP:OPS Sales:dom-audit]", payload)
 }
 
 function buildDomAudit(doc, context) {
@@ -3289,7 +3289,7 @@ function resolveProfileCompanyExtraction(
   }
   logCompanyRanking(rankingAudit)
 
-  console.log("[Equipify Sales:company]", {
+  console.log("[EQUIP:OPS Sales:company]", {
     person_name: personName ?? null,
     candidate_company_names: rankedCandidates.map((candidate) => candidate.company),
     selected_company_name: selected?.company_name ?? null,
@@ -3370,7 +3370,7 @@ function resolveProfileTitleExtraction(topCard, experienceEntries, headlineParts
 
   if (auditBag) auditBag.title_candidates = title_candidates
 
-  console.log("[Equipify Sales:title]", {
+  console.log("[EQUIP:OPS Sales:title]", {
     source_container: selected?.source_container ?? null,
     source_selector: selected?.source_selector ?? null,
     raw_value: selected?.raw_value ?? null,
@@ -3780,7 +3780,7 @@ function extractLinkedInProfile(doc) {
   })
   logDomSnapshot(doc, topCard, experienceSection)
 
-  console.log("[Equipify Sales:context]", "raw_profile_extract", rawProfileExtract)
+  console.log("[EQUIP:OPS Sales:context]", "raw_profile_extract", rawProfileExtract)
 
   return rawProfileExtract
 }
@@ -3855,7 +3855,7 @@ function extractLinkedInCompany(doc) {
 }
 
 function extractVisiblePageMetadata() {
-  console.log("[Equipify Sales] extractVisiblePageMetadata invoked")
+  console.log("[EQUIP:OPS Sales] extractVisiblePageMetadata invoked")
   const sourceUrl = cleanPageUrl(window.location.href)
   const sourcePlatform = detectSourcePlatform(sourceUrl)
   const pageTitle = trimOrNull(document.title)
@@ -3950,7 +3950,7 @@ function extractVisiblePageMetadata() {
     education_entries: linkedinExtract.education_entries ?? [],
   }
 
-  console.log("[Equipify Sales:context]", "extract_visible_metadata", {
+  console.log("[EQUIP:OPS Sales:context]", "extract_visible_metadata", {
     platform: metadata.source_platform,
     kind: metadata.linkedin_page_kind,
     contact: metadata.contact_name,
@@ -3961,7 +3961,7 @@ function extractVisiblePageMetadata() {
   })
 
   if (metadata.linkedin_page_kind === "profile") {
-    console.log("[Equipify Sales:context]", "normalized_profile_payload", {
+    console.log("[EQUIP:OPS Sales:context]", "normalized_profile_payload", {
       person: {
         name: metadata.contact_name,
         title: metadata.title,
@@ -3998,7 +3998,7 @@ function resolveLinkedInPageKindForStartup(url) {
 
 function emitStartupDiagnostic() {
   const url = window.location.href
-  console.log("[Equipify Sales:startup]", {
+  console.log("[EQUIP:OPS Sales:startup]", {
     url,
     pageKind: resolveLinkedInPageKindForStartup(url),
     manifestVersion: readManifestVersion(),
@@ -4334,7 +4334,7 @@ function auditLinkedInHydrationState(doc) {
     script_signal_count: result.script_profile_signals.length,
   }
 
-  console.log("[Equipify Sales:state-audit]", result)
+  console.log("[EQUIP:OPS Sales:state-audit]", result)
   return result
 }
 

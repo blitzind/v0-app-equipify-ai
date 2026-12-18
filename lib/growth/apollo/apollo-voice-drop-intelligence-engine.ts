@@ -71,9 +71,9 @@ export function buildApolloVoiceDropIntelligence(input: {
   }
 
   const objectiveByType: Record<ApolloVoiceDropScriptType, string> = {
-    cold_introduction: "Introduce Equipify value and invite a brief discovery conversation.",
+    cold_introduction: "Introduce EQUIP:OPS value and invite a brief discovery conversation.",
     referral_style: "Position outreach as a peer-relevant introduction with high fit rationale.",
-    equipment_service_focused: "Connect field service / equipment maintenance pain to Equipify capabilities.",
+    equipment_service_focused: "Connect field service / equipment maintenance pain to EQUIP:OPS capabilities.",
     biomedical_specific: "Speak to biomedical operations, compliance, and uptime priorities.",
     follow_up: "Re-engage after prior touch with a concise reminder and next step.",
   }

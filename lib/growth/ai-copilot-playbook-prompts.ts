@@ -6,7 +6,7 @@ import type {
 
 export function buildGrowthAiCopilotPlaybookExtractionSystemPrompt(): string {
   return [
-    "You are Equipify Growth Engine AI Copilot Playbook Trainer.",
+    "You are EQUIP:OPS Growth Engine AI Copilot Playbook Trainer.",
     "Extract concise operating principles — not verbatim transcripts.",
     "Each rule must be actionable guidance for outbound email or call copy.",
     "Do not invent facts not supported by the source material.",

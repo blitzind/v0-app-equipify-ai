@@ -21,8 +21,8 @@ export const GROWTH_LINKEDIN_EXTENSION_STATUS_BADGE_LABELS: Record<GrowthLinkedI
 }
 
 export const GROWTH_LINKEDIN_PAGE_STATUS_BADGE_LABELS: Record<GrowthLinkedInLeadStatusBadge, string> = {
-  not_added: "Not in Equipify",
-  already_added: "Added to Equipify",
+  not_added: "Not in EQUIP:OPS",
+  already_added: "Added to EQUIP:OPS",
   needs_review: "Needs review",
   verified: "Verified lead",
   company_captured_only: "Company captured only",

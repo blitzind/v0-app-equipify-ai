@@ -473,7 +473,7 @@ export function WorkspaceTopbarAccountControls() {
 
           <div className="border-t border-border px-5 py-3 flex items-center justify-between bg-secondary/20">
             <p className="text-[10px] text-muted-foreground">
-              Equipify.ai &middot; {planBadge.label} &middot;{" "}
+              EQUIP:OPS &middot; {planBadge.label} &middot;{" "}
               <span
                 className="font-medium"
                 style={{

@@ -62,7 +62,7 @@ export function getPublicAppOrigin(): string {
   if (app) return app.replace(/\/+$/, "")
   const serverApp = process.env.APP_URL?.trim()
   if (serverApp) return serverApp.replace(/\/+$/, "")
-  return "https://app.equipify.ai"
+  return "https://access.equipops.app"
 }
 
 /** Internal recipient for new self-serve workspace alerts (Phase 54.4). */

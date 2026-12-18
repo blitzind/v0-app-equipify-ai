@@ -29,23 +29,23 @@ export const EQUIPIFY_DEMO_KNOWLEDGE_BUNDLE_V1: {
     "Recommend booking a demo when intent is high; never force booking.",
   ],
   fallbackAnswer:
-    "Equipify helps field service teams run work orders, scheduling, quotes, invoices, and customer communication in one place. I'd be happy to walk through how it fits {{company}} — the best next step is a short live demo where we can answer specifics for your team.",
+    "EQUIP:OPS helps field service teams run work orders, scheduling, quotes, invoices, and customer communication in one place. I'd be happy to walk through how it fits {{company}} — the best next step is a short live demo where we can answer specifics for your team.",
   topics: [
     {
       topicId: "what-equipify-does",
-      title: "What Equipify does",
+      title: "What EQUIP:OPS does",
       keywords: ["what is equipify", "what does equipify", "equipify do", "about equipify", "platform"],
       relatedIntents: ["general", "feature"],
       answerTemplate:
-        "Equipify is an operations platform for field service businesses. Teams use it to manage work orders, dispatch technicians, send quotes, invoice customers, collect payments, and keep customers updated — often from mobile apps in the field.{{personalized_suffix}}",
+        "EQUIP:OPS is an operations platform for field service businesses. Teams use it to manage work orders, dispatch technicians, send quotes, invoice customers, collect payments, and keep customers updated — often from mobile apps in the field.{{personalized_suffix}}",
     },
     {
       topicId: "who-equipify-serves",
-      title: "Who Equipify serves",
+      title: "Who EQUIP:OPS serves",
       keywords: ["who is it for", "industries", "field service", "hvac", "plumbing", "equipment rental", "maintenance"],
       relatedIntents: ["general"],
       answerTemplate:
-        "Equipify is built for field service and equipment operations — HVAC, plumbing, electrical, equipment rental, maintenance, and similar teams that dispatch people to job sites.{{industry_suffix}}",
+        "EQUIP:OPS is built for field service and equipment operations — HVAC, plumbing, electrical, equipment rental, maintenance, and similar teams that dispatch people to job sites.{{industry_suffix}}",
     },
     {
       topicId: "work-orders",
@@ -53,7 +53,7 @@ export const EQUIPIFY_DEMO_KNOWLEDGE_BUNDLE_V1: {
       keywords: ["work order", "work orders", "dispatch", "job ticket", "service ticket"],
       relatedIntents: ["feature"],
       answerTemplate:
-        "Work orders in Equipify track the full job lifecycle — assignment, status, notes, photos, parts, and completion — so office and field stay aligned. Technicians can update jobs from mobile while dispatch sees live status.",
+        "Work orders in EQUIP:OPS track the full job lifecycle — assignment, status, notes, photos, parts, and completion — so office and field stay aligned. Technicians can update jobs from mobile while dispatch sees live status.",
     },
     {
       topicId: "scheduling",
@@ -85,7 +85,7 @@ export const EQUIPIFY_DEMO_KNOWLEDGE_BUNDLE_V1: {
       keywords: ["payment", "payments", "pay online", "credit card", "collect payment"],
       relatedIntents: ["feature"],
       answerTemplate:
-        "Equipify supports collecting payments as part of the customer workflow — so teams can get paid faster after jobs are complete, with payment status visible alongside invoices.",
+        "EQUIP:OPS supports collecting payments as part of the customer workflow — so teams can get paid faster after jobs are complete, with payment status visible alongside invoices.",
     },
     {
       topicId: "customer-communication",
@@ -109,7 +109,7 @@ export const EQUIPIFY_DEMO_KNOWLEDGE_BUNDLE_V1: {
       keywords: ["quickbooks", "quick books", "qbo", "accounting sync", "integrate with quickbooks"],
       relatedIntents: ["integration", "demo"],
       answerTemplate:
-        "Yes — Equipify integrates with QuickBooks so financial data can sync with your accounting workflow. Exact setup depends on your edition and chart of accounts; a demo is the fastest way to confirm the right sync for {{company}}.",
+        "Yes — EQUIP:OPS integrates with QuickBooks so financial data can sync with your accounting workflow. Exact setup depends on your edition and chart of accounts; a demo is the fastest way to confirm the right sync for {{company}}.",
     },
     {
       topicId: "pricing-guidance",

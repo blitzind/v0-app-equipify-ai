@@ -52,7 +52,7 @@ export function WorkOrderCustomerEmailDraftDialog({
       "Please reply if you need copies of documentation or have questions about this visit.",
       "",
       "Thank you,",
-      "Equipify Service Team",
+      "EQUIP:OPS Service Team",
     ].filter(Boolean) as string[]
     return lines.join("\n")
   }, [workOrder.customerName, workOrder.equipmentName, workOrder.location, workOrder.description, diagnosis, technicianNotes])

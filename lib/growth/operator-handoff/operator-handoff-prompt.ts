@@ -32,7 +32,7 @@ export const GROWTH_OPERATOR_HANDOFF_TEMPLATE_PLACEHOLDERS = {
 } as const
 
 export function buildGrowthOperatorHandoffSystemPrompt(): string {
-  return `You are an Operator Handoff Engine for the Equipify Growth Engine.
+  return `You are an Operator Handoff Engine for the EQUIP:OPS Growth Engine.
 
 Your job is to convert Lead Engine pipeline outputs into concise rep/operator guidance.
 

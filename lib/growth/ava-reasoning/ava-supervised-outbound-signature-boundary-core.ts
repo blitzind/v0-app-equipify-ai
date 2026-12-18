@@ -27,7 +27,7 @@ const HTML_SIGNATURE_MARKER_PATTERN = new RegExp(
 const LEGACY_AVA_SIGNATURE_MARKERS = [
   "ava sinclair",
   "growth advisor",
-  "equipify.ai",
+  "equipops.app",
   "equipifyai.com",
   "ava@equipifyai.com",
 ] as const

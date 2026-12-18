@@ -518,7 +518,7 @@ export default function AiUsageSettingsPage() {
         <div className="px-4 py-3 border-b border-border">
           <h2 className="text-sm font-semibold">Response cache</h2>
           <p className="text-xs text-muted-foreground mt-0.5">
-            When the same AI request runs again with identical inputs, Equipify can reuse a stored response so you are not
+            When the same AI request runs again with identical inputs, EQUIP:OPS can reuse a stored response so you are not
             charged another provider run for that repeat.
           </p>
         </div>

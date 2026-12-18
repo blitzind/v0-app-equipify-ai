@@ -237,7 +237,7 @@ export default function AdminAccountFeaturePage() {
                   </p>
                   <dl className="mt-4 grid gap-3 text-sm sm:grid-cols-2">
                     <div>
-                      <dt className="text-muted-foreground">How they heard about Equipify</dt>
+                      <dt className="text-muted-foreground">How they heard about EQUIP:OPS</dt>
                       <dd className="font-medium">{onboardingMeta.howHeardAboutEquipify ?? "—"}</dd>
                     </div>
                     <div>

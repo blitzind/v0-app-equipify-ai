@@ -76,7 +76,7 @@ export const MARKETING_INTEGRATION_CATALOG: MarketingCatalogEntry[] = [
     id: "fuzor",
     name: "Fuzor",
     description:
-      "CRM-style automation partner. Link opens Fuzor’s site — there is no OAuth connector inside Equipify for Fuzor yet.",
+      "CRM-style automation partner. Link opens Fuzor’s site — there is no OAuth connector inside EQUIP:OPS for Fuzor yet.",
     category: "Core Business",
     logoLetter: "F",
     logoColor: "#0f7ae5",
@@ -84,12 +84,12 @@ export const MARKETING_INTEGRATION_CATALOG: MarketingCatalogEntry[] = [
     cta: { kind: "external", href: "https://fuzor.io", label: "Visit Fuzor" },
     featured: true,
     featuredDescription:
-      "Partner CRM and automation workflows. Use Fuzor alongside Equipify; connector work inside Equipify is not implied by this link.",
+      "Partner CRM and automation workflows. Use Fuzor alongside EQUIP:OPS; connector work inside EQUIP:OPS is not implied by this link.",
   },
   {
     id: "xero",
     name: "Xero",
-    description: "Cloud accounting — not implemented; no OAuth or sync in Equipify today.",
+    description: "Cloud accounting — not implemented; no OAuth or sync in EQUIP:OPS today.",
     category: "Core Business",
     logoLetter: "X",
     logoColor: "#13b5ea",
@@ -120,7 +120,7 @@ export const MARKETING_INTEGRATION_CATALOG: MarketingCatalogEntry[] = [
   {
     id: "microsoft365",
     name: "Microsoft 365",
-    description: "Email and Outlook workflow sync — planned; not connected in Equipify today.",
+    description: "Email and Outlook workflow sync — planned; not connected in EQUIP:OPS today.",
     category: "Communication",
     logoLetter: "M",
     logoColor: "#d83b01",

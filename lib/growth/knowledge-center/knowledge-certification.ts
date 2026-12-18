@@ -66,8 +66,8 @@ export async function executeKnowledgeCenterFoundationCertification(
   const urlIngestion = ingestKnowledgeDocument(
     {
       source_type: "url",
-      title: `${CERT_PREFIX} Equipify Pricing Page`,
-      source_url: "https://equipify.ai/pricing",
+      title: `${CERT_PREFIX} EQUIP:OPS Pricing Page`,
+      source_url: "https://equipops.app/pricing",
       content: "Pricing tiers for field service teams. Starter, Growth, Enterprise plans.",
       tags: ["pricing"],
       status: "draft",
@@ -100,8 +100,8 @@ export async function executeKnowledgeCenterFoundationCertification(
     {
       source_type: "faq",
       title: `${CERT_PREFIX} ServiceTitan comparison`,
-      faq_question: "How does Equipify compare to ServiceTitan?",
-      faq_answer: "Equipify focuses on revenue execution with lighter operational overhead.",
+      faq_question: "How does EQUIP:OPS compare to ServiceTitan?",
+      faq_answer: "EQUIP:OPS focuses on revenue execution with lighter operational overhead.",
       status: "draft",
     },
     `${CERT_PREFIX}-faq-${suffix}`,
@@ -172,7 +172,7 @@ export async function executeKnowledgeCenterFoundationCertification(
   const persistedUrl = await createKnowledgeDocument(admin, {
     source_type: "url",
     title: `${CERT_PREFIX} persisted url ${suffix}`,
-    source_url: "https://equipify.ai/product",
+    source_url: "https://equipops.app/product",
     content: "Product documentation overview for platform capabilities.",
     status: "draft",
   })

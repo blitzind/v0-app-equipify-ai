@@ -390,7 +390,7 @@ export function MaintenanceProvider({ children }: { children: ReactNode }) {
                 triggerDays: days as NotificationTriggerDays,
                 sentAt: now,
                 recipient,
-                message: `${rule.channel === "SMS" ? "Equipify: " : "Reminder: "}${plan.equipmentName} — "${plan.name}" is due in ${daysUntilDue} day${daysUntilDue !== 1 ? "s" : ""} (${plan.nextDueDate}).`,
+                message: `${rule.channel === "SMS" ? "EQUIP:OPS: " : "Reminder: "}${plan.equipmentName} — "${plan.name}" is due in ${daysUntilDue} day${daysUntilDue !== 1 ? "s" : ""} (${plan.nextDueDate}).`,
                 status: "Simulated",
               })
             })

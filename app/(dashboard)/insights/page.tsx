@@ -517,7 +517,7 @@ export default function InsightsPage() {
                 </div>
                 <span className="text-xs font-semibold uppercase tracking-widest"
                   style={{ color: "#3b82f6" }}>
-                  Equipify AI
+                  EQUIP:OPS
                 </span>
               </div>
               <h1 className={PAGE_HERO_MARKETING_TITLE}>Intelligence Hub</h1>

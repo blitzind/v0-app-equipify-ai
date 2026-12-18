@@ -20,7 +20,7 @@ export const FAILURE_COPY = {
   routeAdminDescription: "Try again. If the issue persists, sign out and back in.",
 
   /** Global root failure (minimal chrome) */
-  routeGlobalTitle: "Equipify hit an unexpected error.",
+  routeGlobalTitle: "EQUIP:OPS hit an unexpected error.",
   routeGlobalDescription: "Try refreshing this page or returning to the home page.",
 
   /** HTTP 404-style */

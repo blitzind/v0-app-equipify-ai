@@ -113,7 +113,7 @@ export function BlitzpayTaxCompliancePanel({ organizationId, orgReady }: Props) 
           <div className="min-w-0">
             <p className="text-sm font-semibold text-foreground">Tax & compliance signals</p>
             <p className="text-sm text-muted-foreground leading-relaxed mt-0.5">
-              Deterministic estimates and checklists — Equipify does not file or remit taxes. No raw tax IDs shown here.
+              Deterministic estimates and checklists — EQUIP:OPS does not file or remit taxes. No raw tax IDs shown here.
             </p>
           </div>
         </div>

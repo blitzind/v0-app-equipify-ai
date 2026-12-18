@@ -89,7 +89,7 @@ export function executeGrowthMediaConversationalSessionDiagnostics(input: {
     conversationContext: {
       prospectName: "Alex Rivera",
       senderName: "Jordan Lee",
-      senderCompany: "Equipify",
+      senderCompany: "EQUIP:OPS",
     },
   })
   pushCheck(
@@ -131,7 +131,7 @@ export function executeGrowthMediaConversationalSessionDiagnostics(input: {
     agentId: "retell-agent-jordan-qualifier",
     qualificationGoal: "meeting_readiness",
     systemPromptTemplate: "Hi {{prospect.name}} from {{sender.company}}",
-    conversationContext: { prospectName: "Alex Rivera", senderCompany: "Equipify" },
+    conversationContext: { prospectName: "Alex Rivera", senderCompany: "EQUIP:OPS" },
   })
   pushCheck(checks, "session_create_draft", created.status === "draft", "Conversation session created as draft.")
   pushCheck(checks, "session_no_transcript", created.transcript == null, "No transcript persisted.")

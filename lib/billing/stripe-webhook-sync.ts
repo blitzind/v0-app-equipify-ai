@@ -698,13 +698,13 @@ export async function dispatchStripeWebhookEvent(
     case "invoice.payment_action_required":
     case "customer.subscription.trial_will_end":
       log({
-        message: `${event.type}: no Equipify DB mutation (informational Stripe event)`,
+        message: `${event.type}: no EQUIP:OPS DB mutation (informational Stripe event)`,
         dispatch: "ignored",
       })
       return
     default:
       log({
-        message: `Stripe event has no Equipify handler (${event.type}) — ignored`,
+        message: `Stripe event has no EQUIP:OPS handler (${event.type}) — ignored`,
         dispatch: "ignored",
       })
   }

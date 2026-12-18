@@ -165,7 +165,7 @@ export function AiDraftFollowUpDialog({
           </DialogTitle>
           <DialogDescription>
             We pull this prospect&apos;s status, notes, and recent touches to draft a short, professional
-            follow-up. Review carefully — Equipify never sends messages on your behalf.
+            follow-up. Review carefully — EQUIP:OPS never sends messages on your behalf.
           </DialogDescription>
         </DialogHeader>
 
@@ -181,7 +181,7 @@ export function AiDraftFollowUpDialog({
             <p className="text-sm font-medium">Draft a thoughtful follow-up in seconds.</p>
             <p className="text-xs text-muted-foreground max-w-md">
               We&apos;ll generate a short subject + body tailored to{" "}
-              <strong>{prospect?.company_name ?? "this prospect"}</strong>. Nothing leaves Equipify
+              <strong>{prospect?.company_name ?? "this prospect"}</strong>. Nothing leaves EQUIP:OPS
               automatically.
             </p>
             <Button size="sm" className="mt-1 gap-1.5" onClick={() => void generate()}>

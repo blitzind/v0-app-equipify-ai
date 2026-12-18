@@ -36,7 +36,7 @@ export function buildDeterministicGrowthVideoScript(input: {
   const company = pickCompany(input.mergeVariables)
   const persona = normalized.targetPersona?.trim() || "business owner"
   const painPoint = normalized.painPoint?.trim() || "manual follow-up and missed opportunities"
-  const offer = normalized.offer?.trim() || "Equipify"
+  const offer = normalized.offer?.trim() || "EQUIP:OPS"
   const goal = normalized.goal?.trim() || "book a demo"
   const cta = normalized.cta?.trim() || "Schedule a demo"
   const industry = input.mergeVariables.industry?.trim() || input.mergeVariables["lead.industry"]?.trim() || ""

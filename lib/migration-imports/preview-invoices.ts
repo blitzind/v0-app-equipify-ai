@@ -63,7 +63,7 @@ export async function buildInvoicePreview(
         message: "Invoice number is required for historical continuity.",
       })
     } else if (numbers.has(invNo.trim().toLowerCase())) {
-      duplicateHints.push({ rowIndex, message: "Invoice number already exists in Equipify." })
+      duplicateHints.push({ rowIndex, message: "Invoice number already exists in EQUIP:OPS." })
       issues.push({
         rowIndex,
         severity: "warning",

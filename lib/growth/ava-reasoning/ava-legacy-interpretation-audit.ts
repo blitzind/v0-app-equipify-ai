@@ -151,7 +151,7 @@ export const AVA_LEGACY_INTERPRETATION_AUDIT: AvaLegacyAuditItem[] = [
     module: "Approved Business Profile / seller truth loader",
     path: "lib/growth/aios/growth/growth-outreach-seller-truth-loader.ts",
     action: "KEEP AS EVIDENCE GATHERER",
-    notes: "Equipify Knowledge Base source for deployment adapter (not renamed).",
+    notes: "EQUIP:OPS Knowledge Base source for deployment adapter (not renamed).",
   },
 ]
 

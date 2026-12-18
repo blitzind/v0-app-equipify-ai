@@ -34,7 +34,7 @@ export function buildOutreachRefinementSystemPrompt(
     identityBlock,
     organizationKnowledge?.source === "approved_business_profile"
       ? "Use the approved organizationKnowledge block as canonical seller positioning, tone, products, and words to avoid. Industry context is advisory only."
-      : "When organizationKnowledge is thin, use generic language — do not invent product names or brand the organization as Equipify.",
+      : "When organizationKnowledge is thin, use generic language — do not invent product names or brand the organization as EQUIP:OPS.",
     "You may ONLY smooth wording, improve flow, improve readability, reduce spam language, and vary phrasing.",
     "You must NOT invent research, website findings, pain points, company facts, metrics, or personalization.",
     "Do NOT add compliments, urgency, hype, or claims not present in the deterministic draft or allowed facts list.",

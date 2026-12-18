@@ -43,7 +43,7 @@ export type EnrichedProfileQualityReport = {
 const QUALITY_CHECKS: Array<{ key: string; test: (profile: BusinessProfileDraftContent) => boolean }> =
   [
     {
-      key: "Equipify Operations product definition",
+      key: "EQUIP:OPS Operations product definition",
       test: (p) => Boolean(p.company.shortDescription?.trim() && p.company.productsServices.length >= 3),
     },
     {
@@ -135,7 +135,7 @@ const QUALITY_CHECKS: Array<{ key: string; test: (profile: BusinessProfileDraftC
       test: (p) => (p.canonicalSellerKnowledge?.buyingPsychology.length ?? 0) >= 3,
     },
     {
-      key: "When not to recommend Equipify",
+      key: "When not to recommend EQUIP:OPS",
       test: (p) =>
         (p.canonicalSellerKnowledge?.company.whenNotToRecommend.length ?? 0) >= 3 ||
         p.idealCustomers.disqualifiers.length >= 3,

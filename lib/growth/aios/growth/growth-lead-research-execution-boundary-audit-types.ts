@@ -249,7 +249,7 @@ export const GROWTH_LEAD_RESEARCH_WORKFLOW_BOUNDARY_CATALOG: Record<
     outboundRisk: "none",
     safeWorkOrderType: null,
     futureExecutionAllowed: false,
-    notes: "Abandon documentation only — must not mutate Equipify Core invoices/quotes/work orders.",
+    notes: "Abandon documentation only — must not mutate EQUIP:OPS Core invoices/quotes/work orders.",
   },
   research_company: {
     workflowType: "research_company",

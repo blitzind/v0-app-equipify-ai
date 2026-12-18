@@ -91,8 +91,8 @@ function buildApolloEmailPersonalizationFallback(input: {
 
   return {
     ...input.draft,
-    subject_placeholder: `Equipify idea for ${company}`,
-    body_placeholder: `Hi ${name},\n\nI wanted to share how Equipify supports ${title} leaders at organizations like ${company} with equipment operations and vendor workflows.\n\nWould you be open to a brief conversation this week?\n\nBest regards`,
+    subject_placeholder: `EQUIP:OPS idea for ${company}`,
+    body_placeholder: `Hi ${name},\n\nI wanted to share how EQUIP:OPS supports ${title} leaders at organizations like ${company} with equipment operations and vendor workflows.\n\nWould you be open to a brief conversation this week?\n\nBest regards`,
     content_summary: input.reason
       ? `Email personalization fallback (${input.reason}).`
       : "Email personalization fallback — deterministic draft (no send).",
@@ -278,7 +278,7 @@ async function personalizeSmsDraft(
   if (!body || isApolloSmsPlaceholderBody(body)) {
     const name = input.unified_context.contact_full_name.split(/\s+/)[0] || "there"
     const company = input.unified_context.contact_company_name
-    body = `${name}, quick Equipify follow-up re: ${company}. Reply STOP to opt out.`
+    body = `${name}, quick EQUIP:OPS follow-up re: ${company}. Reply STOP to opt out.`
   }
 
   if (input.jobLink?.execution_job_id) {

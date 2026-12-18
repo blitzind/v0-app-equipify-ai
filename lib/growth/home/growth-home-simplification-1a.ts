@@ -34,7 +34,7 @@ export const GROWTH_HOME_SIMPLIFICATION_PIPELINE_HEALTH_TITLE = "Pipeline Health
 export const GROWTH_HOME_SIMPLIFICATION_PIPELINE_HEALTH_SUBTITLE =
   "Health, coverage, discovery, research, admissions, and goals." as const
 export const GROWTH_HOME_SIMPLIFICATION_MISSION_TITLE = "Mission" as const
-export const GROWTH_HOME_SIMPLIFICATION_ORG_MISSION_LABEL = "Acquire Equipify Customers" as const
+export const GROWTH_HOME_SIMPLIFICATION_ORG_MISSION_LABEL = "Acquire EQUIP:OPS Customers" as const
 
 export const GROWTH_HOME_SIMPLIFICATION_REVIEW_PACKAGE_CTA = "Review Package" as const
 export const GROWTH_HOME_SIMPLIFICATION_ASK_WHY_CTA = "Ask Ava Why" as const

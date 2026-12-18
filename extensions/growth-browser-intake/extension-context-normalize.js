@@ -2,7 +2,7 @@
  * Normalized extraction payload + context status for Equipify Sales sidebar.
  */
 ;(function initEquipifyGrowthContextNormalize() {
-  const LOG_PREFIX = "[Equipify Sales:context-status]"
+  const LOG_PREFIX = "[EQUIP:OPS Sales:context-status]"
 
   function trimOrNull(value) {
     const trimmed = typeof value === "string" ? value.trim() : String(value ?? "").trim()

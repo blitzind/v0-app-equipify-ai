@@ -41,8 +41,8 @@ export function buildBlitzpayLaunchWorkspaceChecklist(input: BlitzpayLaunchReadi
     label: "Online payment platform is enabled",
     ok: input.platformInvoicePayEnv,
     detail: input.platformInvoicePayEnv
-      ? "This Equipify environment allows online customer payments for workspaces."
-      : "Online customer payments are not enabled for this Equipify environment yet. Contact Equipify support if they should be on.",
+      ? "This EQUIP:OPS environment allows online customer payments for workspaces."
+      : "Online customer payments are not enabled for this EQUIP:OPS environment yet. Contact EQUIP:OPS support if they should be on.",
   })
 
   items.push({
@@ -51,7 +51,7 @@ export function buildBlitzpayLaunchWorkspaceChecklist(input: BlitzpayLaunchReadi
     ok: input.webhookSecretConfigured,
     detail: input.webhookSecretConfigured
       ? "Payment events from Stripe can be received securely."
-      : "Payment webhooks are not fully configured on the host — charges may not finalize. Contact Equipify support.",
+      : "Payment webhooks are not fully configured on the host — charges may not finalize. Contact EQUIP:OPS support.",
   })
 
   items.push({
@@ -60,7 +60,7 @@ export function buildBlitzpayLaunchWorkspaceChecklist(input: BlitzpayLaunchReadi
     ok: input.cronSecretConfigured,
     detail: input.cronSecretConfigured
       ? "Scheduled payment jobs (reminders, autopay runs) can run on a schedule."
-      : "Scheduled payment jobs are not fully configured on the host — reminders and scheduled runs may not run automatically. Contact Equipify support.",
+      : "Scheduled payment jobs are not fully configured on the host — reminders and scheduled runs may not run automatically. Contact EQUIP:OPS support.",
   })
 
   items.push({
@@ -69,7 +69,7 @@ export function buildBlitzpayLaunchWorkspaceChecklist(input: BlitzpayLaunchReadi
     ok: input.schemaHealthy,
     detail: input.schemaHealthy
       ? "Payment data is stored in the expected database tables."
-      : "Some payment database setup is incomplete. Contact Equipify support to apply pending updates.",
+      : "Some payment database setup is incomplete. Contact EQUIP:OPS support to apply pending updates.",
   })
 
   items.push({
@@ -112,7 +112,7 @@ export function buildBlitzpayLaunchWorkspaceChecklist(input: BlitzpayLaunchReadi
         ? "ACH is not enabled in your workspace settings."
         : input.achCapabilityActive
           ? "Stripe ACH is active — customers can pay by bank transfer when card is also available."
-          : "ACH is enabled in Equipify but Stripe ACH setup is incomplete. Finish ACH setup in Stripe (see Bank transfer status above).",
+          : "ACH is enabled in EQUIP:OPS but Stripe ACH setup is incomplete. Finish ACH setup in Stripe (see Bank transfer status above).",
   })
 
   items.push({
@@ -123,7 +123,7 @@ export function buildBlitzpayLaunchWorkspaceChecklist(input: BlitzpayLaunchReadi
       input.outboundEmailConfigured && input.orgReceiptEmailsEnabled
         ? "Outbound email is configured and receipt emails are allowed for this workspace."
       : !input.outboundEmailConfigured
-        ? "Outbound email is not configured on the host — receipt emails cannot be sent. Contact Equipify support."
+        ? "Outbound email is not configured on the host — receipt emails cannot be sent. Contact EQUIP:OPS support."
         : "Turn on automatic receipt emails in BlitzPay settings above, or confirm outbound email with support.",
   })
 

@@ -62,7 +62,7 @@ export async function buildBrowserIntakeResearchBrief(
     return {
       matched: false,
       artifact: null,
-      message: "No matching lead found. Save the company to Equipify first.",
+      message: "No matching lead found. Save the company to EQUIP:OPS first.",
     }
   }
 

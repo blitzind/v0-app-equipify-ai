@@ -218,7 +218,7 @@ function buildTestPayload(payload: DigestPayload, appUrl: string): Record<string
 }
 
 function absoluteUrl(path: string, appUrl: string): string {
-  if (!path) return appUrl || "https://app.equipify.ai"
+  if (!path) return appUrl || "https://access.equipops.app"
   if (path.startsWith("http://") || path.startsWith("https://")) return path
   if (!appUrl) return path
   return `${appUrl.replace(/\/$/, "")}${path.startsWith("/") ? path : `/${path}`}`

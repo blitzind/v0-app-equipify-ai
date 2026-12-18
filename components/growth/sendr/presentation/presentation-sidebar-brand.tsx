@@ -81,7 +81,7 @@ export function PresentationSidebarBrand({
             ) : (
               <>
                 <Sparkles className="size-6" style={{ color: accent }} />
-                <span className="text-lg font-bold tracking-tight">Equipify.ai</span>
+                <span className="text-lg font-bold tracking-tight">EQUIP:OPS</span>
               </>
             )}
           </div>

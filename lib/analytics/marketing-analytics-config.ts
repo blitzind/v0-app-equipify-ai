@@ -148,5 +148,5 @@ export function getLinkerDomains(): string[] {
       .map((s) => s.trim())
       .filter(Boolean)
   }
-  return ["www.equipify.ai", "app.equipify.ai", "equipify.ai"]
+  return ["www.equipify.ai", "app.equipify.ai", "equipify.ai", "equipops.app", "www.equipops.app", "access.equipops.app"]
 }

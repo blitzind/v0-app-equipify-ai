@@ -40,13 +40,13 @@ export const GE_AIOS_END_TO_END_1A_BLOCK_IMAGING_REPAIRED_EMAIL = [
   "",
   "When workload increases, which tends to create more friction for your team: coordinating dispatch or getting completed work documented and closed out quickly?",
   "",
-  "We built Equipify to help equipment-service companies manage customers, assets, field work, service history, and follow-up in one place. I'd be glad to show you how it could fit an operation like Block Imaging.",
+  "We built EQUIP:OPS to help equipment-service companies manage customers, assets, field work, service history, and follow-up in one place. I'd be glad to show you how it could fit an operation like Block Imaging.",
   "",
   "Would a brief conversation next week be worthwhile?",
   "",
   "Best,",
   "Ava Sinclair",
-  "Equipify",
+  "EQUIP:OPS",
 ].join("\n")
 
 export type SupervisedSalesLoopCopyRepairReport = {

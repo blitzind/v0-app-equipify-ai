@@ -10,7 +10,7 @@ import { logVoiceInfrastructure } from "@/lib/voice/telemetry"
 export const TWILIO_VOICE_INCOMING_QA_MARKER = "twilio-voice-incoming-v1" as const
 
 export const TWILIO_VOICE_INCOMING_CONNECT_MESSAGE =
-  "Thank you for calling Equipify. Connecting you to our voice system."
+  "Thank you for calling EQUIP:OPS. Connecting you to our voice system."
 
 export type TwilioIncomingCallMetadata = {
   callSid: string | null

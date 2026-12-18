@@ -103,7 +103,7 @@ export function GrowthPdlProviderHealthDashboard() {
             <div>
               <p className="text-sm font-medium">{snapshot?.provider_name ?? "people_data_labs"}</p>
               <p className="text-xs text-muted-foreground">
-                Acquisition provider only — internal discovery runs first; Equipify ranking applies after merge.
+                Acquisition provider only — internal discovery runs first; EQUIP:OPS ranking applies after merge.
               </p>
             </div>
             {snapshot ? (

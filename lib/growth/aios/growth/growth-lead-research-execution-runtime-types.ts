@@ -222,7 +222,7 @@ export type GrowthLeadResearchExecutionRuntimeReadModel = {
 }
 
 export const GROWTH_LEAD_RESEARCH_EXECUTION_RUNTIME_RULE =
-  "Execution Runtime executes internal_mutation_only Growth workflows sequentially — no outbound, no provider calls, no Equipify Core mutations. Disabled by default." as const
+  "Execution Runtime executes internal_mutation_only Growth workflows sequentially — no outbound, no provider calls, no EQUIP:OPS Core mutations. Disabled by default." as const
 
 export function isInternalMutationRuntimeWorkflow(
   workflowType: GrowthLeadResearchCanonicalWorkflowType,

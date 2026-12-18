@@ -6,7 +6,7 @@ import { resolveAiTeammatePresentation } from "@/lib/workspace/ai-teammate-ident
 export function buildBusinessProfileAiDraftSystemPrompt(teammateName?: string | null): string {
   const teammate = resolveAiTeammatePresentation(teammateName)
   return [
-    `You are ${teammate.name}, an AI growth strategist for Equipify AI OS.`,
+    `You are ${teammate.name}, an AI growth strategist for EQUIP:OPS OS.`,
     "Draft a Business Profile JSON object for lead discovery and revenue recommendations.",
     "Use operator inputs and any website context provided.",
     "Be specific but conservative — list assumptions and missing information the operator should confirm.",

@@ -114,7 +114,7 @@ export function GrowthDemoAssistantWidget({
           id: "welcome",
           role: "assistant",
           content:
-            "Hi — I'm the Equipify Demo Assistant. Ask about work orders, scheduling, QuickBooks, or how a demo works.",
+            "Hi — I'm the EQUIP:OPS Demo Assistant. Ask about work orders, scheduling, QuickBooks, or how a demo works.",
         },
       ])
       return
@@ -128,7 +128,7 @@ export function GrowthDemoAssistantWidget({
         id: "welcome",
         role: "assistant",
         content:
-          "Hi — I'm the Equipify Demo Assistant. Ask me anything about how Equipify helps field service teams.",
+          "Hi — I'm the EQUIP:OPS Demo Assistant. Ask me anything about how EQUIP:OPS helps field service teams.",
       },
     ])
   }, [ensureSession, messages.length, previewMode])
@@ -250,7 +250,7 @@ export function GrowthDemoAssistantWidget({
         borderColor: "color-mix(in srgb, var(--sendr-page-text) 12%, transparent)",
         backgroundColor: "color-mix(in srgb, var(--sendr-page-surface) 88%, transparent)",
       }}
-      aria-label="Equipify demo assistant"
+      aria-label="EQUIP:OPS demo assistant"
     >
       {!open ? (
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
@@ -272,7 +272,7 @@ export function GrowthDemoAssistantWidget({
                 className="mt-1 text-sm"
                 style={{ color: "color-mix(in srgb, var(--sendr-page-text) 70%, transparent)" }}
               >
-                Ask Equipify AI about features, integrations, and booking a demo.
+                Ask EQUIP:OPS about features, integrations, and booking a demo.
               </p>
             </div>
           </div>
@@ -286,7 +286,7 @@ export function GrowthDemoAssistantWidget({
             }}
           >
             <MessageSquare className="h-4 w-4" aria-hidden="true" />
-            Ask Equipify AI
+            Ask EQUIP:OPS
           </button>
         </div>
       ) : (
@@ -295,7 +295,7 @@ export function GrowthDemoAssistantWidget({
             <div className="flex items-center gap-2">
               <Sparkles className="h-4 w-4" style={{ color: "var(--sendr-page-accent)" }} aria-hidden="true" />
               <h3 className="text-sm font-semibold" style={{ color: "var(--sendr-page-text)" }}>
-                Equipify Demo Assistant
+                EQUIP:OPS Demo Assistant
               </h3>
             </div>
             <button
@@ -362,14 +362,14 @@ export function GrowthDemoAssistantWidget({
             }}
           >
             <label htmlFor={inputId} className="sr-only">
-              Ask a question about Equipify
+              Ask a question about EQUIP:OPS
             </label>
             <input
               id={inputId}
               type="text"
               value={input}
               onChange={(event) => setInput(event.target.value)}
-              placeholder="e.g. Does Equipify integrate with QuickBooks?"
+              placeholder="e.g. Does EQUIP:OPS integrate with QuickBooks?"
               disabled={loading}
               className="min-h-11 flex-1 rounded-full border px-4 text-sm outline-none focus:ring-2"
               style={{

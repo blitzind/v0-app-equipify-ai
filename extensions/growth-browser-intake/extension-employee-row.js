@@ -105,7 +105,7 @@
     window.__equipifyCopilotHooks?.switchTab?.("queue")
     document.getElementById("copilot-add-to-queue-btn")?.click()
     if (companyName) {
-      console.log("[Equipify Sales:queue]", "similar_company_queued", { companyName })
+      console.log("[EQUIP:OPS Sales:queue]", "similar_company_queued", { companyName })
     }
   }
 

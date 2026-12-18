@@ -121,7 +121,7 @@ export function buildAidenWelcomeContent(args: AidenWelcomeArgs): string {
 
   if (!e) {
     return joinSentences(
-      "Hi — I'm AIden. I help you use Equipify with clear, accurate guidance for where you are in the app.",
+      "Hi — I'm AIden. I help you use EQUIP:OPS with clear, accurate guidance for where you are in the app.",
       focus,
       "This chat does not change your workspace by itself.",
       "When your plan supports it, you can also use Prepared workspace actions in this panel to draft certain items for your confirmation before they save.",
@@ -135,7 +135,7 @@ export function buildAidenWelcomeContent(args: AidenWelcomeArgs): string {
         ? "You can also describe billing actions in this chat (for example drafting an invoice from a work order) — I’ll show a review card before anything saves."
         : null
     let body = joinSentences(
-      "Hi — I'm AIden. I help you operate Equipify with guidance tailored to the screen you're on.",
+      "Hi — I'm AIden. I help you operate EQUIP:OPS with guidance tailored to the screen you're on.",
       focus,
       "I can walk you through workflows, explain permissions, and help you decide what to do next.",
       billingChat,
@@ -153,7 +153,7 @@ export function buildAidenWelcomeContent(args: AidenWelcomeArgs): string {
 
   if (e.productivityEnabled) {
     return joinSentences(
-      "Hi — I'm AIden. I help you navigate Equipify with step-by-step guidance.",
+      "Hi — I'm AIden. I help you navigate EQUIP:OPS with step-by-step guidance.",
       focus,
       "Your plan includes AI productivity helpers elsewhere in the app (for example summaries and drafts where you see AIden or AI controls) - those stay under your review in their own surfaces.",
       "This chat explains how to use the product; it does not change records by itself.",
@@ -165,7 +165,7 @@ export function buildAidenWelcomeContent(args: AidenWelcomeArgs): string {
   }
 
   return joinSentences(
-    "Hi — I'm AIden. I help you navigate Equipify with step-by-step guidance for your workspace.",
+    "Hi — I'm AIden. I help you navigate EQUIP:OPS with step-by-step guidance for your workspace.",
     focus,
     "This chat is for how-to help only - it does not change your data or run operations for you.",
     fr,
@@ -178,7 +178,7 @@ export function buildAidenIdlePanelHint(args: AidenWelcomeArgs): string {
   const e = args.eligibility
   if (!e) {
     return joinSentences(
-      "I answer questions about using Equipify (not open-ended general chat).",
+      "I answer questions about using EQUIP:OPS (not open-ended general chat).",
       focus,
       "Capabilities for your plan load in a moment.",
     )
@@ -187,22 +187,22 @@ export function buildAidenIdlePanelHint(args: AidenWelcomeArgs): string {
     return joinSentences(
       e.preparedWorkspaceActionsEnabled === true
         ? "Ask how to complete work, describe billing in this chat for a review card, or use Prepared workspace actions below for tasks and notes."
-        : "Ask how to complete work in Equipify, or use Prepared workspace actions below for reviewable drafts.",
+        : "Ask how to complete work in EQUIP:OPS, or use Prepared workspace actions below for reviewable drafts.",
       focus,
     )
   }
   if (e.productivityEnabled) {
     if (e.preparedWorkspaceActionsEnabled === true) {
       return joinSentences(
-        "Ask how to use Equipify, or describe a billing action here for a reviewable draft preview when your page context applies.",
+        "Ask how to use EQUIP:OPS, or describe a billing action here for a reviewable draft preview when your page context applies.",
         focus,
       )
     }
     return joinSentences(
-      "Ask how to use Equipify; use AI helpers in their own screens where available.",
+      "Ask how to use EQUIP:OPS; use AI helpers in their own screens where available.",
       "Prepared billing previews from this chat need AIden Actions on your plan — ask an owner about upgrading.",
       focus,
     )
   }
-  return joinSentences("I answer how to use Equipify — not general chat.", focus, "Try a suggested prompt or ask your own question.")
+  return joinSentences("I answer how to use EQUIP:OPS — not general chat.", focus, "Try a suggested prompt or ask your own question.")
 }

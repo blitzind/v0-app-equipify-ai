@@ -12,9 +12,9 @@ export function generateSuggestedPitchAngle(input: {
 }): string {
   const topPain = input.painSignals[0]?.replace(/_/g, " ") ?? "operational gaps"
   if (input.maturityScore < 45) {
-    return `${input.companyName} appears ready for a modern customer experience upgrade — lead with how Equipify closes ${topPain} while improving dispatch and service visibility.`
+    return `${input.companyName} appears ready for a modern customer experience upgrade — lead with how EQUIP:OPS closes ${topPain} while improving dispatch and service visibility.`
   }
-  return `Position Equipify as the ${input.industry} growth layer that turns ${topPain} into faster response, cleaner scheduling, and stronger customer retention.`
+  return `Position EQUIP:OPS as the ${input.industry} growth layer that turns ${topPain} into faster response, cleaner scheduling, and stronger customer retention.`
 }
 
 export function generateSuggestedSequence(input: {

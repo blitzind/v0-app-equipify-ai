@@ -23,7 +23,7 @@ export function buildGptDirectCompanyIntelligenceSystemPrompt(): string {
     "When the website text is incomplete, determine what it does support and list genuine unknowns separately.",
     "",
     "Do not recommend software.",
-    "Do not mention Equipify.",
+    "Do not mention EQUIP:OPS.",
     "Do not determine ICP fit or sales suitability.",
     "Do not output confidence percentages, maturity scores, fit scores, or probabilities.",
     "",

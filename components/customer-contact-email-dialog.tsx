@@ -136,7 +136,7 @@ export function CustomerContactEmailDialog({
             Email customer
           </DialogTitle>
           <DialogDescription className="text-xs">
-            Sends through Equipify email ({customerLabel}). Only addresses on file for this customer can receive
+            Sends through EQUIP:OPS email ({customerLabel}). Only addresses on file for this customer can receive
             messages.
           </DialogDescription>
         </DialogHeader>

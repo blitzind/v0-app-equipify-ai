@@ -72,7 +72,7 @@ export function CustomerCommunicationTimeline({
   if (rows.length === 0) {
     return (
       <p className="text-sm text-muted-foreground py-4">
-        No logged emails or reminders for this customer yet. Outbound messages appear here when sent from Equipify.
+        No logged emails or reminders for this customer yet. Outbound messages appear here when sent from EQUIP:OPS.
       </p>
     )
   }

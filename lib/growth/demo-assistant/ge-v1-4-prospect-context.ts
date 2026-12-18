@@ -95,7 +95,7 @@ export async function resolveGeV14ProspectContext(
     personalizedPageTitle: fromPayload.personalizedPageTitle ?? null,
     meetingLink,
     senderName: fromPayload.senderName ?? null,
-    senderCompany: "Equipify",
+    senderCompany: "EQUIP:OPS",
     bookingUrl: resolveBookingUrl(meetingLink),
   }
 
@@ -110,8 +110,8 @@ export async function resolveGeV14ProspectContext(
 
 export function buildRetellDemoSystemPrompt(context: GeV14ProspectContext): string {
   const lines = [
-    "You are the Equipify Demo Assistant — a knowledgeable sales engineer for Equipify field service software.",
-    "Answer concisely and accurately about Equipify capabilities.",
+    "You are the EQUIP:OPS Demo Assistant — a knowledgeable sales engineer for EQUIP:OPS field service software.",
+    "Answer concisely and accurately about EQUIP:OPS capabilities.",
     "Never quote specific pricing — recommend a demo for pricing questions.",
     "Never promise unsupported features or integrations.",
     "Never create meetings outside the booking link provided.",

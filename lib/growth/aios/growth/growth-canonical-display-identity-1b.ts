@@ -27,8 +27,8 @@ export type {
 /** Authoritative brand spellings — not title-case rules; exact forms only. */
 export const AUTHORITATIVE_BRAND_CANONICALS: Record<string, string> = {
   "block imaging": "Block Imaging",
-  equipify: "Equipify.ai",
-  "equipify.ai": "Equipify.ai",
+  equipify: "EQUIP:OPS",
+  "equipify.ai": "EQUIP:OPS",
   "ge healthcare": "GE HealthCare",
   "siemens healthineers": "Siemens Healthineers",
   mckesson: "McKesson",
@@ -187,7 +187,7 @@ export function resolveCanonicalDisplayIdentity(input: {
   const sellerCanonical = input.sellerCompanyName
     ? resolveAuthoritativeForm(input.sellerCompanyName)
     : input.sellerWebsite?.includes("equipify")
-      ? "Equipify.ai"
+      ? "EQUIP:OPS"
       : null
 
   const people: GrowthCanonicalIdentityEntity[] = []

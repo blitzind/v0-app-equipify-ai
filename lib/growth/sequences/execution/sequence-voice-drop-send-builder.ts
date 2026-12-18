@@ -80,7 +80,7 @@ export async function buildSequenceExecutionVoiceDropPayload(
   const rendered = renderPersonalizedMessage(campaign.messageTemplate, {
     first_name: lead.contactName?.split(/\s+/)[0] ?? "there",
     company_name: lead.companyName ?? "your company",
-    assigned_rep: "Equipify",
+    assigned_rep: "EQUIP:OPS",
     service_type: "equipment service",
     callback_number: "",
     appointment_window: "",

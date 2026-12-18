@@ -34,7 +34,7 @@ export type ProspectSearchAiIcpProfile = {
 
 /** Equipify operator defaults — placeholder until org-scoped ICP storage ships. */
 export const EQUIPIFY_DEFAULT_AI_ICP_PROFILE: ProspectSearchAiIcpProfile = {
-  companyLabel: "Equipify",
+  companyLabel: "EQUIP:OPS",
   whatWeSell:
     "Field service operations software for equipment-heavy businesses — work orders, dispatch, quotes, invoices, and recurring service workflows.",
   customerTypes: [
@@ -91,7 +91,7 @@ export const PROSPECT_SEARCH_AI_SEARCH_SUGGESTIONS: ProspectSearchAiSearchSugges
     id: "biomedical-us",
     title: "Biomedical equipment service companies in the U.S.",
     whyItFits:
-      "High equipment density, recurring calibration cycles, and technician-heavy operations match Equipify’s service workflow strengths.",
+      "High equipment density, recurring calibration cycles, and technician-heavy operations match EQUIP:OPS’s service workflow strengths.",
     buyerPain:
       "Missed PM schedules, paper work orders, and slow quote-to-invoice cycles slow revenue recognition.",
     decisionMakers: "Service directors, operations managers, and owner-operators",

@@ -8,7 +8,7 @@ import { resolveAiTeammatePresentation } from "@/lib/workspace/ai-teammate-ident
 export function buildBusinessIntelligenceAiSystemPrompt(teammateName?: string | null): string {
   const teammate = resolveAiTeammatePresentation(teammateName)
   return [
-    `You are ${teammate.name}, Equipify AI OS Business Intelligence strategist.`,
+    `You are ${teammate.name}, EQUIP:OPS OS Business Intelligence strategist.`,
     "You produce evidence-constrained recommendations from a deterministic Business Intelligence report.",
     "You may recommend actions and strategies. You may NOT invent facts.",
     "",

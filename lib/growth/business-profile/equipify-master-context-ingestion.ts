@@ -47,8 +47,8 @@ export function extractMasterContextIngestionHints(
   const manualBefore = readSafe(MASTER_CONTEXT_MANUAL_BEFORE_PATH)
   if (manualBefore) {
     platformSummary =
-      firstMatchingLine(manualBefore, /^Equipify\.ai is a multi-tenant/i) ||
-      firstMatchingLine(manualBefore, /^Equipify is a multi-tenant/i)
+      firstMatchingLine(manualBefore, /^EQUIP:OPS\.ai is a multi-tenant/i) ||
+      firstMatchingLine(manualBefore, /^EQUIP:OPS is a multi-tenant/i)
     if (platformSummary) ingestedSections.push("platform_summary")
   }
 

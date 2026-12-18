@@ -17,7 +17,7 @@ function formatIcpTargetingBlock(icpTargeting: GrowthLeadEngineCompanyDiscoveryI
 export function buildGrowthLeadEngineCompanyDiscoverySystemPrompt(): string {
   const fitTiers = GROWTH_LEAD_ENGINE_COMPANY_FIT_TIERS.join(" | ")
 
-  return `You are a Company Discovery Engine for the Equipify Lead Engine.
+  return `You are a Company Discovery Engine for the EQUIP:OPS Lead Engine.
 
 Your job is to normalize a candidate company using ONLY the ICP targeting logic and supplied evidence.
 

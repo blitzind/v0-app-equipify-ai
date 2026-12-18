@@ -226,7 +226,7 @@ async function runRepositoryDiagnostics(
     sharePageId: created.page.id,
     leadId,
     sessionKey: `${CERT_PREFIX}-${randomUUID()}`,
-    pageUrl: "https://app.equipify.ai/p/cert",
+    pageUrl: "https://access.equipops.app/p/cert",
   })
   pushCheck(checks, "repository_create_view", view.sharePageId === created.page.id, "createSharePageViewSession persisted view.")
 

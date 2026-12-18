@@ -120,7 +120,7 @@ export async function executeGrowthSharePagesE2eDiagnostics(
   const execution_id = randomUUID()
   const checks: GrowthSharePagesE2eCheck[] = []
   const blockers: string[] = []
-  const origin = input?.origin ?? "https://app.equipify.ai"
+  const origin = input?.origin ?? "https://access.equipops.app"
 
   resetSharePageAnalyticsRateLimitForTests()
 

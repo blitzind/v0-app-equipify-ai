@@ -2,7 +2,7 @@
  * Panel load skeletons, progressive hydration markers, and load audit (v4.3.39).
  */
 ;(function initEquipifyGrowthPanelLoad() {
-  const LOG_PREFIX = "[Equipify Sales:panel-load]"
+  const LOG_PREFIX = "[EQUIP:OPS Sales:panel-load]"
 
   const TIMEOUTS = {
     metadata: 1500,

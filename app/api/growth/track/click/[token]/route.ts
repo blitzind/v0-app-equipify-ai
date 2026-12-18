@@ -14,7 +14,7 @@ function clientIp(request: Request): string | null {
 }
 
 function safeFallbackRedirect(): NextResponse {
-  return NextResponse.redirect("https://equipify.ai", { status: 302 })
+  return NextResponse.redirect("https://equipops.app", { status: 302 })
 }
 
 export async function GET(

@@ -65,4 +65,4 @@ export const GE_V1_1_MEDICAL_SAVED_SEARCHES: GeV11MedicalSavedSearchDefinition[]
 
 export const GE_V1_1_MEDICAL_AUDIENCE_NAME = "Medical Equipment ICP" as const
 
-export const GE_V1_1_EQUIPIFY_DEMO_PAGE_TITLE = "Equipify Demo" as const
+export const GE_V1_1_EQUIPIFY_DEMO_PAGE_TITLE = "EQUIP:OPS Demo" as const

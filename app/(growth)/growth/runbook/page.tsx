@@ -12,7 +12,7 @@ export default function GrowthLaunchRunbookPage() {
     <GrowthWorkspacePageContent>
       <GrowthWorkspacePageHeader
         title="Launch Runbook"
-        description="How to Launch an Equipify Campaign — prospect search through booked demo."
+        description="How to Launch an EQUIP:OPS Campaign — prospect search through booked demo."
         icon={BookOpen}
         iconClassName="bg-indigo-50 text-indigo-600"
       />

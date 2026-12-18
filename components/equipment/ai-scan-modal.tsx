@@ -841,7 +841,7 @@ export function AIScanModal({
                   <p className="text-[10px] text-muted-foreground text-center">
                     {uploadKind === "pdf"
                       ? "Reading PDF text securely, then extracting equipment details…"
-                      : "Analyzing the image with Equipify AI…"}
+                      : "Analyzing the image with EQUIP:OPS…"}
                   </p>
                 </div>
               </div>

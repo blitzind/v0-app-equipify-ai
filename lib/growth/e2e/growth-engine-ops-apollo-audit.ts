@@ -101,7 +101,7 @@ export function buildApolloReadinessReport(env: NodeJS.ProcessEnv = process.env)
     "Use beginApolloRunGuardrails() per acquisition run; never bypass GROWTH_DISCOVERY_DISABLE_APOLLO kill switch.",
   )
   if (integration.findings.some((f) => f.severity === "critical")) {
-    recommendations.push("Fix missing Apollo integration files before Equipify sales dogfooding.")
+    recommendations.push("Fix missing Apollo integration files before EQUIP:OPS sales dogfooding.")
   }
 
   return {

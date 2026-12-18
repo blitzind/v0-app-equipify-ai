@@ -51,7 +51,7 @@ export const FUZOR_COMPANY_INTELLIGENCE_CONSUMER_MIGRATION_AUDIT: FuzorCiConsume
     system: "pitch-angle-generator.ts / recommendedNextAction",
     action: "MIGRATE_TO_COMPANY_INTELLIGENCE",
     justification:
-      "Sales judgment belongs in Ava (Layer 3), consuming Company Intelligence + Equipify profile — not research.",
+      "Sales judgment belongs in Ava (Layer 3), consuming Company Intelligence + EQUIP:OPS profile — not research.",
   },
   {
     system: "company-evidence-mission-comparison.ts",
@@ -74,7 +74,7 @@ export const FUZOR_COMPANY_INTELLIGENCE_CONSUMER_MIGRATION_AUDIT: FuzorCiConsume
     system: "Ava direct outreach (AVA-SIMPLE-OUTREACH)",
     action: "MIGRATE_TO_COMPANY_INTELLIGENCE",
     justification:
-      "Should consume loadCompanyIntelligence() + Equipify profile instead of re-assembling research scores.",
+      "Should consume loadCompanyIntelligence() + EQUIP:OPS profile instead of re-assembling research scores.",
   },
   {
     system: "Daily Brief / Executive Briefing",

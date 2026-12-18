@@ -108,7 +108,7 @@ Rules:
     changelog: "Equipment AI scan: nameplate photos + calibration/spec PDF text extraction.",
     outputFormatNotes:
       "Single JSON: equipmentName, manufacturer, model, serialNumber, equipmentType, subcategory, documentCustomerName, dates, calibrationIntervalMonths, serviceIntervalDescription, notes, supportingDetails[], confidence.",
-    systemPrompt: `You extract structured equipment data for a field-service CMMS (Equipify).
+    systemPrompt: `You extract structured equipment data for a field-service CMMS (EQUIP:OPS).
 
 You may receive either:
 - A photo of a nameplate, label, or equipment (via vision), OR
@@ -154,7 +154,7 @@ Rules:
     changelog: "Prospect business card vision extraction for new lead capture.",
     outputFormatNotes:
       "Single JSON: company_name, contact_name, contact_email, contact_phone, website, address fields, notes, confidence.",
-    systemPrompt: `You extract structured prospect lead data from a photo of a business card for a field-service CRM (Equipify).
+    systemPrompt: `You extract structured prospect lead data from a photo of a business card for a field-service CRM (EQUIP:OPS).
 
 Return ONE JSON object only (no markdown fences) with this exact shape:
 {
@@ -204,7 +204,7 @@ Rules:
     active: true,
     changelog: "Phase 9: extracted from lib/insights/openai-generate-insights.ts",
     outputFormatNotes: "JSON: summary string + insights[] with category, severity, title, insight, recommendedAction.",
-    systemPrompt: `You are Equipify AI, an operations analyst for field service organizations (equipment maintenance, work orders, invoices).
+    systemPrompt: `You are EQUIP:OPS, an operations analyst for field service organizations (equipment maintenance, work orders, invoices).
 
 You receive ONLY aggregated JSON metrics for one organization — never raw tables or customer secrets beyond high-level counts.
 
@@ -251,7 +251,7 @@ Rules:
 - Do not invent customer names, dollar amounts, or specific dates not provided in the prompt.
 - Body should be plain text with short paragraphs; suitable for copy-paste into an email client.
 - Do not include a signature block or automated disclaimer unless the user context implies it.`,
-    userPromptTemplate: `Organization context: internal Equipify user drafting follow-up (category: {{insightCategory}}).
+    userPromptTemplate: `Organization context: internal EQUIP:OPS user drafting follow-up (category: {{insightCategory}}).
 Insight title: {{insightTitle}}
 Insight: {{insightText}}
 {{recommendedActionBlock}}{{relatedMetricBlock}}`,

@@ -37,7 +37,7 @@ export function GrowthTopbar({ mobileNavOpen = false, onOpenMobileNav }: GrowthT
       <Link
         href="/growth"
         className="md:hidden absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none cursor-pointer"
-        aria-label={`Equipify — ${AI_OS_WORKSPACE_LABEL}`}
+        aria-label={`EQUIP:OPS — ${AI_OS_WORKSPACE_LABEL}`}
       >
         <BrandLogo className="h-7 w-auto max-h-7" priority />
       </Link>

@@ -78,7 +78,7 @@ export const GROWTH_SHARE_PAGE_UNAVAILABLE_COPY: Record<
   },
   expired: {
     title: "Link expired",
-    message: "This personalized page link has expired. Please contact your Equipify representative for an updated link.",
+    message: "This personalized page link has expired. Please contact your EQUIP:OPS representative for an updated link.",
   },
   revoked: {
     title: "Link revoked",

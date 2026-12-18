@@ -63,7 +63,7 @@ export function PublicBookingBrandPanel({ page, displayTimezone, pageTimezone, c
           ) : (
             <div className="flex items-center gap-2">
               <Sparkles className="size-6" style={{ color: accentColor }} />
-              <span className="text-lg font-bold tracking-tight">Equipify.ai</span>
+              <span className="text-lg font-bold tracking-tight">EQUIP:OPS</span>
             </div>
           )}
 
@@ -89,7 +89,7 @@ export function PublicBookingBrandPanel({ page, displayTimezone, pageTimezone, c
             ))}
           </div>
           <p className="mt-3 text-sm leading-relaxed text-slate-200">
-            Equipify helps service companies streamline operations, improve visibility, and scale smarter.
+            EQUIP:OPS helps service companies streamline operations, improve visibility, and scale smarter.
           </p>
         </div>
 
@@ -124,7 +124,7 @@ export function PublicBookingBrandPanel({ page, displayTimezone, pageTimezone, c
           </p>
           <p className="inline-flex items-center gap-2">
             <Lock className="size-3.5" />
-            Powered by Equipify.ai
+            Powered by EQUIP:OPS
           </p>
           {page.footerNote ? <p className="leading-relaxed text-slate-500">{page.footerNote}</p> : null}
         </div>

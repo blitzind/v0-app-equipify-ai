@@ -58,7 +58,7 @@ export const AI_MARKETING_FORBIDDEN_ACTIONS = AI_GROWTH_FORBIDDEN_ACTIONS
 export function growthOperatorSummary(activeCount: number): string | null {
   if (activeCount <= 0) return null
   const noun = activeCount === 1 ? "initiative" : "initiatives"
-  return `I'm running ${activeCount} growth ${noun} to sell Equipify.`
+  return `I'm running ${activeCount} growth ${noun} to sell EQUIP:OPS.`
 }
 
 /** @deprecated GE-AI-ARCH-2C */

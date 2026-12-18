@@ -39,8 +39,8 @@ export async function POST(
     alertType: "work_assigned",
     organizationId,
     recipientUserId: session.userId,
-    workOrderTitle: "Equipify test alert",
-    customerName: "Equipify",
+    workOrderTitle: "EQUIP:OPS test alert",
+    customerName: "EQUIP:OPS",
     idempotencyBucket: bucket,
     createdBy: session.userId,
   })

@@ -124,7 +124,7 @@ export function mapPdlPersonToContactDiscoveryRaw(
       pdl_company_name: person.job_company_name ?? input.company_name,
       pdl_location: location,
       pdl_likelihood: person.likelihood ?? null,
-      equipify_ranking_note: "Raw provider ordering ignored — Equipify contact-native ranking applies after merge.",
+      equipify_ranking_note: "Raw provider ordering ignored — EQUIP:OPS contact-native ranking applies after merge.",
     },
   }
 }

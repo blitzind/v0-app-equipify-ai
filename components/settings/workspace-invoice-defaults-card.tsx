@@ -138,7 +138,7 @@ export function WorkspaceInvoiceDefaultsCard({
         <h3 className="text-sm font-semibold text-foreground">Invoice payment defaults</h3>
         <p className="text-xs text-muted-foreground mt-0.5">
           Workspace-wide payment terms for <strong className="font-medium text-foreground/90">customer invoices</strong> you create
-          in Equipify — separate from your Equipify workspace subscription under Settings → Billing. Customers can override this on
+          in EQUIP:OPS — separate from your EQUIP:OPS workspace subscription under Settings → Billing. Customers can override this on
           their record.
         </p>
       </div>

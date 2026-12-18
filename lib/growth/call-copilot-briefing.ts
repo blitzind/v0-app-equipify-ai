@@ -206,7 +206,7 @@ export async function buildGrowthCallCopilotBriefing(
   const whyNow = canonicalAccountNarrative.whatHappened
 
   const openingLine = lead.contactName
-    ? `Hi ${lead.contactName.split(" ")[0]} — calling from Equipify about ${companyDisplayName}.`
+    ? `Hi ${lead.contactName.split(" ")[0]} — calling from EQUIP:OPS about ${companyDisplayName}.`
     : `Hi — calling about ${companyDisplayName}.`
 
   let canonicalCallGuide: string | null = null

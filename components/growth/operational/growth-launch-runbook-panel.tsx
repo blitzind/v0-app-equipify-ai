@@ -37,7 +37,7 @@ export function GrowthLaunchRunbookPanel({ embedded = false }: { embedded?: bool
   if (embedded) return body
 
   return (
-    <GrowthEngineCard title="How to Launch an Equipify Campaign" icon={<BookOpen className="size-4" />}>
+    <GrowthEngineCard title="How to Launch an EQUIP:OPS Campaign" icon={<BookOpen className="size-4" />}>
       <p className="mb-4 text-sm text-muted-foreground">
         Ten-step operator path from prospect search to booked demo.
       </p>

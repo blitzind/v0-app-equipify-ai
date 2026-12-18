@@ -109,7 +109,7 @@ export function getBillingWarningMessage(subscription: OrganizationSubscription 
   }
 
   if (subscription.status === "canceled") {
-    return "Your Equipify subscription has ended. Renew in billing to create new records again."
+    return "Your EQUIP:OPS subscription has ended. Renew in billing to create new records again."
   }
 
   if (subscription.status === "paused") {
@@ -170,4 +170,4 @@ export function getBillingAppBannerTone(subscription: OrganizationSubscription |
  * Billing page / docs: short note when there is no `organization_subscriptions` row (creation still allowed by policy).
  */
 export const MISSING_SUBSCRIPTION_BILLING_NOTE =
-  "No Equipify subscription is on file for this workspace yet. You can keep working; connect billing when you are ready to choose a plan and manage renewal in Stripe."
+  "No EQUIP:OPS subscription is on file for this workspace yet. You can keep working; connect billing when you are ready to choose a plan and manage renewal in Stripe."

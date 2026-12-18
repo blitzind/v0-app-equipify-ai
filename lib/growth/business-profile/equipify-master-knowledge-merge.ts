@@ -185,7 +185,7 @@ function mergeBusinessStrategyFromCanonical(
       ...base.confidence,
       score: Math.max(base.confidence.score, 0.85),
       assumptions: mergeStringArray(base.confidence.assumptions, [
-        "Canonical Equipify master knowledge merged into Approved Business Profile.",
+        "Canonical EQUIP:OPS master knowledge merged into Approved Business Profile.",
         hints.platformSummary ? "Master Context platform summary ingested." : "Canonical seed applied without live MCD file hints.",
       ], 6),
       missingInformation: base.confidence.missingInformation,

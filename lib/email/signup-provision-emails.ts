@@ -28,11 +28,11 @@ function buildWelcomeContent(args: { fullName: string | null; dashboardUrl: stri
     args.fullName && args.fullName.trim() ? args.fullName.trim().slice(0, 120) : null
   const greeting = safeName ? `Hi ${safeName},` : "Hi,"
   const greetingHtml = safeName ? `Hi ${escapeHtml(safeName)},` : "Hi,"
-  const subject = "Welcome to Equipify — your workspace is ready"
+  const subject = "Welcome to EQUIP:OPS — your workspace is ready"
   const text = [
     greeting,
     "",
-    "Your Equipify workspace is set up and ready to use.",
+    "Your EQUIP:OPS workspace is set up and ready to use.",
     "",
     `Open your dashboard: ${args.dashboardUrl}`,
     "",
@@ -42,13 +42,13 @@ function buildWelcomeContent(args: { fullName: string | null; dashboardUrl: stri
     "",
     "If you did not create this account, you can ignore this email or contact support.",
     "",
-    "— The Equipify team",
+    "— The EQUIP:OPS team",
   ].join("\n")
   const html = `
 <!DOCTYPE html>
 <html><body style="font-family:system-ui,sans-serif;line-height:1.5;color:#111;max-width:560px;">
   <p>${greetingHtml}</p>
-  <p>Your <strong>Equipify</strong> workspace is set up and ready to use.</p>
+  <p>Your <strong>EQUIP:OPS</strong> workspace is set up and ready to use.</p>
   <p><a href="${args.dashboardUrl}" style="color:#2563eb;">Open your dashboard</a></p>
   <p><strong>What to do next</strong></p>
   <ul>
@@ -56,7 +56,7 @@ function buildWelcomeContent(args: { fullName: string | null; dashboardUrl: stri
     <li>Add customers and equipment when you are ready.</li>
   </ul>
   <p style="font-size:13px;color:#555;">If you did not create this account, you can ignore this email or contact support.</p>
-  <p>— The Equipify team</p>
+  <p>— The EQUIP:OPS team</p>
 </body></html>`
   return { subject, html, text }
 }
@@ -69,7 +69,7 @@ function buildAdminNotifyContent(args: {
   atIso: string
   howHeardDisplay: string | null
 }) {
-  const subject = "[Equipify] New workspace signup"
+  const subject = "[EQUIP:OPS] New workspace signup"
   const lines = [
     "A new self-serve workspace finished onboarding provisioning.",
     "",
@@ -78,7 +78,7 @@ function buildAdminNotifyContent(args: {
     `User name: ${args.fullName ?? "—"}`,
     `Organization: ${args.organizationName ?? "—"}`,
     `Organization ID: ${args.organizationId}`,
-    `How they heard about Equipify: ${args.howHeardDisplay ?? "—"}`,
+    `How they heard about EQUIP:OPS: ${args.howHeardDisplay ?? "—"}`,
     `Source: POST /api/onboarding/provision`,
   ]
   const text = lines.join("\n")

@@ -244,7 +244,7 @@ export function classifyApolloSearchQueryAudit(input: {
     return {
       classification: "COMPANY_MATCH_FAILURE",
       rationale:
-        "Apollo returned people but organization domain/name does not match the Equipify company identity.",
+        "Apollo returned people but organization domain/name does not match the EQUIP:OPS company identity.",
     }
   }
 

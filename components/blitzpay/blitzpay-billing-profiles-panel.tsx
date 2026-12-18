@@ -155,7 +155,7 @@ export function BlitzpayBillingProfilesPanel({ organizationId, orgReady }: Props
           <div className="min-w-0">
             <p className="text-sm font-semibold text-foreground">Customer billing profiles</p>
             <p className="text-xs text-muted-foreground leading-relaxed mt-0.5">
-              Saved payment preferences and autopay enrollment — staff only. Stripe remains the vault; Equipify stores
+              Saved payment preferences and autopay enrollment — staff only. Stripe remains the vault; EQUIP:OPS stores
               masked metadata and hashed references only.
             </p>
           </div>
@@ -169,7 +169,7 @@ export function BlitzpayBillingProfilesPanel({ organizationId, orgReady }: Props
       <div className="rounded-lg border border-border/70 bg-muted/15 px-3 py-2 flex gap-2 items-start">
         <ShieldCheck className="w-4 h-4 shrink-0 mt-0.5 text-muted-foreground" aria-hidden />
         <p className="text-xs text-muted-foreground leading-relaxed">
-          Payment methods are securely managed through Stripe. Equipify does not store full payment credentials.
+          Payment methods are securely managed through Stripe. EQUIP:OPS does not store full payment credentials.
         </p>
       </div>
 

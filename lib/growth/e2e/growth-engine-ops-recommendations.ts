@@ -29,7 +29,7 @@ export function generateOperationalRecommendations(input: {
   }
 
   if (!input.apollo.ready_for_live_search && !input.apollo.mock_mode) {
-    recs.push("Apollo not ready for live search — complete env configuration before Equipify sales dogfooding.")
+    recs.push("Apollo not ready for live search — complete env configuration before EQUIP:OPS sales dogfooding.")
   }
 
   if (input.apollo.mock_mode) {

@@ -47,7 +47,7 @@ const INTEGRATIONS: Integration[] = [
     id: "gmail",
     name: "Gmail (mailbox)",
     description:
-      "Coming soon. Will connect a Google mailbox for optional staff workflows only. Invoices, quotes, invites, and system email today use Equipify’s transactional mail provider — Gmail would be additive, not a replacement, when it ships.",
+      "Coming soon. Will connect a Google mailbox for optional staff workflows only. Invoices, quotes, invites, and system email today use EQUIP:OPS’s transactional mail provider — Gmail would be additive, not a replacement, when it ships.",
     category: "Communication",
     logo: "GM",
   },
@@ -84,7 +84,7 @@ const INTEGRATIONS: Integration[] = [
   {
     id: "zapier",
     name: "Zapier",
-    description: "Connect Equipify to 6,000+ apps through Zapier's no-code automation platform.",
+    description: "Connect EQUIP:OPS to 6,000+ apps through Zapier's no-code automation platform.",
     category: "Automation",
     logo: "ZP",
   },
@@ -202,7 +202,7 @@ function IntegrationCard({
             </Link>
           </Button>
         ) : (
-          <Button size="sm" variant="outline" className="text-xs h-7" disabled title="No OAuth or setup flow in Equipify for this connector yet">
+          <Button size="sm" variant="outline" className="text-xs h-7" disabled title="No OAuth or setup flow in EQUIP:OPS for this connector yet">
             No in-app setup yet
           </Button>
         )}
@@ -300,7 +300,7 @@ export default function IntegrationsPage() {
         <p className="text-xs text-muted-foreground mt-0.5">
           Request an integration or use the{" "}
           <Link href="/settings/api" className="text-primary hover:underline font-medium">
-            Equipify API
+            EQUIP:OPS API
           </Link>
           . The public <Link href="/integrations">Integrations</Link> catalog lists the same roadmap items and readiness labels.
         </p>

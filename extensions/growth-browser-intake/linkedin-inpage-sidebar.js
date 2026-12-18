@@ -1,7 +1,7 @@
 /**
  * Equipify Sales in-page LinkedIn sidebar — Prospeo-style docked panel via content script.
  */
-console.log("[Equipify Sales] linkedin-inpage-sidebar start")
+console.log("[EQUIP:OPS Sales] linkedin-inpage-sidebar start")
 ;(function initEquipifySalesInpageSidebar() {
   const layoutPush = window.EquipifyGrowthLayoutPush
   const SIDEBAR_ROOT_ID = "equipify-sales-inpage-sidebar-root"
@@ -25,12 +25,12 @@ console.log("[Equipify Sales] linkedin-inpage-sidebar start")
   }
 
   function logInfo(scope, details = {}) {
-    console.log("[Equipify Sales:inpage]", scope, details)
+    console.log("[EQUIP:OPS Sales:inpage]", scope, details)
   }
 
   function logError(scope, error, details = {}) {
     const message = error instanceof Error ? error.message : String(error ?? "unknown")
-    console.error("[Equipify Sales:inpage]", scope, message, details, error)
+    console.error("[EQUIP:OPS Sales:inpage]", scope, message, details, error)
   }
 
   function ensureRoot() {
@@ -49,7 +49,7 @@ console.log("[Equipify Sales] linkedin-inpage-sidebar start")
     iframeNode = document.createElement("iframe")
     iframeNode.className = "equipify-sales-inpage-sidebar-frame"
     iframeNode.src = IFRAME_URL
-    iframeNode.title = "Equipify Sales"
+    iframeNode.title = "EQUIP:OPS Sales"
     iframeNode.setAttribute("allow", "clipboard-write")
     iframeNode.addEventListener("load", () => {
       logInfo("iframe_load")
@@ -105,7 +105,7 @@ console.log("[Equipify Sales] linkedin-inpage-sidebar start")
       "*",
     )
     lastPostedContextKey = contextCacheKey(context)
-    console.log("[Equipify Sales:inpage]", "sidebar_context_posted", {
+    console.log("[EQUIP:OPS Sales:inpage]", "sidebar_context_posted", {
       tabUrl: context.tabUrl,
       hasMetadata: Boolean(context.metadata),
       contact: context.metadata?.contact_name ?? null,
@@ -135,11 +135,11 @@ console.log("[Equipify Sales] linkedin-inpage-sidebar start")
   }
 
   function logLayoutPush(payload) {
-    console.log("[Equipify Sales:layout-push]", payload)
+    console.log("[EQUIP:OPS Sales:layout-push]", payload)
   }
 
   function logLayoutDom(payload) {
-    console.log("[Equipify Sales:layout-dom]", payload)
+    console.log("[EQUIP:OPS Sales:layout-dom]", payload)
   }
 
   async function readPushLinkedInContentSetting() {

@@ -3,7 +3,7 @@ import {
   extractGrowthMediaLibraryAssetIdFromUrl,
 } from "@/lib/growth/media-library/growth-media-library-url"
 
-export const GROWTH_MEDIA_LIBRARY_CANONICAL_ORIGIN_FALLBACK = "https://app.equipify.ai" as const
+export const GROWTH_MEDIA_LIBRARY_CANONICAL_ORIGIN_FALLBACK = "https://access.equipops.app" as const
 
 export const GROWTH_MEDIA_LIBRARY_CANONICAL_QA_MARKER = "growth-media-library-canonical-url-2a-v1" as const
 

@@ -2091,7 +2091,7 @@ function AuditTab() {
     <div className="bg-card border border-border rounded-xl overflow-hidden">
       <div className="px-6 py-4 border-b border-border">
         <h3 className="text-sm font-semibold">Platform audit log</h3>
-        <p className="text-xs text-muted-foreground mt-0.5">All admin actions across Equipify.ai</p>
+        <p className="text-xs text-muted-foreground mt-0.5">All admin actions across EQUIP:OPS</p>
       </div>
       <div className="divide-y divide-border">
         {ADMIN_AUDIT_LOG.map(event => (

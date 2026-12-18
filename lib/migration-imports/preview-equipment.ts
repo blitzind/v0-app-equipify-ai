@@ -126,7 +126,7 @@ export async function buildEquipmentPreview(
           rowIndex,
           severity: "warning",
           code: "duplicate_serial",
-          message: "Serial already in Equipify — row may be skipped.",
+          message: "Serial already in EQUIP:OPS — row may be skipped.",
         })
       }
       if (fileSerials.has(low)) {

@@ -480,7 +480,7 @@ export const GROWTH_SHARE_PAGE_QUICK_TEMPLATES: SharePageQuickTemplate[] = [
     description: "Demo outreach for commercial equipment service teams.",
     headline: "A personalized walkthrough for {{company.name}}",
     heroMessage:
-      "Hi {{lead.first_name}} — I put together a short overview of how Equipify helps equipment service teams dispatch smarter and keep customers informed.",
+      "Hi {{lead.first_name}} — I put together a short overview of how EQUIP:OPS helps equipment service teams dispatch smarter and keep customers informed.",
     whyReachingOut: "Your team likely juggles dispatch, scheduling, and customer updates across multiple tools.",
     companyObservations: ["Dispatch & routing", "Scheduling & capacity", "Customer portal", "Equipment tracking"],
     ctaLabel: "Schedule Demo",
@@ -500,9 +500,9 @@ export const GROWTH_SHARE_PAGE_QUICK_TEMPLATES: SharePageQuickTemplate[] = [
     id: "hvac_service_demo",
     label: "HVAC Service Demo",
     description: "HVAC install and service workflows.",
-    headline: "Equipify for {{company.name}}",
+    headline: "EQUIP:OPS for {{company.name}}",
     heroMessage:
-      "Hi {{lead.first_name}} — this page summarizes how HVAC teams use Equipify for scheduling, dispatch, and customer communication.",
+      "Hi {{lead.first_name}} — this page summarizes how HVAC teams use EQUIP:OPS for scheduling, dispatch, and customer communication.",
     whyReachingOut: "Seasonal demand makes capacity planning and technician routing especially important.",
     companyObservations: ["Technician routing", "Maintenance plans", "Customer notifications", "Job costing"],
     ctaLabel: "Schedule Demo",
@@ -513,7 +513,7 @@ export const GROWTH_SHARE_PAGE_QUICK_TEMPLATES: SharePageQuickTemplate[] = [
     description: "Default field service outreach page.",
     headline: "Personalized overview for {{company.name}}",
     heroMessage:
-      "Hi {{lead.first_name}} — I recorded a quick overview of how Equipify helps field service teams run day-to-day operations.",
+      "Hi {{lead.first_name}} — I recorded a quick overview of how EQUIP:OPS helps field service teams run day-to-day operations.",
     whyReachingOut: "Most teams we talk to want fewer spreadsheets and clearer customer communication.",
     companyObservations: ["Dispatch", "Scheduling", "Invoicing handoff", "Customer portal"],
     ctaLabel: "Schedule a call",
@@ -522,7 +522,7 @@ export const GROWTH_SHARE_PAGE_QUICK_TEMPLATES: SharePageQuickTemplate[] = [
     id: "proposal_follow_up",
     label: "Proposal Follow-Up",
     description: "Follow up after sending a proposal or quote.",
-    headline: "Following up on your Equipify overview",
+    headline: "Following up on your EQUIP:OPS overview",
     heroMessage:
       "Hi {{lead.first_name}} — wanted to share a concise recap and answer any questions about the proposal we discussed.",
     whyReachingOut: "Happy to clarify pricing, rollout, or how your team would adopt the platform.",
@@ -546,7 +546,7 @@ export const GROWTH_SHARE_PAGE_QUICK_TEMPLATES: SharePageQuickTemplate[] = [
     description: "Highlight customer-facing portal capabilities.",
     headline: "Customer portal walkthrough for {{company.name}}",
     heroMessage:
-      "Hi {{lead.first_name}} — here's how your customers would experience scheduling, updates, and service history through Equipify.",
+      "Hi {{lead.first_name}} — here's how your customers would experience scheduling, updates, and service history through EQUIP:OPS.",
     whyReachingOut: "A modern portal reduces phone tag and improves customer satisfaction.",
     companyObservations: ["Self-service scheduling", "Job status updates", "Document sharing", "Branded experience"],
     ctaLabel: "See it live",

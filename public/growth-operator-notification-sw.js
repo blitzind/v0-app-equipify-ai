@@ -1,6 +1,6 @@
 self.addEventListener("push", (event) => {
   let payload = {
-    title: "Equipify notification",
+    title: "EQUIP:OPS notification",
     body: "",
     targetRoute: "/admin/growth/notifications",
   }

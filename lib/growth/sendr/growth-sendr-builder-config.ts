@@ -42,7 +42,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
         sectionType: "hero",
         content: {
           headline: "A personalized walkthrough for {{company_name}}",
-          body: "Hi {{first_name}} — here is how Equipify helps equipment service teams dispatch smarter, schedule faster, and keep customers in the loop.",
+          body: "Hi {{first_name}} — here is how EQUIP:OPS helps equipment service teams dispatch smarter, schedule faster, and keep customers in the loop.",
           trustLine: "Trusted by service businesses nationwide.",
         },
       },
@@ -50,7 +50,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
         sectionType: "text",
         content: {
           presentationKind: "benefits",
-          headline: "Why teams choose Equipify",
+          headline: "Why teams choose EQUIP:OPS",
           items: [
             { title: "Dispatch & routing" },
             { title: "Scheduling & capacity" },
@@ -74,7 +74,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
             },
             {
               question: "Do I need to prepare anything?",
-              answer: "Just bring your current process — we will map Equipify to your team.",
+              answer: "Just bring your current process — we will map EQUIP:OPS to your team.",
             },
           ],
         },
@@ -148,7 +148,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
       {
         sectionType: "hero",
         content: {
-          headline: "Your personalized Equipify walkthrough",
+          headline: "Your personalized EQUIP:OPS walkthrough",
           body: "Hi {{first_name}} — press play when you are ready. When it resonates, book time with our team.",
         },
       },
@@ -158,8 +158,8 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
           presentationKind: "resources",
           headline: "Resources",
           items: [
-            { title: "Platform overview", description: "How Equipify fits field service operations." },
-            { title: "Customer stories", description: "See how similar teams scale with Equipify." },
+            { title: "Platform overview", description: "How EQUIP:OPS fits field service operations." },
+            { title: "Customer stories", description: "See how similar teams scale with EQUIP:OPS." },
           ],
         },
       },
@@ -192,7 +192,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
         sectionType: "hero",
         content: {
           headline: "Still thinking it over, {{first_name}}?",
-          body: "We put together a refreshed walkthrough for {{company_name}} — no pressure, just clarity on what Equipify could unlock.",
+          body: "We put together a refreshed walkthrough for {{company_name}} — no pressure, just clarity on what EQUIP:OPS could unlock.",
         },
       },
       {
@@ -202,7 +202,7 @@ export const GROWTH_SENDR_PAGE_TEMPLATES: GrowthSendrPageTemplate[] = [
           headline: "What customers say",
           items: [
             {
-              quote: "Equipify helped us cut dispatch chaos and respond to customers faster.",
+              quote: "EQUIP:OPS helped us cut dispatch chaos and respond to customers faster.",
               author: "Operations Director",
               company: "Regional service company",
             },

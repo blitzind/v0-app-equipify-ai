@@ -51,7 +51,7 @@ export function resolveGrowthDeployedRuntimeBaseUrl(input?: {
     trimUrl(env.NEXT_PUBLIC_SITE_URL) ||
     trimUrl(env.NEXT_PUBLIC_APP_URL) ||
     trimUrl(env.VERCEL_URL ? `https://${env.VERCEL_URL}` : undefined) ||
-    "https://app.equipify.ai"
+    "https://access.equipops.app"
   )
 }
 

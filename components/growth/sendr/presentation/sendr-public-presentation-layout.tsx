@@ -194,7 +194,7 @@ function BenefitsSectionBlock({ section }: { section: Section }) {
   const items = Array.isArray(content.items) ? content.items : []
   return (
     <PresentationSection
-      title={typeof content.headline === "string" ? content.headline : "Why teams choose Equipify"}
+      title={typeof content.headline === "string" ? content.headline : "Why teams choose EQUIP:OPS"}
       description={typeof content.body === "string" ? content.body : "Built for service businesses that need to scale."}
       icon={Sparkles}
       variant="default"
@@ -259,7 +259,7 @@ function TextSectionBlock({ section }: { section: Section }) {
     return (
       <PresentationSection
         title={typeof content.headline === "string" ? content.headline : "Resources"}
-        description="Download guides and explore more about Equipify."
+        description="Download guides and explore more about EQUIP:OPS."
         icon={Download}
         variant="default"
         unstyled

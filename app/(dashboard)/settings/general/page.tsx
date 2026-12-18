@@ -302,7 +302,7 @@ export default function GeneralPage() {
       </SettingCard>
 
       {/* Appearance */}
-      <SettingCard title="Appearance" description="Choose how Equipify looks for you. This setting is personal and does not affect other team members.">
+      <SettingCard title="Appearance" description="Choose how EQUIP:OPS looks for you. This setting is personal and does not affect other team members.">
         <div className="flex items-center gap-3 flex-wrap">
           {([
             { id: "light",  label: "Light",  icon: Sun },
@@ -333,7 +333,7 @@ export default function GeneralPage() {
         description="Password changes are not available inside Settings yet. Use the sign-in flow or your workspace admin for access issues."
       >
         <p className="text-sm text-muted-foreground max-w-md">
-          Use the sign-in page to authenticate. If you need to recover access, work with your workspace administrator or Equipify support — self-serve password reset from the app is planned.
+          Use the sign-in page to authenticate. If you need to recover access, work with your workspace administrator or EQUIP:OPS support — self-serve password reset from the app is planned.
         </p>
         <Button type="button" asChild variant="outline" size="sm" className="mt-4">
           <Link href="/login">Open sign in</Link>

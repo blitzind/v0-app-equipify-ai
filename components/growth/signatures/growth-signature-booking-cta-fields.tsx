@@ -191,7 +191,7 @@ export function GrowthSignatureBookingCtaFields({
               readOnly={urlReadOnly}
               disabled={disabled || !selectedOption}
               onChange={(event) => onBookingUrlChange(event.target.value)}
-              placeholder="https://app.equipify.ai/book/demo"
+              placeholder="https://access.equipops.app/book/demo"
               inputMode="url"
             />
             {source === "existing" && selectedOption && !useCustomUrl ? (
@@ -237,7 +237,7 @@ export function GrowthSignatureBookingCtaFields({
               value={bookingUrl}
               disabled={disabled}
               onChange={(event) => onBookingUrlChange(event.target.value)}
-              placeholder="https://equipify.ai/demo"
+              placeholder="https://equipops.app/demo"
               inputMode="url"
             />
           </div>

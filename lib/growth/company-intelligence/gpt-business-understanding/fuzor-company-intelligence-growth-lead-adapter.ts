@@ -34,7 +34,7 @@ function resolveEquipifyOwnerOrganizationId(
         ok: false,
         code: "organization_unavailable",
         message:
-          "GROWTH_ENGINE_AI_ORG_ID is not configured (Equipify Growth Engine compatibility default).",
+          "GROWTH_ENGINE_AI_ORG_ID is not configured (EQUIP:OPS Growth Engine compatibility default).",
       },
     }
   }

@@ -357,7 +357,7 @@ export function buildOperationalHealthScores(args: {
   })
 
   const methodologyNote =
-    "Scores are deterministic indices (0–100) from Equipify tables in this snapshot. They summarize workload shape; they are not predictions, diagnoses, autonomous recommendations, or guaranteed business outcomes."
+    "Scores are deterministic indices (0–100) from EQUIP:OPS tables in this snapshot. They summarize workload shape; they are not predictions, diagnoses, autonomous recommendations, or guaranteed business outcomes."
 
   const limitations = [
     "Bounded samples and org scope (e.g., technician-assigned-only) can change counts versus full-company totals.",

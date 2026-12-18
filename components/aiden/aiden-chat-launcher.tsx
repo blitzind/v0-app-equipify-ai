@@ -40,7 +40,7 @@ export function AidenChatLauncher() {
           onClick={() => setOpen(true)}
           aria-haspopup="dialog"
           aria-expanded={open}
-          aria-label="Ask AIden — open Equipify help assistant"
+          aria-label="Ask AIden — open EQUIP:OPS help assistant"
         >
           <span className="flex size-9 shrink-0 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/35 backdrop-blur-[2px] transition-colors group-hover:bg-white/22">
             <Sparkles className="size-[18px] text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.25)]" aria-hidden strokeWidth={2} />

@@ -1,5 +1,5 @@
 /** chrome.storage helpers for settings and recent capture history. */
-console.log("[Equipify Sales] content script loaded")
+console.log("[EQUIP:OPS Sales] content script loaded")
 
 const STORAGE_KEYS = {
   settings: "equipifyGrowthExtensionSettings",

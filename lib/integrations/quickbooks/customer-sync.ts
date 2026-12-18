@@ -293,7 +293,7 @@ export async function syncCustomersToQuickBooks(params: {
           ) {
             upd = await postSparseUpdate({
               ...merged,
-              DisplayName: `${displayNameBase} (Equipify)`,
+              DisplayName: `${displayNameBase} (EQUIP:OPS)`,
             })
             faultUp = readQuickBooksFaultMessage(upd.data)
           }
@@ -341,7 +341,7 @@ export async function syncCustomersToQuickBooks(params: {
         (faultCr?.toLowerCase().includes("duplicate") || created.rawText?.toLowerCase().includes("duplicate")) &&
         !newId
       ) {
-        payload = { ...payload, DisplayName: `${displayNameBase} (Equipify)` }
+        payload = { ...payload, DisplayName: `${displayNameBase} (EQUIP:OPS)` }
         const retry = await qbFetchJson<{ Customer?: QbCustomer }>({
           realmId: params.realmId,
           accessToken: params.accessToken,

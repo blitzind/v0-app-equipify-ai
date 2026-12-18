@@ -251,8 +251,8 @@ export async function buildAvaDirectOutreachContext(input: {
     [
       ...(enrichment?.missingEvidence ?? []).map((m) => `Missing evidence: ${m}`),
       // Seller disqualifiers are Equipify business rules for GPT — not a software reject.
-      ...seller.disqualifiers.map((d) => `Equipify disqualifier guidance: ${d}`),
-      ...(seller.whenNotToRecommend ?? []).map((d) => `Equipify when-not-to-recommend: ${d}`),
+      ...seller.disqualifiers.map((d) => `EQUIP:OPS disqualifier guidance: ${d}`),
+      ...(seller.whenNotToRecommend ?? []).map((d) => `EQUIP:OPS when-not-to-recommend: ${d}`),
     ],
     MAX_LIST,
   )
@@ -276,7 +276,7 @@ export async function buildAvaDirectOutreachContext(input: {
     trimText(seller.elevatorPitch, 600) ??
     trimText(seller.primaryValueProposition, 600) ??
     trimText(seller.companyIdentity, 600) ??
-    "Equipify helps equipment-centric service businesses operate and grow."
+    "EQUIP:OPS helps equipment-centric service businesses operate and grow."
 
   const context: AvaDirectOutreachContext = {
     company: {
@@ -300,8 +300,8 @@ export async function buildAvaDirectOutreachContext(input: {
     knownRisks,
     missingInformation,
     equipifyBusinessProfile: {
-      name: seller.sellerCompanyName ?? profile?.company.companyName ?? "Equipify",
-      productName: "Equipify",
+      name: seller.sellerCompanyName ?? profile?.company.companyName ?? "EQUIP:OPS",
+      productName: "EQUIP:OPS",
       productSummary,
       idealCustomerSummary:
         uniqueStrings(seller.idealCustomerProfile, 8).join("; ") ||

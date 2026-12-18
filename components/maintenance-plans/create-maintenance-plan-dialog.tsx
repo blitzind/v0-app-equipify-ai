@@ -883,7 +883,7 @@ export function CreateMaintenancePlanDialog({
             {
               key: "internalEnabled",
               label: "Internal Alert",
-              sub: "Alert Equipify.ai admin users",
+              sub: "Alert EQUIP:OPS admin users",
               Icon: MonitorCheck,
             },
           ].map(({ key, label, sub, Icon }) => (

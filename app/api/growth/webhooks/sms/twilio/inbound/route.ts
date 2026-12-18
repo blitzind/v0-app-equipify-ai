@@ -49,7 +49,7 @@ export async function POST(request: Request) {
 
     const twiml =
       result.optOut === "stop"
-        ? "<Response><Message>You are unsubscribed from Equipify text messages for this number.</Message></Response>"
+        ? "<Response><Message>You are unsubscribed from EQUIP:OPS text messages for this number.</Message></Response>"
         : "<Response></Response>"
 
     return new NextResponse(twiml, {

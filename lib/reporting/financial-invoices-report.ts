@@ -131,7 +131,7 @@ export function financialInvoicesReportToCsv(payload: FinancialInvoicesReportPay
   const s = payload.summary
   const a = payload.agingBucketsCents
   return [
-    ["Equipify invoice financial report", `${payload.from} through ${payload.to}`, `as-of ${payload.asOf}`],
+    ["EQUIP:OPS invoice financial report", `${payload.from} through ${payload.to}`, `as-of ${payload.asOf}`],
     [],
     ["Metric", "Value (USD)"],
     ["Invoices loaded (cap)", `${s.invoicesLoaded}${payload.truncated ? " (truncated)" : ""}`],

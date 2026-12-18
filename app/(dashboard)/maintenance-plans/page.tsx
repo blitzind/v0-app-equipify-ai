@@ -251,7 +251,7 @@ function PlanDetailSheet({ plan, onClose }: { plan: MaintenancePlan; onClose: ()
   const [planWoHistoryToken, setPlanWoHistoryToken] = useState(0)
 
   useEffect(() => {
-    console.info("[Equipify] PlanDetailSheet (maintenance-plans/page.tsx)", { planId: plan.id })
+    console.info("[EQUIP:OPS] PlanDetailSheet (maintenance-plans/page.tsx)", { planId: plan.id })
   }, [plan.id])
 
   useEffect(() => {
@@ -383,7 +383,7 @@ function PlanDetailSheet({ plan, onClose }: { plan: MaintenancePlan; onClose: ()
   }
 
   async function handleHeaderCreateWo() {
-    console.info("[Equipify] PlanDetailSheet click → Create WO", { planId: plan.id })
+    console.info("[EQUIP:OPS] PlanDetailSheet click → Create WO", { planId: plan.id })
     setWoError(null)
     if (!organizationId) {
       setWoError("No default organization.")
@@ -411,7 +411,7 @@ function PlanDetailSheet({ plan, onClose }: { plan: MaintenancePlan; onClose: ()
   }
 
   async function handlePauseResumeSheet() {
-    console.info("[Equipify] PlanDetailSheet click → Pause/Resume", {
+    console.info("[EQUIP:OPS] PlanDetailSheet click → Pause/Resume", {
       planId: plan.id,
       currentStatus: plan.status,
     })
@@ -429,7 +429,7 @@ function PlanDetailSheet({ plan, onClose }: { plan: MaintenancePlan; onClose: ()
   }
 
   async function handleConfirmArchive() {
-    console.info("[Equipify] PlanDetailSheet confirm → Archive", { planId: plan.id })
+    console.info("[EQUIP:OPS] PlanDetailSheet confirm → Archive", { planId: plan.id })
     setActionBusy(true)
     const res = await archivePlan(plan.id)
     setActionBusy(false)
@@ -455,7 +455,7 @@ function PlanDetailSheet({ plan, onClose }: { plan: MaintenancePlan; onClose: ()
   }
 
   async function handleConfirmDelete() {
-    console.info("[Equipify] PlanDetailSheet confirm → Delete", { planId: plan.id })
+    console.info("[EQUIP:OPS] PlanDetailSheet confirm → Delete", { planId: plan.id })
     setActionBusy(true)
     const res = await deletePlan(plan.id)
     setActionBusy(false)
@@ -598,7 +598,7 @@ function PlanDetailSheet({ plan, onClose }: { plan: MaintenancePlan; onClose: ()
                       className="h-8 w-8 p-0 cursor-pointer"
                       aria-label="More actions"
                       onPointerDown={() =>
-                        console.info("[Equipify] PlanDetailSheet pointer → More menu trigger", { planId: plan.id })
+                        console.info("[EQUIP:OPS] PlanDetailSheet pointer → More menu trigger", { planId: plan.id })
                       }
                     >
                       <MoreHorizontal className="w-4 h-4" />
@@ -608,7 +608,7 @@ function PlanDetailSheet({ plan, onClose }: { plan: MaintenancePlan; onClose: ()
                     <DropdownMenuItem
                       className="gap-2 cursor-pointer"
                       onSelect={() => {
-                        console.info("[Equipify] PlanDetailSheet select → Archive plan", { planId: plan.id })
+                        console.info("[EQUIP:OPS] PlanDetailSheet select → Archive plan", { planId: plan.id })
                         setArchiveOpen(true)
                       }}
                     >
@@ -618,7 +618,7 @@ function PlanDetailSheet({ plan, onClose }: { plan: MaintenancePlan; onClose: ()
                     <DropdownMenuItem
                       className="gap-2 cursor-pointer text-destructive focus:text-destructive"
                       onSelect={() => {
-                        console.info("[Equipify] PlanDetailSheet select → Delete plan", { planId: plan.id })
+                        console.info("[EQUIP:OPS] PlanDetailSheet select → Delete plan", { planId: plan.id })
                         setDeleteOpen(true)
                       }}
                     >

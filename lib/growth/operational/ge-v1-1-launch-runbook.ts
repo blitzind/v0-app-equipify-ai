@@ -42,7 +42,7 @@ export const GE_V1_1_LAUNCH_RUNBOOK_STEPS: GeV11LaunchRunbookStep[] = [
   {
     order: 5,
     title: "Create personalized page",
-    detail: "Use the Equipify Demo template or duplicate an existing published page. Attach variables for company and contact.",
+    detail: "Use the EQUIP:OPS Demo template or duplicate an existing published page. Attach variables for company and contact.",
     href: "/growth/videos/personalized/new",
     hrefLabel: "New personalized page",
   },

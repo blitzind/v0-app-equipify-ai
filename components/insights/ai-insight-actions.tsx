@@ -369,7 +369,7 @@ export function AiInsightActions({
           <DialogHeader>
             <DialogTitle>Draft email</DialogTitle>
             <DialogDescription>
-              AI-generated copy for you to review. Messages are not sent from Equipify.
+              AI-generated copy for you to review. Messages are not sent from EQUIP:OPS.
             </DialogDescription>
           </DialogHeader>
           {emailLoading ? (

@@ -69,7 +69,7 @@ function mockAidenHelpAnswer(snippet: string, industryKey: WorkspaceIndustryKey 
     answer: [
       "Here is a concise preview of how AIden answers while your workspace is on a trial AI experience.",
       "",
-      `You asked about “${topic}”. For ${lens.label} teams, Equipify ties equipment, work orders, and maintenance plans together — start from the left navigation and narrow lists with search or filters.`,
+      `You asked about “${topic}”. For ${lens.label} teams, EQUIP:OPS ties equipment, work orders, and maintenance plans together — start from the left navigation and narrow lists with search or filters.`,
       "",
       `Preview angle for your vertical: ${lens.dispatchAngle}. Trial guidance stays illustrative — confirm procedures internally.`,
     ].join("\n"),
@@ -124,7 +124,7 @@ function buildInsightsFromWorkspaceStats(ctx?: MockStructuredOutputContext): Rec
       category: "operations",
       severity: snap.agingScheduledWorkOrders > 0 ? "high" : "medium",
       insight: abbreviateText(
-        `Your board currently shows ${snap.openWorkOrders} non-terminal work orders — preview signal based on records in Equipify (no inference).`,
+        `Your board currently shows ${snap.openWorkOrders} non-terminal work orders — preview signal based on records in EQUIP:OPS (no inference).`,
         240,
         ab,
       ),
@@ -225,7 +225,7 @@ function buildInsightsFromWorkspaceStats(ctx?: MockStructuredOutputContext): Rec
 
   return {
     summary: abbreviateText(
-      `Trial AI preview — counts below come straight from your Equipify workspace (${lens.label}). Upgrade for live narrative generation.`,
+      `Trial AI preview — counts below come straight from your EQUIP:OPS workspace (${lens.label}). Upgrade for live narrative generation.`,
       260,
       ab,
     ),
@@ -592,7 +592,7 @@ export async function buildMockStructuredOutput<T>(params: {
       rawObj = wantsBrief
         ? {
             summary:
-              "Trial AI preview brief — follow up with the prospect using facts already in Equipify; confirm pricing outside the product.",
+              "Trial AI preview brief — follow up with the prospect using facts already in EQUIP:OPS; confirm pricing outside the product.",
             next_steps: ["Confirm timeline", "Send recap email", "Schedule onsite if qualified"],
           }
         : {
@@ -622,7 +622,7 @@ export async function buildMockStructuredOutput<T>(params: {
     : {
         summary:
           "Trial preview — internal handoff summary from the job context. Technicians should confirm details before sharing externally.",
-        highlights: ["Review operating conditions noted in the record", "Capture any follow-ups in Equipify"],
+        highlights: ["Review operating conditions noted in the record", "Capture any follow-ups in EQUIP:OPS"],
       }
   }
 

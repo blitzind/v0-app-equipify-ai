@@ -31,7 +31,7 @@ export function AppTopbar() {
       <Link
         href="/"
         className="md:hidden absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none cursor-pointer"
-        aria-label="Equipify — Home"
+        aria-label="EQUIP:OPS — Home"
       >
         <BrandLogo className="h-7 w-auto max-h-7" priority />
       </Link>

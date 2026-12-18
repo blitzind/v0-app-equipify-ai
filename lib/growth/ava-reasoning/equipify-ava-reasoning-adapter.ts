@@ -36,7 +36,7 @@ import type { GrowthOutreachSellerTruth } from "@/lib/growth/aios/growth/growth-
 
 /** Explicit deployment objective for Blitz Industries' internal Ava on Equipify. */
 export const EQUIPIFY_AVA_DEPLOYMENT_OBJECTIVE =
-  "Help Blitz Industries sell Equipify to qualified equipment-service and field-operation companies." as const
+  "Help Blitz Industries sell EQUIP:OPS to qualified equipment-service and field-operation companies." as const
 
 export const EQUIPIFY_AVA_DEPLOYMENT_ID = "equipify-internal-ava-growth-v1" as const
 
@@ -65,7 +65,7 @@ export function projectEquipifyKnowledgeBase(
   return {
     source: sellerTruth.source,
     versionId: sellerTruth.profileId,
-    organizationName: sellerTruth.sellerCompanyName?.trim() || "Equipify",
+    organizationName: sellerTruth.sellerCompanyName?.trim() || "EQUIP:OPS",
     identitySummary:
       sellerTruth.companyIdentity?.trim() ||
       sellerTruth.elevatorPitch?.trim() ||

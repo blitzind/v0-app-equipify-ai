@@ -61,7 +61,7 @@ export const AI_SERVICE_FORBIDDEN_ACTIONS = AI_DELIVERY_FORBIDDEN_ACTIONS
 
 export function deliveryIntelligenceSummary(totalCount: number): string | null {
   if (totalCount <= 0) return null
-  return `I'm tracking ${totalCount} Equipify onboarding ${totalCount === 1 ? "journey" : "journeys"}.`
+  return `I'm tracking ${totalCount} EQUIP:OPS onboarding ${totalCount === 1 ? "journey" : "journeys"}.`
 }
 
 /** @deprecated GE-AI-ARCH-2C */

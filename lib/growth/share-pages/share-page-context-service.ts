@@ -82,7 +82,7 @@ async function resolveBookingLink(
   const bookingPage = await fetchGrowthBookingPageById(admin, input.bookingPageId)
   if (!bookingPage?.enabled) return null
 
-  const base = `https://app.equipify.ai/book/${encodeURIComponent(bookingPage.slug)}`
+  const base = `https://access.equipops.app/book/${encodeURIComponent(bookingPage.slug)}`
   const url = new URL(base)
   url.searchParams.set("utm_source", "share_page")
   if (input.enrollmentId) url.searchParams.set("utm_campaign", input.enrollmentId)

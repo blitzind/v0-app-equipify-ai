@@ -2,10 +2,10 @@ import { normalizePlanIdForRead } from "@/lib/billing/plan-id"
 import type { PlanId } from "@/lib/plans"
 
 const BRANDED_PLAN_NAMES: Record<PlanId, string> = {
-  solo: "Equipify Solo",
-  core: "Equipify Core",
-  growth: "Equipify Growth",
-  scale: "Equipify Scale",
+  solo: "EQUIP:OPS Solo",
+  core: "EQUIP:OPS Core",
+  growth: "EQUIP:OPS Growth",
+  scale: "EQUIP:OPS Scale",
 }
 
 function isKnownDisplayPlanId(raw: string): boolean {
@@ -30,14 +30,14 @@ export type EquipifyPlanDisplayNameInput = {
  */
 export function getEquipifyPlanDisplayName(input: EquipifyPlanDisplayNameInput = {}): string {
   const raw = String(input.planId ?? "").trim().toLowerCase()
-  if (raw === "enterprise") return "Equipify Enterprise"
+  if (raw === "enterprise") return "EQUIP:OPS Enterprise"
 
   const hasPlanInput =
     raw.length > 0 || String(input.effectivePlanId ?? "").trim().length > 0
-  if (!hasPlanInput) return "Equipify"
-  if (raw && !isKnownDisplayPlanId(raw)) return "Equipify"
+  if (!hasPlanInput) return "EQUIP:OPS"
+  if (raw && !isKnownDisplayPlanId(raw)) return "EQUIP:OPS"
 
   const effective = input.effectivePlanId ?? normalizePlanIdForRead(input.planId)
   const normalized = normalizePlanIdForRead(effective)
-  return BRANDED_PLAN_NAMES[normalized] ?? "Equipify"
+  return BRANDED_PLAN_NAMES[normalized] ?? "EQUIP:OPS"
 }

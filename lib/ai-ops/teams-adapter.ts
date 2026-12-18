@@ -134,7 +134,7 @@ function buildDigestCard(payload: DigestPayload, appUrl: string): Record<string,
       potentialAction: [
         {
           "@type": "OpenUri",
-          name: "Open in Equipify",
+          name: "Open in EQUIP:OPS",
           targets: [{ os: "default", uri: url }],
         },
       ],
@@ -218,7 +218,7 @@ function buildTotalsLine(payload: DigestPayload): string {
 void PRIORITY_COLOR // reserved for future Adaptive Card v1.5 colored hero migration
 
 function absoluteUrl(path: string, appUrl: string): string {
-  if (!path) return appUrl || "https://app.equipify.ai"
+  if (!path) return appUrl || "https://access.equipops.app"
   if (path.startsWith("http://") || path.startsWith("https://")) return path
   if (!appUrl) return path
   return `${appUrl.replace(/\/$/, "")}${path.startsWith("/") ? path : `/${path}`}`

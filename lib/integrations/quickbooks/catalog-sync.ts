@@ -260,7 +260,7 @@ export async function syncCatalogItemsToQuickBooks(params: {
           ) {
             const merged2 = {
               ...merged,
-              Name: `${baseName} (Equipify)`,
+              Name: `${baseName} (EQUIP:OPS)`,
             }
             upd = await qbFetchJson<{ Item?: QbItem }>({
               realmId: params.realmId,
@@ -319,7 +319,7 @@ export async function syncCatalogItemsToQuickBooks(params: {
         (faultCr?.toLowerCase().includes("duplicate") || created.rawText?.toLowerCase().includes("duplicate")) &&
         !newId
       ) {
-        payload = { ...payload, Name: `${baseName} (Equipify)` }
+        payload = { ...payload, Name: `${baseName} (EQUIP:OPS)` }
         const retry = await qbFetchJson<{ Item?: QbItem }>({
           realmId: params.realmId,
           accessToken: params.accessToken,

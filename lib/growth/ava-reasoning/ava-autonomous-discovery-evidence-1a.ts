@@ -99,9 +99,9 @@ export function buildAutonomousDiscoveryEvidenceText(input: {
   sections.push(
     "",
     "--- Evidence guidance ---",
-    "Evaluate pursue, hold, or reject from the evidence above plus Equipify seller knowledge.",
+    "Evaluate pursue, hold, or reject from the evidence above plus EQUIP:OPS seller knowledge.",
     "Use hold (not reject) when company identity is credible but evidence is genuinely insufficient.",
-    "Use reject only when available evidence supports a non-fit for Equipify's sales objective.",
+    "Use reject only when available evidence supports a non-fit for EQUIP:OPS's sales objective.",
   )
 
   return sections.join("\n")

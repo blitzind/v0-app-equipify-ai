@@ -51,9 +51,9 @@ export const GROWTH_BROWSER_EXTENSION_PACKAGE_FILES = [
 ] as const
 
 export const GROWTH_BROWSER_EXTENSION_INSTALL_STEPS = [
-  "Sign in to app.equipify.ai as a platform admin in Chrome.",
+  "Sign in to access.equipops.app as a platform admin in Chrome.",
   "Open chrome://extensions and enable Developer mode.",
   "Choose Load unpacked and select the extensions/growth-browser-intake folder from this repo.",
-  "Or download the Equipify Sales ZIP, unzip it, and load the extracted equipify-sales folder.",
-  "Pin Equipify Sales. On LinkedIn profiles and company pages, click the toolbar icon or floating dock to open the in-page prospecting sidebar.",
+  "Or download the EQUIP:OPS Sales ZIP, unzip it, and load the extracted equipify-sales folder.",
+  "Pin EQUIP:OPS Sales. On LinkedIn profiles and company pages, click the toolbar icon or floating dock to open the in-page prospecting sidebar.",
 ] as const

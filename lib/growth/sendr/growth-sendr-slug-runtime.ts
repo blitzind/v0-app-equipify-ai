@@ -27,7 +27,7 @@ export function buildSendrPagePublicPath(slug: string): string {
 
 export function buildSendrPagePublicLink(
   slug: string,
-  origin = "https://app.equipify.ai",
+  origin = "https://access.equipops.app",
   options?: { leadId?: string | null; token?: string | null },
 ): string {
   const base = `${origin.replace(/\/$/, "")}${buildSendrPagePublicPath(slug)}`

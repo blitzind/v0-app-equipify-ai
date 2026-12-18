@@ -22,7 +22,7 @@ export function WorkspaceShellBrand({
   className,
 }: WorkspaceShellBrandProps) {
   const showCollapsedMark = collapsed && !forceExpanded
-  const ariaLabel = homeHref === "/" ? "Equipify — Home" : `Equipify — ${AI_OS_WORKSPACE_LABEL}`
+  const ariaLabel = homeHref === "/" ? "EQUIP:OPS — Home" : `EQUIP:OPS — ${AI_OS_WORKSPACE_LABEL}`
 
   return (
     <div

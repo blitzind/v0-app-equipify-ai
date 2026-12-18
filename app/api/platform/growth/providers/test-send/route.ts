@@ -49,7 +49,7 @@ export async function POST(request: Request) {
   }
 
   try {
-    const defaultSubject = parsed.data.subject ?? "[Equipify] Live Send Test"
+    const defaultSubject = parsed.data.subject ?? "[EQUIP:OPS] Live Send Test"
     const defaultText =
       parsed.data.text ??
       "This is a human-approved live send test from Growth Engine transport. Signature and sender merge fields render at send time."

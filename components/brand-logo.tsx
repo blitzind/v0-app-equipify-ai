@@ -25,7 +25,7 @@ export function BrandMark({ className, priority, sizes }: BrandMarkProps) {
   return (
     <Image
       {...BRAND_MARK}
-      alt="Equipify"
+      alt="EQUIP:OPS"
       priority={priority}
       className={cn("object-contain object-center", className)}
       sizes={sizes ?? "44px"}
@@ -46,7 +46,7 @@ export function BrandLogo({ className, priority, sizes }: BrandLogoProps) {
   return (
     <Image
       {...BRAND_LOGO}
-      alt="Equipify.ai"
+      alt="EQUIP:OPS"
       priority={priority}
       className={cn("h-auto w-auto max-w-full object-contain object-left", className)}
       sizes={sizes ?? "(max-width: 768px) 160px, 220px"}
